@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Camada prata: transforma entradas de catálogo em ports e jogos.
 
-Entra o que a coleta guardou (data/bronze), as fichas curadas (data/ports.json) e a tabela de
-referência de jogos de console (data/reference). Sai, em data/silver:
+Entra o que a coleta guardou (data/bronze), as fichas curadas (data/ports.json) e as duas tabelas
+de referência mantidas à mão (data/reference): a plataforma em que cada jogo nasceu e as ligações
+manuais, para os nomes que não bastam para achar o jogo. Sai, em data/silver:
 
     ports.jsonl   um port por linha: entradas que apontam para a mesma versão jogável viram uma só,
                   ligadas à ficha curada quando existe, com a data em que a coleta as viu
@@ -27,6 +28,9 @@ from validate import ROOT, load_bronze, load_json, load_sources
 
 SILVER = ROOT / "data" / "silver"
 REFERENCE_FILE = ROOT / "data" / "reference" / "console_games.json"
+LINKS_FILE = ROOT / "data" / "reference" / "game_links.json"
+# Origens que não são console nem fliperama: computador, celular e navegador.
+NOT_CONSOLE = frozenset({"PC", "Amiga", "Mobile", "Web"})
 
 # Grafias diferentes do mesmo nome. Aplicadas ao título em minúsculas.
 ALIASES = (
@@ -72,6 +76,11 @@ def game_id(title: str) -> str:
     return slug
 
 
+def link_table(links: list[dict]) -> dict[str, tuple[str, str]]:
+    """Das ligações manuais: chave do nome que a lista usa -> (chave do jogo, nome do jogo)."""
+    return {game_id(row["title"]): (game_id(row["game"]), split_title(row["game"])[0]) for row in links}
+
+
 def flags_of(title: str) -> list[str]:
     return [name for name, pattern in (("adult", _ADULT), ("sensitive", _SENSITIVE)) if pattern.search(title)]
 
@@ -97,7 +106,15 @@ def _timeline(source_id: str, bronze: dict) -> tuple[str | None, dict, dict, dic
     return (min(good) if good else None), added, removed, moves
 
 
-def build_silver(sources: list[dict], bronze: dict, fichas: list[dict], reference: list[dict]) -> tuple[list[dict], list[dict]]:
+def build_silver(sources: list[dict], bronze: dict, fichas: list[dict], reference: list[dict],
+                 links: list[dict] = ()) -> tuple[list[dict], list[dict]]:
+    table = link_table(links)
+
+    def gid_of(title: str) -> str:
+        """A chave do jogo: a do nome, a não ser que uma ligação manual mande para outro jogo."""
+        gid = game_id(title)
+        return table[gid][0] if gid in table else gid
+
     order = {source["id"]: i for i, source in enumerate(sources)}
     kinds = {source["id"]: source["kind"] for source in sources}
 
@@ -135,11 +152,11 @@ def build_silver(sources: list[dict], bronze: dict, fichas: list[dict], referenc
                 linked[group_key] = (ids | {ficha["id"]}, min(best, how, key=rank.get))
 
     for ficha in fichas:
-        gid, play, source = game_id(ficha["title"]), ficha["links"].get("play"), ficha["links"].get("source")
+        gid, play, source = gid_of(ficha["title"]), ficha["links"].get("play"), ficha["links"].get("source")
         same_address = [m for m in listings if play and m["entry"]["play_fingerprint"] == fingerprint(play)]
-        same_host = [m for m in listings if play and m["entry"]["play_host"] == host_of(play) and game_id(m["entry"]["title"]) == gid]
+        same_host = [m for m in listings if play and m["entry"]["play_host"] == host_of(play) and gid_of(m["entry"]["title"]) == gid]
         same_repo = [m for m in listings if source and m["entry"]["source_fingerprint"] == fingerprint(source)]
-        exact = [m for m in same_address if game_id(m["entry"]["title"]) == gid]
+        exact = [m for m in same_address if gid_of(m["entry"]["title"]) == gid]
         if exact:
             link(exact, ficha, "play")
         elif same_host:
@@ -161,7 +178,7 @@ def build_silver(sources: list[dict], bronze: dict, fichas: list[dict], referenc
         checked = next((m["status"] for m in members if m["status"]), None)
         ports.append({
             "id": first["ref"],
-            "game_id": game_id(entry["title"]),
+            "game_id": gid_of(entry["title"]),
             "title": entry["title"],
             "variant": split_title(entry["title"])[1],
             "listings": [m["ref"] for m in members],
@@ -183,7 +200,8 @@ def build_silver(sources: list[dict], bronze: dict, fichas: list[dict], referenc
     ports.sort(key=lambda port: port["id"])
 
     # 4. Jogos: os das listas, os das fichas e os das fontes de compatibilidade.
-    known = {game_id(row["title"]): row["platform"] for row in reference}
+    known = {gid_of(row["title"]): row["platform"] for row in reference}
+    names = {gid: name for gid, name in table.values()}
     games: dict[str, dict] = {}
 
     def game(gid: str, title: str) -> dict:
@@ -194,13 +212,13 @@ def build_silver(sources: list[dict], bronze: dict, fichas: list[dict], referenc
         })
 
     for port in ports:
-        row = game(port["game_id"], port["title"])
+        row = game(port["game_id"], names.get(port["game_id"], port["title"]))
         row["ports"] += 1
         row["listed_ports"] += port["listed"]
         row["playable_ports"] += bool(port["listed"] and port["play_host"])
         row["sources"].update(ref.split(":")[0] for ref in port["listings"])
     for ficha in fichas:
-        row = game(game_id(ficha["title"]), ficha["title"])
+        row = game(gid_of(ficha["title"]), ficha["title"])
         if not row["ficha_ids"]:
             row["title"] = split_title(ficha["title"])[0]  # o nome da ficha é o revisado
         row["ficha_ids"].add(ficha["id"])
@@ -209,13 +227,13 @@ def build_silver(sources: list[dict], bronze: dict, fichas: list[dict], referenc
     for source_id in sorted(bronze["snapshots"]):
         if kinds.get(source_id) == "compatibility":
             for entry in bronze["snapshots"][source_id]:
-                game(game_id(entry["title"]), entry["title"])["compat"][source_id] = entry["extra"].get("status", "listed")
+                game(gid_of(entry["title"]), names.get(gid_of(entry["title"]), entry["title"]))["compat"][source_id] = entry["extra"].get("status", "listed")
     for gid, row in games.items():
         if not row["platforms"] and gid in known:
             row["platforms"], row["platforms_basis"] = [known[gid]], "reference"
         # Onde o jogo nasceu: a tabela de referência manda; sem ela, a primeira plataforma da ficha.
         row["origin"] = known.get(gid) or (row["platforms"][0] if row["platforms"] else None)
-        row["console"] = None if row["origin"] is None else row["origin"] != "PC"
+        row["console"] = None if row["origin"] is None else row["origin"] not in NOT_CONSOLE
         row["sources"], row["ficha_ids"] = sorted(row["sources"]), sorted(row["ficha_ids"])
     return ports, [games[gid] for gid in sorted(games)]
 
@@ -224,13 +242,17 @@ def load_reference() -> list[dict]:
     return load_json(REFERENCE_FILE) if REFERENCE_FILE.exists() else []
 
 
+def load_links() -> list[dict]:
+    return load_json(LINKS_FILE) if LINKS_FILE.exists() else []
+
+
 def render(rows: list[dict]) -> str:
     return "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows)
 
 
 def current() -> tuple[str, str]:
     """O texto que os dois arquivos da camada devem ter, dado o que está no repositório."""
-    ports, games = build_silver(load_sources(), load_bronze(), load_json(ROOT / "data" / "ports.json"), load_reference())
+    ports, games = build_silver(load_sources(), load_bronze(), load_json(ROOT / "data" / "ports.json"), load_reference(), load_links())
     return render(ports), render(games)
 
 

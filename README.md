@@ -35,7 +35,7 @@ O projeto nasceu como uma vitrine no espírito do Click Jogos e do FRIV, e a vit
 - **Dois robôs agendados** no GitHub Actions: a coleta de catálogos (diária) e a conferência de links (algumas vezes por dia), que gravam e publicam sozinhos.
 - **Regras de curadoria executáveis:** `validate.py` recusa a base inteira se uma ficha violar o JSON Schema ou uma regra editorial (por exemplo, port que embute jogo comercial nunca vai para a vitrine com link).
 - **Disponibilidade medida com honestidade:** site que barra o robô é "não conferido", não "fora do ar", e não entra na conta.
-- **134 testes** e um CI que falha se o site publicado não bater com o que a base gera.
+- **149 testes** e um CI que falha se o site publicado não bater com o que a base gera.
 
 O projeto é um protótipo em evolução.
 
@@ -64,7 +64,7 @@ data/bronze/            retratos dos catálogos, mudanças e registro das coleta
 data/silver/            ports e jogos unificados, derivados da bronze e das fichas
 data/gold/              tabelas finais da camada ouro, exportadas do dbt
 dbt/                    projeto dbt (DuckDB): staging, intermediate e marts, com testes de dados
-data/reference/         tabela de jogos de console e fliperama, mantida à mão
+data/reference/         origem de cada jogo e ligações manuais de nomes, mantidas à mão
 schema/                 JSON Schema de cada tabela
 scripts/validate.py     valida formato e regras de curadoria
 scripts/format_base.py  regrava ports.json no formato canônico
@@ -202,16 +202,17 @@ Depois da coleta, `check_catalog.py` abre cada versão jogável listada e grava 
 
 ### Prata: ports e jogos
 
-`silver.py` lê a bronze, as fichas curadas e a tabela de referência, e grava `data/silver/ports.jsonl` e `games.jsonl`. É uma função pura dos arquivos do repositório: a validação refaz a conta e acusa se a prata estiver desatualizada.
+`silver.py` lê a bronze, as fichas curadas e as tabelas de referência, e grava `data/silver/ports.jsonl` e `games.jsonl`. É uma função pura dos arquivos do repositório: a validação refaz a conta e acusa se a prata estiver desatualizada.
 
 - **Um port por versão jogável.** Entradas com o mesmo endereço (pela impressão digital) viram um port só. O id do port é a sua primeira entrada de catálogo, como `fonte:chave`.
 - **Ports agrupados por jogo.** O nome do jogo é o título sem o que a lista põe entre parênteses no fim, como `(2)`, `(2005)` ou o nome do port, e com as grafias niveladas: GTA e Grand Theft Auto, II e 2, & e and.
+- **Ligações manuais.** Quando o nome não basta, `data/reference/game_links.json` diz a que jogo pertence um nome da lista: demos, edições, nomes de port e abreviações, como `Space Cadet` para `3D Pinball for Windows - Space Cadet` ou `FNAF` para `Five Nights at Freddy's`. A validação recusa nome ligado duas vezes, ligação que não muda nada, cadeia de ligações e nome ligado que também esteja na referência.
 - **Ligação com as fichas.** Cada ficha procura o seu port pelo indício mais forte que houver: mesmo endereço e mesmo jogo; mesmo domínio e mesmo jogo; mesmo endereço, se for o único; mesmo repositório. O campo `ficha_match` diz qual valeu.
-- **Origem do jogo.** A plataforma em que o jogo nasceu vem de `data/reference/console_games.json`; sem ela, da primeira plataforma da ficha. O que não está em nenhuma das duas fica sem classificação, em vez de ser chutado.
+- **Origem do jogo.** A plataforma em que o jogo saiu primeiro vem de `data/reference/console_games.json`; sem ela, da primeira plataforma da ficha. Conta como console tudo o que não for computador (PC, Amiga), celular (`Mobile`) ou navegador (`Web`). Jogo lançado no mesmo dia em várias plataformas fica sem classificação, assim como o que não está em nenhuma das duas tabelas, em vez de ser chutado.
 - **Linha do tempo.** `first_seen` é a data em que a coleta viu o port. Para quem já estava no primeiro retrato ela é só um teto, e `first_seen_basis` diz isso. Saídas e trocas de domínio vêm de `changes.jsonl`.
 - **Fora das listas públicas.** Títulos adultos ou sensíveis ganham uma marca e não entram em nenhum ranking do site.
 
-Limites conhecidos: o agrupamento por nome erra quando duas listas chamam o mesmo jogo de formas muito diferentes, e a tabela de referência cobre só uma parte dos jogos.
+Limites conhecidos: o agrupamento por nome ainda erra quando duas listas chamam o mesmo jogo de formas muito diferentes e ninguém registrou a ligação; a tabela de referência cobre cerca de dois terços dos jogos, e a classificação é editorial, sem fonte por linha.
 
 ### Ouro: os achados (dbt + DuckDB)
 
@@ -259,8 +260,8 @@ A vitrine era a página inicial até 11/11/2026. Links antigos para fichas (`/#f
 - **O agendamento atrasa.** O GitHub não garante o horário dos workflows agendados; já houve conferência saindo mais de duas horas depois do previsto. Por isso uma conferência vale por três dias na vitrine.
 - **Alguns sites barram o robô.** Quando o site responde com bloqueio de robôs, o port fica como "não conferido" e não como "fora do ar". Nesses casos só uma conferência manual atualiza a luz.
 - **Uma fonte grande só.** Quase tudo da coleta vem de um catálogo. As métricas de catálogo descrevem essa lista, não a web inteira.
-- **Classificação parcial.** A origem (console, fliperama ou PC) é conhecida para uma parte pequena dos jogos coletados. O resto aparece como não classificado.
-- **Agrupamento por nome.** Ports do mesmo jogo com nomes muito diferentes ficam separados, e não há ainda uma tabela de ligações manuais.
+- **Classificação parcial.** A origem (console, fliperama, computador, celular ou navegador) é conhecida para cerca de dois terços dos jogos coletados. O resto aparece como não classificado: jogos pouco conhecidos, fan games e lançamentos simultâneos em várias plataformas.
+- **Agrupamento por nome.** Ports do mesmo jogo com nomes muito diferentes ficam separados até alguém registrar a ligação manual.
 - **Histórico curto.** As datas de entrada dos ports só passam a ser exatas para o que surgir depois do primeiro retrato, de 11/11/2026.
 - **Sem testes das páginas no navegador.** Os testes cobrem os dados que as páginas recebem; o comportamento em tela é conferido à mão.
 
@@ -299,7 +300,7 @@ Os dois robôs dividem a mesma fila de gravação, para nunca escreverem no repo
 
 ## Próximos passos
 
-- Ampliar a tabela de referência e criar uma tabela de ligações manuais, para os casos em que o nome não basta.
+- Continuar a classificar os jogos que faltam e registrar ligações novas conforme a lista cresce.
 - Camada ouro, segunda etapa: sobrevivência dos ports desde que aparecem, quando houver semanas de coleta.
 - Mais fontes: catálogos que publiquem um arquivo de dados ou autorizem a leitura.
 - Conjunto de dados aberto, atualizado todo dia.

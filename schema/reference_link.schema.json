@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "reference_link.schema.json",
+  "title": "ReferenceLink",
+  "description": "Ligação manual: um nome que as listas usam para um jogo, e o jogo a que ele pertence. Serve para os casos em que o nome não basta para agrupar (edições, demos, nomes de port, abreviações). Tabela mantida à mão.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "game"
+  ],
+  "properties": {
+    "title": {
+      "description": "O nome como a lista escreve.",
+      "type": "string",
+      "minLength": 1
+    },
+    "game": {
+      "description": "O nome do jogo a que ele pertence, como a referência ou outra lista escreve.",
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
