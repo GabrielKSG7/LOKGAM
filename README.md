@@ -35,7 +35,8 @@ O projeto nasceu como uma vitrine no espírito do Click Jogos e do FRIV, e a vit
 - **Dois robôs agendados** no GitHub Actions: a coleta de catálogos (diária) e a conferência de links (algumas vezes por dia), que gravam e publicam sozinhos.
 - **Regras de curadoria executáveis:** `validate.py` recusa a base inteira se uma ficha violar o JSON Schema ou uma regra editorial (por exemplo, port que embute jogo comercial nunca vai para a vitrine com link).
 - **Disponibilidade medida com honestidade:** site que barra o robô é "não conferido", não "fora do ar", e não entra na conta.
-- **150 testes** e um CI que falha se o site publicado não bater com o que a base gera.
+- **Dados abertos:** as tabelas saem em CSV com um `datapackage.json` (padrão Frictionless) que descreve cada coluna, publicados em [/dados/](https://gabrielksg7.github.io/LOKGAM/dados/) a cada execução dos robôs.
+- **155 testes** e um CI que falha se o site publicado não bater com o que a base gera.
 
 O projeto é um protótipo em evolução.
 
@@ -75,6 +76,7 @@ scripts/silver.py       monta a camada prata
 scripts/gold.py         roda o dbt e exporta a camada ouro
 scripts/metrics.py      métricas do observatório
 scripts/build.py        gera docs/ a partir da base e de web/
+scripts/dataset.py      exporta os dados abertos (CSV + datapackage.json) para docs/dados/
 web/                    modelos das páginas, CSS e JS compartilhados
 tests/                  testes (pytest)
 docs/                   site gerado; não edite à mão
@@ -254,9 +256,27 @@ Limites: a precisão é de um dia, porque a conferência é diária; e o períod
 | `/` | o observatório: panorama, últimos acontecimentos, onde jogar, catálogos, disponibilidade e histórico de quedas |
 | `/evolucao/` | a evolução: novos ports por coleta, ports por console, quanto tempo um port dura, o que chegou e o que está quebrado agora |
 | `/vitrine/` | a vitrine: capas dos jogos com link, fichas sem link, fila de análise e outros catálogos |
+| `/dados/` | os dados abertos: as tabelas em CSV, o dicionário de cada coluna e um exemplo de uso |
 | `/observatorio/` | endereço antigo do observatório; redireciona para a página inicial |
 
 A vitrine era a página inicial até 11/11/2026. Links antigos para fichas (`/#ficha-...`) são levados para `/vitrine/`.
+
+## Dados abertos
+
+`scripts/dataset.py` (rodado pelo `build.py`) grava em `docs/dados/` oito tabelas em CSV e um `datapackage.json` no padrão [Frictionless Data Package](https://datapackage.org/), com a licença, as fontes, a chave de cada tabela e o tipo e a descrição de cada coluna. Cada tabela é declarada uma vez só, e o CSV, o pacote e a página `/dados/` saem dessa declaração.
+
+| Arquivo | Grão | Vem de |
+|---|---|---|
+| `jogos.csv` | um jogo | prata |
+| `ports.csv` | um port (só o domínio, sem endereço) | prata |
+| `fichas.csv` | uma ficha curada (endereço só nas aprovadas) | `ports.json` |
+| `eventos.csv` | um fato datado, com fonte | `events.json` |
+| `quedas.csv` | um período fora do ar | ouro |
+| `situacao_diaria.csv` | uma conferência | ouro |
+| `evolucao_diaria.csv` | um dia de coleta | ouro |
+| `sobrevivencia.csv` | uma medida em um dia | ouro |
+
+As regras das páginas valem aqui: títulos adultos ou sensíveis ficam de fora, e endereço completo só aparece em ficha aprovada. `tests/test_dataset.py` confere que os arquivos estão em dia, que cada CSV bate com a descrição do pacote (colunas, chave única, tipos) e que nada proibido vazou.
 
 ## Limites conhecidos
 
@@ -279,7 +299,7 @@ python3 scripts/silver.py                   # refaz a camada prata (o build.py j
 python3 scripts/gold.py                     # roda o dbt (modelos e testes) e exporta data/gold
 pytest                                      # roda os testes
 python3 scripts/check_links.py --dry-run    # confere os links sem gravar
-python3 scripts/build.py                    # gera docs/
+python3 scripts/build.py                    # gera docs/, incluindo os dados abertos em docs/dados/
 ```
 
 Os testes do robô sobem um servidor HTTP local e exercitam cada tipo de resposta, sem depender da internet.
@@ -306,7 +326,6 @@ Os dois robôs dividem a mesma fila de gravação, para nunca escreverem no repo
 - Continuar a classificar os jogos que faltam e registrar ligações novas conforme a lista cresce.
 - Sobrevivência: comparar as curvas por console e por tipo de hospedagem quando houver casos suficientes em cada grupo.
 - Mais fontes: catálogos que publiquem um arquivo de dados ou autorizem a leitura.
-- Conjunto de dados aberto, atualizado todo dia.
 - Esvaziar a fila de análise: abrir cada site e confirmar se pede a cópia do jogador, se é livre ou demo, ou se já traz o jogo.
 - Canal para corrigir ou pedir a remoção de uma ficha.
 - Domínio próprio.

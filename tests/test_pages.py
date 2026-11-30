@@ -13,7 +13,7 @@ DATA = re.compile(r'<script type="application/json" id="dados">(.*?)</script>', 
 @pytest.fixture(scope="module")
 def pages():
     out = {}
-    for name in ("index.html", "vitrine/index.html", "evolucao/index.html"):
+    for name in ("index.html", "vitrine/index.html", "evolucao/index.html", "dados/index.html"):
         html = (validate.ROOT / "docs" / name).read_text(encoding="utf-8")
         out[name] = (html, json.loads(DATA.search(html).group(1).replace("<\\/", "</")))
     return out
