@@ -569,17 +569,24 @@
     },
     "port": {
       "name": "GoldenWeb64",
-      "technique": "unknown",
-      "code_license": null
+      "technique": "decompilation",
+      "code_license": null,
+      "based_on": "Decompilação do código de N64 do GoldenEye 007"
     },
     "rights": {
-      "status": "unknown",
+      "status": "byo_files",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar como o site obtém a ROM: se pede a do jogador ou se já traz o jogo."
+      "summary": "O site traz só o motor. Pede a ROM americana do jogo (.z64, .v64 ou .n64, 12 MB), lida no navegador e nunca enviada."
     },
     "requirements": {
-      "user_files": [],
-      "controls": []
+      "user_files": [
+        {
+          "what": "ROM americana do GoldenEye 007 (.z64, .v64 ou .n64)",
+          "needed_for": "play",
+          "where": "feita a partir do seu cartucho"
+        }
+      ],
+      "controls": ["keyboard", "gamepad"]
     },
     "links": {
       "play": "https://goldenweb64.com/",
@@ -587,17 +594,22 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
-      "risk": null,
-      "reason": "Falta confirmar de onde vêm os dados do jogo. Só entra na vitrine se pedir a ROM do jogador.",
+      "state": "approved",
+      "risk": "high",
+      "reason": "O site traz só o motor e pede a ROM do jogador, que não sai do navegador. O motor vem da decompilação de um jogo que a Microsoft relançou e ainda vende.",
       "added": "2026-11-10",
       "sources": [
+        {
+          "title": "GoldenWeb64: página do port (bring your own ROM)",
+          "url": "https://goldenweb64.com/"
+        },
         {
           "title": "Ultimate Catalog of Web Game Ports",
           "url": "https://gitea.com/10224530/Ultimate-Catalog-Of-Web-Game-Ports"
         }
       ]
-    }
+    },
+    "label": { "shape": "cartridge", "color": "gema", "pattern": "triangulos" }
   },
   {
     "id": "gta-vice-city-doszone",
@@ -941,13 +953,19 @@
       "code_license": "MIT"
     },
     "rights": {
-      "status": "unknown",
+      "status": "byo_files",
       "content_license": null,
-      "summary": "O projeto não distribui os dados do jogo completo. A versão web foi noticiada rodando com a demonstração; falta confirmar no site o que ela traz e o que pede."
+      "summary": "Não traz o conteúdo dos discos: pede as imagens dos dois CDs da sua cópia de PS1 (.ISO, .BIN ou .CCD)."
     },
     "requirements": {
-      "user_files": [],
-      "controls": []
+      "user_files": [
+        {
+          "what": "Imagens dos dois CDs de Driver 2 (.ISO, .BIN/.CUE ou .CCD)",
+          "needed_for": "play",
+          "where": "feitas a partir dos seus discos de PS1"
+        }
+      ],
+      "controls": ["keyboard", "gamepad"]
     },
     "links": {
       "play": "https://opendriver2.github.io/webgame/",
@@ -955,11 +973,19 @@
       "source": "https://github.com/OpenDriver2/REDRIVER2"
     },
     "curation": {
-      "state": "pending",
-      "risk": null,
-      "reason": "Falta abrir o site e confirmar se roda só a demonstração ou se aceita os arquivos do disco do jogador. Confirmado isso, entra com o selo Demo ou Sua cópia.",
+      "state": "approved",
+      "risk": "medium",
+      "reason": "O projeto não distribui o conteúdo dos CDs e pede as imagens dos dois discos do jogador. O jogo não está à venda hoje, e o código foi refeito por engenharia reversa.",
       "added": "2026-11-11",
       "sources": [
+        {
+          "title": "REDRIVER2: instruções de instalação (you need to own a copy of both Driver 2 CDs)",
+          "url": "https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions"
+        },
+        {
+          "title": "REDRIVER2: versão web (aceita .ISO, .BIN e .CCD)",
+          "url": "https://opendriver2.github.io/webgame/"
+        },
         {
           "title": "GamingOnLinux: Driver 2 reimplementation has a Beta out now",
           "url": "https://www.gamingonlinux.com/2021/05/reverse-engineered-playstation-classic-driver-2-reimplementation-has-a-beta-out-now"
@@ -969,7 +995,8 @@
           "url": "https://www.dsogaming.com/news/playstation-exclusive-driver-2-gets-an-unofficial-pc-port-running-at-60fps/"
         }
       ]
-    }
+    },
+    "label": { "shape": "disc", "color": "uva", "pattern": "espinha" }
   },
   {
     "id": "super-mario-64-sm64js",
@@ -1004,9 +1031,13 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Falta confirmar de onde vêm os dados do jogo. Só entra na vitrine se pedir a ROM do jogador.",
+      "reason": "O leia-me e o site não dizem de onde vêm os dados do jogo, e o texto do site não mostra pedido de ROM. Continua em análise até haver fonte que diga se traz o jogo ou pede a ROM do jogador.",
       "added": "2026-11-11",
       "sources": [
+        {
+          "title": "sm64js: leia-me do projeto",
+          "url": "https://raw.githubusercontent.com/sm64js/sm64js/master/README.md"
+        },
         {
           "title": "sm64js no GitHub",
           "url": "https://github.com/sm64js"
@@ -1035,14 +1066,14 @@
     "rights": {
       "status": "byo_files",
       "content_license": null,
-      "summary": "O projeto não traz dados de jogo. Cada pessoa monta a página no próprio computador a partir da imagem de um disco que é seu."
+      "summary": "Não traz dados do jogo. Os scripts do projeto transformam a imagem do disco da sua cópia em uma página, no seu computador."
     },
     "requirements": {
       "user_files": [
         {
-          "what": "Imagem do disco de PS2 do jogo",
+          "what": "Imagem do disco de PS2",
           "needed_for": "play",
-          "where": "feita a partir da sua cópia"
+          "where": "feita a partir do seu disco"
         }
       ],
       "controls": [],
@@ -1056,9 +1087,13 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Ainda não existe endereço para abrir e jogar: o projeto entrega a ferramenta, e cada pessoa monta a página a partir do próprio disco. Entra na vitrine se surgir uma versão hospedada que continue pedindo o disco.",
+      "reason": "Confirmado que não traz dados do jogo: cada pessoa gera a página a partir da imagem do próprio disco. Continua em análise porque não há endereço público para abrir e jogar.",
       "added": "2026-11-11",
       "sources": [
+        {
+          "title": "ps2-web-recomp: leia-me do projeto (no game data is included; you bring a disc image)",
+          "url": "https://raw.githubusercontent.com/snuri00/ps2-web-recomp/main/README.md"
+        },
         {
           "title": "DigiTechBytes: PS2 games statically recompiled to WebAssembly",
           "url": "https://digitechbytes.com/technology-news-gadgets/show-hn-ps2-games-statically-recompiled-to-webassembly/"
@@ -1091,14 +1126,14 @@
     "rights": {
       "status": "byo_files",
       "content_license": null,
-      "summary": "O projeto não traz dados de jogo. Cada pessoa monta a página no próprio computador a partir da imagem de um disco que é seu."
+      "summary": "Não traz dados do jogo. Os scripts do projeto transformam a imagem do disco da sua cópia em uma página, no seu computador."
     },
     "requirements": {
       "user_files": [
         {
-          "what": "Imagem do disco de PS2 do jogo",
+          "what": "Imagem do disco de PS2",
           "needed_for": "play",
-          "where": "feita a partir da sua cópia"
+          "where": "feita a partir do seu disco"
         }
       ],
       "controls": [],
@@ -1112,9 +1147,13 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Ainda não existe endereço para abrir e jogar: o projeto entrega a ferramenta, e cada pessoa monta a página a partir do próprio disco. Entra na vitrine se surgir uma versão hospedada que continue pedindo o disco.",
+      "reason": "Confirmado que não traz dados do jogo: cada pessoa gera a página a partir da imagem do próprio disco. Continua em análise porque não há endereço público para abrir e jogar.",
       "added": "2026-11-11",
       "sources": [
+        {
+          "title": "ps2-web-recomp: leia-me do projeto (no game data is included; you bring a disc image)",
+          "url": "https://raw.githubusercontent.com/snuri00/ps2-web-recomp/main/README.md"
+        },
         {
           "title": "DigiTechBytes: PS2 games statically recompiled to WebAssembly",
           "url": "https://digitechbytes.com/technology-news-gadgets/show-hn-ps2-games-statically-recompiled-to-webassembly/"
@@ -1682,13 +1721,14 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "free",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "Distribuído de graça pela Revolution Software. O site traz essa edição pronta para jogar, com o leia-me e a licença."
     },
     "requirements": {
       "user_files": [],
-      "controls": []
+      "controls": ["mouse"],
+      "notes": "O ScummWEB é uma interface independente para o ScummVM, sem ligação oficial com o projeto. Os outros jogos da página são demonstrações ou pedem os arquivos do jogador."
     },
     "links": {
       "play": "https://scummweb.tsilva.eu/",
@@ -1696,12 +1736,22 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
-      "risk": null,
-      "reason": "O jogo é distribuído de graça pelos autores há anos, então tem tudo para entrar com o selo Livre. Falta abrir o site e confirmar que é só ele que está lá.",
+      "state": "approved",
+      "risk": "low",
+      "reason": "O jogo é distribuído de graça pela própria Revolution, e o site traz essa edição com o leia-me e a licença. Os outros jogos do site são demonstrações ou pedem os arquivos do jogador.",
       "added": "2026-11-11",
-      "sources": []
-    }
+      "sources": [
+        {
+          "title": "GOG: Beneath a Steel Sky, de graça, publicado pela Revolution Software",
+          "url": "https://www.gog.com/en/game/beneath_a_steel_sky"
+        },
+        {
+          "title": "ScummWEB: página do port, com a edição incluída e o link Readme / License",
+          "url": "https://scummweb.tsilva.eu/"
+        }
+      ]
+    },
+    "label": { "shape": "disc", "color": "areia", "pattern": "triangulos" }
   },
   {
     "id": "arx-fatalis-arxwasm",
@@ -1791,35 +1841,52 @@
     "port": {
       "name": "atlantis-native",
       "author": "ripleyXLR8",
-      "technique": "unknown",
-      "code_license": null
+      "technique": "reimplementation",
+      "code_license": null,
+      "based_on": "Motor reescrito em Rust que roda os jogos da série Atlantis a partir dos arquivos originais"
     },
     "rights": {
-      "status": "unknown",
+      "status": "byo_files",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "Não inclui os jogos: as imagens, vídeos, vozes e músicas são da editora. Pede a pasta da sua cópia (instalação da GOG, imagem do CD ou DVD), que fica no seu computador."
     },
     "requirements": {
-      "user_files": [],
-      "controls": []
+      "user_files": [
+        {
+          "what": "Pasta do jogo instalado ou imagem do CD/DVD",
+          "needed_for": "play",
+          "where": "da sua cópia, por exemplo a instalação da GOG"
+        }
+      ],
+      "controls": ["mouse"],
+      "notes": "Também roda Atlantis II, Atlantis III, Atlantis Evolution e The Secrets of Atlantis."
     },
     "links": {
-      "play": null,
+      "play": "https://ripleyxlr8.github.io/atlantis-native/",
       "project": null,
       "source": "https://github.com/ripleyXLR8/atlantis-native"
     },
     "curation": {
-      "state": "pending",
-      "risk": null,
-      "reason": "O endereço indicado ao projeto era a raiz do site do autor e respondia com erro 404, então saiu da ficha. Falta achar o endereço certo do jogo e uma fonte que diga de onde vêm os dados.",
+      "state": "approved",
+      "risk": "low",
+      "reason": "O motor foi reescrito do zero e não traz nada dos jogos: pede a pasta da cópia do jogador, que o navegador só lê.",
       "added": "2026-11-11",
       "sources": [
+        {
+          "title": "Atlantis Native: leia-me do projeto (your own copy of the game needed)",
+          "url": "https://raw.githubusercontent.com/ripleyXLR8/atlantis-native/main/README.md"
+        },
+        {
+          "title": "Atlantis Native: página para jogar no navegador",
+          "url": "https://ripleyxlr8.github.io/atlantis-native/"
+        },
         {
           "title": "Ultimate Catalog of Web Game Ports",
           "url": "https://gitea.com/10224530/Ultimate-Catalog-Of-Web-Game-Ports"
         }
       ]
-    }
+    },
+    "label": { "shape": "disc", "color": "petroleo", "pattern": "aneis" }
   },
   {
     "id": "renegade-open-commando",
@@ -1833,17 +1900,24 @@
     },
     "port": {
       "name": "Open Commando",
-      "technique": "unknown",
-      "code_license": null
+      "technique": "source_port",
+      "code_license": null,
+      "based_on": "Código do motor de Renegade liberado pela EA sob GPL v3, levado para o navegador"
     },
     "rights": {
-      "status": "unknown",
+      "status": "byo_files",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "O site não traz os dados do jogo: confere e usa os da sua cópia. Não é afiliado à EA."
     },
     "requirements": {
-      "user_files": [],
-      "controls": []
+      "user_files": [
+        {
+          "what": "Arquivos de dados do Command & Conquer: Renegade",
+          "needed_for": "play",
+          "where": "da sua cópia do jogo"
+        }
+      ],
+      "controls": ["keyboard", "mouse"]
     },
     "links": {
       "play": "https://open-commando.netanelgilad.workers.dev/",
@@ -1851,12 +1925,18 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
-      "risk": null,
-      "reason": "Indicado como recriação para a web. Falta confirmar o que ela usa do jogo original.",
+      "state": "approved",
+      "risk": "low",
+      "reason": "Usa o motor que a EA liberou sob GPL e pede os dados da cópia do jogador.",
       "added": "2026-11-11",
-      "sources": []
-    }
+      "sources": [
+        {
+          "title": "Open Commando: página do port (plays with your own copy of the game's data)",
+          "url": "https://open-commando.netanelgilad.workers.dev/"
+        }
+      ]
+    },
+    "label": { "shape": "disc", "color": "anil", "pattern": "bolinhas" }
   },
   {
     "id": "bottleship-windows-1997-2004",
@@ -1869,14 +1949,14 @@
     "port": {
       "name": "BottleShip",
       "author": "jenissimo",
-      "based_on": "Roda jogos nativos de Windows da era DirectDraw e Direct3D 3 a 9",
-      "technique": "unknown",
+      "based_on": "Camada de compatibilidade que roda jogos nativos de Windows da era DirectDraw e Direct3D 3 a 9",
+      "technique": "emulation",
       "code_license": null
     },
     "rights": {
       "status": "byo_files",
       "content_license": null,
-      "summary": "Não é um jogo: é o ambiente que roda o jogo. Você fornece o instalador de uma cópia que é sua; os títulos vendidos sem DRM na GOG entram direto."
+      "summary": "Não é um jogo: é o ambiente que roda o jogo. A biblioteca online abre na hora demonstrações e jogos de distribuição livre; para os outros, você fornece o instalador de uma cópia sua."
     },
     "requirements": {
       "user_files": [
@@ -1886,20 +1966,24 @@
           "where": "de uma cópia sua, por exemplo o instalador offline da GOG"
         }
       ],
-      "controls": [],
+      "controls": ["keyboard", "mouse"],
       "notes": "Entre os jogáveis listados pelo projeto estão Max Payne, Need for Speed: Underground, Diablo II, StarCraft, Tomb Raider II e Morrowind. XIII ainda está em andamento."
     },
     "links": {
-      "play": null,
+      "play": "https://bottleship.happydog.games",
       "project": null,
       "source": "https://github.com/jenissimo/bottleship"
     },
     "curation": {
-      "state": "pending",
-      "risk": null,
-      "reason": "Ainda não se conhece um endereço público para abrir e usar. Entra na vitrine, com o selo Sua cópia, se houver um.",
+      "state": "approved",
+      "risk": "low",
+      "reason": "Distribui só o ambiente: a biblioteca online tem demonstrações e jogos de distribuição livre, e o resto depende da cópia do jogador.",
       "added": "2026-11-11",
       "sources": [
+        {
+          "title": "BottleShip: leia-me do projeto (we ship the emulator, not the games)",
+          "url": "https://raw.githubusercontent.com/jenissimo/bottleship/main/README.md"
+        },
         {
           "title": "BottleShip: lista de compatibilidade",
           "url": "https://raw.githubusercontent.com/jenissimo/bottleship/main/docs/compatibility.md"
@@ -1909,7 +1993,8 @@
           "url": "https://gitea.com/10224530/Ultimate-Catalog-Of-Web-Game-Ports"
         }
       ]
-    }
+    },
+    "label": { "shape": "web", "color": "limao", "pattern": "xadrez" }
   },
   {
     "id": "downhill-domination-revived",
@@ -1924,16 +2009,22 @@
     "port": {
       "name": "Downhill Revived",
       "author": "skuza-oss",
-      "technique": "unknown",
+      "technique": "decompilation",
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "byo_files",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "Não traz dados do jogo: a cada início lê a imagem do disco americano da sua cópia (SCUS-97177) e confere se é a original."
     },
     "requirements": {
-      "user_files": [],
+      "user_files": [
+        {
+          "what": "Imagem do disco americano (SCUS-97177)",
+          "needed_for": "play",
+          "where": "feita a partir do seu disco de PS2"
+        }
+      ],
       "controls": []
     },
     "links": {
@@ -1944,9 +2035,13 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Confirmado que pede a imagem do disco do jogador, mas o projeto distribui só versões para Windows e Linux. Continua em análise até haver uma versão de navegador com endereço público.",
       "added": "2026-11-11",
       "sources": [
+        {
+          "title": "Downhill Revived: leia-me do projeto (no game data; you need your own dump of the USA disc)",
+          "url": "https://raw.githubusercontent.com/skuza-oss/downhill-revived/main/README.md"
+        },
         {
           "title": "Ultimate Catalog of Web Game Ports",
           "url": "https://gitea.com/10224530/Ultimate-Catalog-Of-Web-Game-Ports"
@@ -1967,14 +2062,14 @@
     "port": {
       "name": "hit-and-run-web",
       "author": "Vheissu",
-      "technique": "source_port",
-      "based_on": "Código-fonte do jogo que vazou em 2021, levado para WebAssembly",
+      "technique": "reimplementation",
+      "based_on": "Reconstrução em Three.js com os dados do jogo convertidos do disco de PS2; não recompila o executável original",
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "O repositório e a versão no navegador trazem os modelos, texturas, áudio e vídeos originais, convertidos de uma imagem do disco de PS2."
     },
     "requirements": {
       "user_files": [],
@@ -1983,14 +2078,18 @@
     "links": {
       "play": null,
       "project": null,
-      "source": "https://github.com/Vheissu/hit-and-run-web"
+      "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Há mais de um port, todos derivados do código que vazou em 2021. Falta confirmar se trazem os dados do jogo.",
+      "reason": "Traz os dados do jogo comercial dentro do repositório, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": [
+        {
+          "title": "hit-and-run-web: leia-me do projeto (the repository includes the converted browser assets)",
+          "url": "https://raw.githubusercontent.com/Vheissu/hit-and-run-web/main/README.md"
+        },
         {
           "title": "Cultura Geek: Todos los juegos de PS2, PC y consola que podés jugar gratis en el navegador web",
           "url": "https://culturageek.com.ar/juegos-ps2-pc-navegador-web-gratis/"
@@ -2004,7 +2103,8 @@
           "url": "https://gitea.com/10224530/Ultimate-Catalog-Of-Web-Game-Ports"
         }
       ]
-    }
+    },
+    "label": { "shape": "disc", "color": "gema", "pattern": "grade" }
   },
   {
     "id": "animal-crossing-gamecube-web",
@@ -2426,12 +2526,18 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "byo_files",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "Não traz os arquivos do disco: monta o jogo a partir da ISO americana da sua cópia (SLUS-21126)."
     },
     "requirements": {
-      "user_files": [],
+      "user_files": [
+        {
+          "what": "ISO americana do NBA Street V3 (SLUS-21126)",
+          "needed_for": "play",
+          "where": "feita a partir do seu disco de PS2"
+        }
+      ],
       "controls": []
     },
     "links": {
@@ -2442,9 +2548,13 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Confirmado que pede a ISO da cópia do jogador. Continua em análise porque a versão de navegador roda no computador de cada um e não há endereço público para abrir.",
       "added": "2026-11-11",
       "sources": [
+        {
+          "title": "street-recomp-v3: leia-me do projeto (you need your own copy as an ISO file)",
+          "url": "https://raw.githubusercontent.com/recomp-code/street-recomp-v3/main/README.md"
+        },
         {
           "title": "Ultimate Catalog of Web Game Ports",
           "url": "https://gitea.com/10224530/Ultimate-Catalog-Of-Web-Game-Ports"
