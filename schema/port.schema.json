@@ -137,7 +137,7 @@
         "reason": { "description": "Por que a ficha está nesse estado e nesse risco.", "type": "string", "minLength": 1 },
         "added": { "type": "string", "format": "date" },
         "sources": {
-          "description": "De onde vieram as informações da ficha. Ficha aprovada ou rejeitada precisa de ao menos uma fonte.",
+          "description": "De onde vieram as informações da ficha. Ficha aprovada precisa de ao menos uma fonte. Ficha rejeitada também, ou de uma conferência à mão com nota em checks.jsonl.",
           "type": "array",
           "minItems": 0,
           "items": { "$ref": "#/$defs/source" }

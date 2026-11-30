@@ -48,7 +48,7 @@ STATE_LABELS = {
 # conferências de uma passagem caírem aqui, o problema é a rede do robô.
 NETWORK_REASONS = {"timeout", "dns_error", "connection_error", "tls_error"}
 # Motivos em que insistir não muda a resposta.
-FINAL_REASONS = {"ok", "bot_blocked", "not_found", "legal_block", "takedown_notice"}
+FINAL_REASONS = {"ok", "bot_blocked", "not_found", "legal_block", "takedown_notice", "parked_domain"}
 
 CHALLENGE_MARKERS = ("just a moment...", "challenge-platform", "cf-chl-", "attention required! | cloudflare")
 DNS_MARKERS = (
@@ -68,6 +68,16 @@ REMOVAL_SENTENCE = re.compile(
 )
 RIGHTS_WORDS = re.compile(r"dmca|takedown|take-down|copyright|cease and desist|legal request", re.I)
 SHORT_PAGE_CHARS = 4000
+# Página de estacionamento: o domínio responde 200, mas só mostra anúncios ou
+# a oferta de venda. A da GoDaddy chega ao robô como uma página mínima que
+# redireciona por script para /lander, que por sua vez carrega o "parking-lander".
+PARKING_MARKERS = (
+    'window.location.href="/lander',
+    "img1.wsimg.com/parking-lander",
+    "sedoparking.com",
+    "parkingcrew.net",
+)
+PARKING_MAX_BYTES = 20000
 
 
 @dataclass
@@ -107,6 +117,14 @@ def has_takedown_notice(body: str) -> bool:
     return len(text) <= SHORT_PAGE_CHARS and bool(REMOVAL_SENTENCE.search(text)) and bool(RIGHTS_WORDS.search(text))
 
 
+def is_parked_domain(body: str) -> bool:
+    """Página curta de estacionamento de domínio (GoDaddy, Sedo, ParkingCrew)."""
+    if len(body) > PARKING_MAX_BYTES:
+        return False
+    head = body.lower()
+    return any(marker.lower() in head for marker in PARKING_MARKERS)
+
+
 def classify(probe: Probe) -> Verdict:
     """Traduz a resposta em estado (para a luz da capa) e motivo (para a análise)."""
     if probe.error == "timeout":
@@ -124,6 +142,8 @@ def classify(probe: Probe) -> Verdict:
     if 200 <= status < 300:
         if is_bot_challenge(probe):
             return Verdict("unverified", "bot_blocked", "O site respondeu com um desafio contra robôs.")
+        if is_parked_domain(probe.body):
+            return Verdict("offline", "parked_domain", "O domínio virou página estacionada, sem o jogo.")
         if has_takedown_notice(probe.body):
             return Verdict("unstable", "takedown_notice", "A página mostra um aviso de remoção. Conferir à mão.")
         return Verdict("online", "ok")

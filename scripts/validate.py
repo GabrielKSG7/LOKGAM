@@ -67,6 +67,8 @@ def rule_errors(ports: list[dict], events: list[dict], checks: list[dict]) -> li
         if c["port_id"] not in known:
             errors.append(f"checks: port_id desconhecido: {c['port_id']}")
     checked = {c["port_id"] for c in checks}
+    # Conferência à mão com nota vale como fonte só para rejeitar: rejeitar só tira o link.
+    seen_by_hand = {c["port_id"] for c in checks if c.get("method") == "manual" and c.get("note")}
     by_id = {p["id"]: p for p in ports}
 
     for p in ports:
@@ -96,8 +98,10 @@ def rule_errors(ports: list[dict], events: list[dict], checks: list[dict]) -> li
                 errors.append(f"{pid}: selo '{status}' não combina com arquivo exigido para jogar")
         if state == "rejected" and p["links"]["play"]:
             errors.append(f"{pid}: ficha rejeitada não guarda links.play")
-        if state != "pending" and not p["curation"]["sources"]:
-            errors.append(f"{pid}: ficha aprovada ou rejeitada precisa de fonte")
+        if state == "approved" and not p["curation"]["sources"]:
+            errors.append(f"{pid}: ficha aprovada precisa de fonte publicada")
+        if state == "rejected" and not p["curation"]["sources"] and pid not in seen_by_hand:
+            errors.append(f"{pid}: ficha rejeitada precisa de fonte publicada ou de conferência à mão com nota")
         if state == "rejected" and "label" not in p:
             errors.append(f"{pid}: ficha rejeitada sem capa (label)")
         route = p.get("own_copy_route")

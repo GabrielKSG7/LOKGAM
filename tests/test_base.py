@@ -71,6 +71,19 @@ def test_decided_port_needs_a_source_but_a_pending_one_does_not():
     assert not any("fonte" in line for line in errors_for(port))
 
 
+def test_a_manual_check_can_reject_but_never_approve():
+    port = approved_port()
+    port["curation"]["sources"] = []
+    by_hand = [{"port_id": port["id"], "method": "manual", "note": "Abre o jogo sem pedir arquivo."}]
+    assert any("fonte" in line for line in errors_for(port, by_hand))
+    port["curation"].update(state="rejected", risk=None)
+    port["links"]["play"] = None
+    assert not any("fonte" in line for line in errors_for(port, by_hand))
+    # Sem nota, ou feita pelo robô, a conferência não diz o que se viu.
+    assert any("fonte" in line for line in errors_for(port, [{"port_id": port["id"], "method": "manual"}]))
+    assert any("fonte" in line for line in errors_for(port, [{**by_hand[0], "method": "link_checker"}]))
+
+
 def catalog(**changes):
     row = {"id": "x", "name": "X", "kind": "directory", "hosts_games": False, "url": "https://example.org/",
            "summary": "s", "added": "2026-11-11", "sources": [{"title": "t", "url": "https://example.org/fonte"}]}

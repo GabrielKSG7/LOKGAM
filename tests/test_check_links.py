@@ -10,10 +10,24 @@ import pytest
 import requests
 
 import check_links
-from check_links import Probe, check_url, classify, has_takedown_notice, network_is_down, run, summary_line
+from check_links import (
+    Probe, check_url, classify, has_takedown_notice, is_parked_domain, network_is_down, run, summary_line,
+)
 
 GAME_PAGE = "<html><head><title>Jogo</title></head><body><canvas id='tela'></canvas></body></html>"
 CHALLENGE_PAGE = "<html><head><title>Just a moment...</title></head><body><script src='/cdn-cgi/challenge-platform/x.js'></script></body></html>"
+# O que a GoDaddy entrega a quem não roda script: um redirecionamento para /lander,
+# e a página /lander, que monta os anúncios com o "parking-lander".
+GODADDY_ROOT = (
+    '<!DOCTYPE html><html><head><script>window.onload=function(){window.location.href='
+    '"/lander?oref=https%3A%2F%2Fexemplo.online%2Flander"}</script></head></html>'
+)
+GODADDY_LANDER = (
+    '<!doctype html><html lang="en"><head><script>window.LANDER_SYSTEM="PW"</script>'
+    '<script>window._trfd=window._trfd||[],window._trfd.push({ap:"parking"})</script>'
+    '<script defer="defer" src="https://img1.wsimg.com/parking-lander/static/js/main.js"></script>'
+    '</head><body><div id="root"></div></body></html>'
+)
 REMOVAL_PAGE = "<html><body><p>This game was removed from the website due to a DMCA takedown request from Take-Two.</p></body></html>"
 
 
@@ -24,6 +38,8 @@ REMOVAL_PAGE = "<html><body><p>This game was removed from the website due to a D
         (Probe(status=204), "online", "ok"),
         (Probe(status=200, body=CHALLENGE_PAGE), "unverified", "bot_blocked"),
         (Probe(status=200, body=REMOVAL_PAGE), "unstable", "takedown_notice"),
+        (Probe(status=200, body=GODADDY_ROOT), "offline", "parked_domain"),
+        (Probe(status=200, body=GODADDY_LANDER), "offline", "parked_domain"),
         (Probe(status=401), "unverified", "bot_blocked"),
         (Probe(status=403, body="Access denied"), "unverified", "bot_blocked"),
         (Probe(status=403, headers={"cf-mitigated": "challenge"}), "unverified", "bot_blocked"),
@@ -80,6 +96,25 @@ def test_takedown_notice_detected(body):
 )
 def test_takedown_notice_not_detected(body):
     assert not has_takedown_notice(body)
+
+
+@pytest.mark.parametrize("body", [GODADDY_ROOT, GODADDY_LANDER, '<frameset><frame src="https://sedoparking.com/x"></frameset>'])
+def test_parked_domain_detected(body):
+    assert is_parked_domain(body)
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        GAME_PAGE,
+        # Jogo de estacionar carro não é domínio estacionado.
+        "<html><head><title>Parking Mania</title></head><body><canvas></canvas><p>Park the car.</p></body></html>",
+        # Página longa que só cita um estacionador (um fórum, uma notícia).
+        "<p>sedoparking.com</p>" + "<p>texto de um fórum bem longo</p>" * 1000,
+    ],
+)
+def test_parked_domain_not_detected(body):
+    assert not is_parked_domain(body)
 
 
 class Handler(BaseHTTPRequestHandler):

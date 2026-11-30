@@ -1182,9 +1182,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "A reportagem não diz se o site traz os dados do jogo ou se pede os arquivos da sua cópia."
+      "summary": "O site traz o jogo, menos as músicas licenciadas, sem pedir a cópia do jogador."
     },
     "requirements": {
       "user_files": [],
@@ -1196,9 +1196,9 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: o site é um projeto de fãs, sem ligação com a EA, que abre o jogo só com um nome de jogador. Avisa que as músicas licenciadas não vêm incluídas, o que indica que o resto vem. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -1206,7 +1206,8 @@
           "url": "https://culturageek.com.ar/juegos-ps2-pc-navegador-web-gratis/"
         }
       ]
-    }
+    },
+    "label": { "shape": "disc", "color": "anil", "pattern": "triangulos" }
   },
   {
     "id": "nfs-most-wanted-plakmp",
@@ -1225,9 +1226,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "A reportagem não diz se o site traz os dados do jogo ou se pede os arquivos da sua cópia."
+      "summary": "O site baixa os arquivos do jogo por conta própria, sem pedir a cópia do jogador."
     },
     "requirements": {
       "user_files": [],
@@ -1239,9 +1240,9 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: ao abrir, o site já começa a baixar os arquivos do jogo sem pedir nada, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -1249,7 +1250,8 @@
           "url": "https://culturageek.com.ar/juegos-ps2-pc-navegador-web-gratis/"
         }
       ]
-    }
+    },
+    "label": { "shape": "disc", "color": "gema", "pattern": "espinha" }
   },
   {
     "id": "dbz-budokai-web-online",
@@ -2138,9 +2140,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "A cópia jogável fica num portal que traz os jogos, sem pedir a cópia do jogador."
     },
     "requirements": {
       "user_files": [],
@@ -2152,9 +2154,9 @@
       "source": "https://github.com/web-ports/ac-gamecube"
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: a cópia indicada fica num portal de jogos retrô que oferece catálogos de PS1, PS2, N64, GameCube e outros consoles para jogar direto, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2162,7 +2164,8 @@
           "url": "https://gitea.com/10224530/Ultimate-Catalog-Of-Web-Game-Ports"
         }
       ]
-    }
+    },
+    "label": { "shape": "disc", "color": "limao", "pattern": "bolinhas" }
   },
   {
     "id": "gta-iii-web",
@@ -2225,9 +2228,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "O site transmite a imagem do disco do jogo, sem pedir a cópia do jogador."
     },
     "requirements": {
       "user_files": [],
@@ -2239,12 +2242,13 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: o site abre o jogo no navegador e transmite a imagem do disco (4,34 GB) sem pedir arquivo, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": []
-    }
+    },
+    "label": { "shape": "disc", "color": "abobora", "pattern": "barras" }
   },
   {
     "id": "dbz-budokai-3-web",
@@ -2420,9 +2424,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "O site carrega o jogo sozinho, sem pedir a cópia do jogador."
     },
     "requirements": {
       "user_files": [],
@@ -2434,12 +2438,13 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: o site promete jogo grátis no navegador, sem instalação e com carga automática, sem pedir arquivo, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": []
-    }
+    },
+    "label": { "shape": "disc", "color": "grama", "pattern": "xadrez" }
   },
   {
     "id": "ssx-3-web",
@@ -2997,9 +3002,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "A página roda o jogo com os dados originais da Microsoft, sem pedir a cópia do jogador."
     },
     "requirements": {
       "user_files": [],
@@ -3011,12 +3016,13 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: a página no itch.io roda a decompilação no navegador e oferece um APK, sem pedir os arquivos do jogo original da Microsoft. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": []
-    }
+    },
+    "label": { "shape": "disc", "color": "ceu", "pattern": "aneis" }
   },
   {
     "id": "counter-strike-surf-web",
@@ -3069,9 +3075,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "O site usa texturas, modelos e sons de Counter-Strike: Source e Half-Life 2, sem pedir a cópia do jogador."
     },
     "requirements": {
       "user_files": [],
@@ -3083,12 +3089,13 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: o site diz que não é preciso ter Counter-Strike: Source nem Steam, e os créditos dizem que usa texturas, modelos e sons de Counter-Strike: Source e Half-Life 2, da Valve. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": []
-    }
+    },
+    "label": { "shape": "disc", "color": "oliva", "pattern": "hachura" }
   },
   {
     "id": "counter-strike-2-cs2go",
@@ -3143,9 +3150,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "O site carrega o jogo, que segue à venda, sem pedir a cópia do jogador."
     },
     "requirements": {
       "user_files": [],
@@ -3157,12 +3164,13 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: o site se apresenta como port não oficial e já carrega o jogo ao abrir, sem pedir arquivo. O jogo segue à venda. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": []
-    }
+    },
+    "label": { "shape": "disc", "color": "chiclete", "pattern": "bolinhas" }
   },
   {
     "id": "gta-v-grandv",
@@ -3180,9 +3188,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "O site carrega o jogo sem pedir a cópia do jogador."
     },
     "requirements": {
       "user_files": [],
@@ -3194,12 +3202,13 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: o lançador oferece os modos história e sandbox e carrega o jogo sem pedir arquivo, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": []
-    }
+    },
+    "label": { "shape": "disc", "color": "grafite", "pattern": "grade" }
   },
   {
     "id": "cod-black-ops-zombies-web",
@@ -3216,9 +3225,9 @@
       "code_license": null
     },
     "rights": {
-      "status": "unknown",
+      "status": "bundled",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "Refeito por fãs com a arte do jogo, sem pedir a cópia do jogador e sem aval da Activision."
     },
     "requirements": {
       "user_files": [],
@@ -3230,9 +3239,9 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
+      "state": "rejected",
       "risk": null,
-      "reason": "Conferência à mão em 30/11/2026: o site é um jogo refeito por fãs que usa a arte de capa de Black Ops e abre sem pedir arquivo, sem ligação com a Activision. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
+      "reason": "Traz o jogo comercial sem pedir a cópia do jogador, conforme a conferência à mão de 30/11/2026, então fica só a ficha, sem link.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -3240,7 +3249,8 @@
           "url": "https://www.tweaktown.com/news/113993/you-can-now-play-skate-3-black-ops-and-20-classic-games-in-your-web-browser/index.html"
         }
       ]
-    }
+    },
+    "label": { "shape": "disc", "color": "tomate", "pattern": "grade" }
   },
   {
     "id": "resident-evil-outbreak-web",

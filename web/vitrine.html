@@ -532,6 +532,10 @@ button.selo[aria-pressed="true"]{transform:rotate(-2deg);box-shadow:0 2px 0 var(
       '</ol></section>' : '';
   }
   function fontesHTML(p) {
+    if (!p.curation.sources.length) {
+      return p.by_hand ? '<p class="fontes">Fonte desta ficha: ' + esc(p.by_hand.note) + ' (' + data(p.by_hand.checked_at) +
+        '). O endereço do site não é guardado.</p>' : '';
+    }
     return '<p class="fontes">Fontes desta ficha: ' + p.curation.sources.map(function (f) {
       return '<a href="' + esc(f.url) + '" rel="noopener noreferrer">' + esc(f.title) + '</a>';
     }).join(' · ') + '</p>';

@@ -57,6 +57,7 @@
         "connection_error",
         "tls_error",
         "takedown_notice",
+        "parked_domain",
         "other_http",
         null
       ]
