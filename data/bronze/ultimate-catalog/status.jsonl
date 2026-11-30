@@ -78,11 +78,11 @@
 {"key": "clustertruck", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "command-conquer-generals-wasm-com-br", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "command-conquer-generals-zero-hour", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "command-conquer-red-alert-2", "state": "unverified", "reason": "bot_blocked", "http_status": 200, "since": "2026-11-28T13:35:14Z"}
+{"key": "command-conquer-red-alert-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
 {"key": "command-conquer-renegade-open-commando", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "commander-keen", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "counter-strike-1-6-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "counter-strike-2-cs2go-three-js", "state": "unverified", "reason": "bot_blocked", "http_status": 429, "since": "2026-11-12T01:29:08Z"}
+{"key": "counter-strike-2-cs2go-three-js", "state": "unverified", "reason": "bot_blocked", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "counter-strike-2019", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "counter-strike-gstrike", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "counter-strike-half-life-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -133,7 +133,7 @@
 {"key": "doom-multiplayer", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "doom-wasoom", "state": "offline", "reason": "dns_error", "http_status": null, "since": "2026-11-21T12:59:43Z"}
 {"key": "doom-webdoom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "dos-zone", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-11-28T13:35:14Z"}
+{"key": "dos-zone", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
 {"key": "downhill-domination", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "dragon-ball-z-budokai-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "dragon-ball-z-budokai-3", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -251,7 +251,7 @@
 {"key": "heroes-of-might-and-magic-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "heroes-of-might-and-magic-ii-fheroes2-rgc-zone", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "heroes-of-might-and-magic-iv-homm4recomp", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
-{"key": "hexen-ii", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-11-28T13:35:14Z"}
+{"key": "hexen-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
 {"key": "hexen-ii-hexenwail", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "hollow-knight", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "hollow-knight-dezm0n-web-port", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
@@ -309,7 +309,7 @@
 {"key": "marvel-vs-capcom-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "master-of-defence", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "mechcommander-2-mc2-rust", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "medabots-ax", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "medabots-ax", "state": "offline", "reason": "dns_error", "http_status": null, "since": "2026-11-30T16:10:21Z"}
 {"key": "metal-gear-solid-shadow-moses-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "midnight-club-3-dub-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "midnight-club-3-dub-edition-mc3-web-study", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-28T13:35:14Z"}
@@ -433,7 +433,7 @@
 {"key": "road-rash-three-js", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "rocks-n-diamonds", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "rollercoaster-tycoon-2-openrct2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "rolling-sky-web-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "rolling-sky-web-port", "state": "unverified", "reason": "bot_blocked", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
 {"key": "rugby-08-mitchivin", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "rugrats-scavenger-hunt-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "runescape-classic", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-11-12T01:29:08Z"}
