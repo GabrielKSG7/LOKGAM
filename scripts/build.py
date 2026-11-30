@@ -61,13 +61,14 @@ def gold_payload() -> dict | None:
 
 
 def evolution_payload() -> dict:
-    """O que a página de evolução mostra: a base dia a dia, por plataforma, os novos e os quebrados."""
+    """O que a página de evolução mostra: a base dia a dia, por plataforma, quanto os ports duram, os novos e os quebrados."""
     read = lambda name: json.loads((GOLD / f"{name}.json").read_text(encoding="utf-8"))
     return {
         "repo": REPO_URL,
         "days": sorted(read("evolution_daily"), key=lambda row: row["day"]),
         "platforms": read("platform_summary"),
         "new_ports": read("new_ports"),
+        "survival": read("survival"),
         # Quebrados: sem os títulos marcados como adultos ou sensíveis, e sem chave nem endereço.
         "broken": [
             {k: row[k] for k in ("title", "platform", "is_console", "play_host", "started_at", "started_basis", "collective")}
