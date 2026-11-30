@@ -98,7 +98,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "rows": 1059,
-      "bytes": 166062,
+      "bytes": 166038,
       "schema": {
         "fields": [
           {
@@ -189,7 +189,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "rows": 72,
-      "bytes": 15208,
+      "bytes": 16378,
       "schema": {
         "fields": [
           {

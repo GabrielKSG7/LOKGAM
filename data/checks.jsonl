@@ -931,3 +931,5 @@
 {"port_id": "arx-fatalis-arxwasm", "checked_at": "2026-11-30T08:26:08Z", "state": "unverified", "reason": "bot_blocked", "method": "link_checker", "http_status": 403, "response_ms": 547, "note": "O site barrou o robô (HTTP 403)."}
 {"port_id": "duke-nukem-3d-build-engine-web", "checked_at": "2026-11-30T08:26:08Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 889}
 {"port_id": "renegade-open-commando", "checked_at": "2026-11-30T08:26:08Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 323}
+{"port_id": "atlantis-the-lost-tales-native", "checked_at": "2026-11-30", "state": "online", "method": "manual", "http_status": 200, "note": "Página aberta à mão: carrega e pede a pasta da cópia do jogador."}
+{"port_id": "bottleship-windows-1997-2004", "checked_at": "2026-11-30", "state": "online", "method": "manual", "http_status": 200, "note": "Página aberta à mão: carrega a biblioteca do BottleShip."}
