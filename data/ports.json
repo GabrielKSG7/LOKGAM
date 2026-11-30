@@ -1198,7 +1198,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Falta confirmar de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o site é um projeto de fãs, sem ligação com a EA, que abre o jogo só com um nome de jogador. Avisa que as músicas licenciadas não vêm incluídas, o que indica que o resto vem. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -1241,7 +1241,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Falta confirmar a técnica e de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: ao abrir, o site já começa a baixar os arquivos do jogo sem pedir nada, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -1786,7 +1786,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicado como demonstração jogável. Falta confirmar que o site traz só a demo e o que pede para o jogo completo.",
+      "reason": "Conferência à mão em 30/11/2026: a raiz do site recusou o acesso (403). Continua em análise até dar para ver se traz só a demo.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -1803,17 +1803,25 @@
     },
     "port": {
       "name": "Build Engine Web Showcase",
-      "technique": "unknown",
-      "code_license": null
+      "technique": "source_port",
+      "code_license": null,
+      "based_on": "Ports de código aberto dos motores (EDuke32, NBlood, Rednukem e VoidSW) levados para o navegador"
     },
     "rights": {
-      "status": "unknown",
+      "status": "byo_files",
       "content_license": null,
-      "summary": "Ainda não deu para confirmar se o site pede os arquivos da sua cópia ou se já traz o jogo."
+      "summary": "Não traz os jogos: você escolhe o arquivo GRP ou a pasta da sua cópia, o site confere qual jogo é e só então libera o PLAY."
     },
     "requirements": {
-      "user_files": [],
-      "controls": []
+      "user_files": [
+        {
+          "what": "Arquivo GRP ou pasta do jogo (por exemplo DUKE3D.GRP, BLOOD.RFF ou SW.GRP)",
+          "needed_for": "play",
+          "where": "da sua cópia do jogo"
+        }
+      ],
+      "controls": ["keyboard", "mouse"],
+      "notes": "Também roda Blood, Redneck Rampage, Shadow Warrior, NAM, WW2 GI e outros jogos do mesmo motor, cada um com os arquivos da sua cópia."
     },
     "links": {
       "play": "https://buildenginegames.online/",
@@ -1821,12 +1829,18 @@
       "source": null
     },
     "curation": {
-      "state": "pending",
-      "risk": null,
-      "reason": "Reúne vários jogos do mesmo motor (Duke Nukem 3D, Blood, Shadow Warrior, Powerslave). Falta confirmar, jogo a jogo, se roda o shareware ou a versão completa.",
+      "state": "approved",
+      "risk": "low",
+      "reason": "Os motores são ports de código aberto e o site não traz os jogos: pede o arquivo GRP ou a pasta da cópia do jogador e confere o jogo antes de liberar.",
       "added": "2026-11-11",
-      "sources": []
-    }
+      "sources": [
+        {
+          "title": "Build Engine Games Web Showcase: página do port (drop your GRP or game folder, we verify ownership, then play)",
+          "url": "https://buildenginegames.online/"
+        }
+      ]
+    },
+    "label": { "shape": "disc", "color": "tomate", "pattern": "hachura" }
   },
   {
     "id": "atlantis-the-lost-tales-native",
@@ -2140,7 +2154,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "O código vem da decompilação da versão de GameCube, mas as cópias jogáveis ficam em portais que hospedam jogos. Falta confirmar de onde vêm os dados.",
+      "reason": "Conferência à mão em 30/11/2026: a cópia indicada fica num portal de jogos retrô que oferece catálogos de PS1, PS2, N64, GameCube e outros consoles para jogar direto, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2182,7 +2196,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Existem várias cópias no ar. A da DOS Zone voltou pedindo que o jogador envie os arquivos do jogo; falta confirmar o endereço e as outras.",
+      "reason": "Conferência à mão em 30/11/2026: a cópia do wasm.rip fica num catálogo de ports de jogos comerciais que avisa que a primeira carga baixa o jogo inteiro. A da DOS Zone pede os arquivos do jogador. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2227,7 +2241,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicação recebida pelo projeto, ainda sem fonte independente. Falta confirmar que o port existe como descrito e de onde vêm os dados do jogo.",
+      "reason": "Conferência à mão em 30/11/2026: o site abre o jogo no navegador e transmite a imagem do disco (4,34 GB) sem pedir arquivo, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -2263,7 +2277,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2304,7 +2318,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2345,7 +2359,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2386,7 +2400,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicação recebida pelo projeto, ainda sem fonte independente. Falta confirmar que o port existe como descrito e de onde vêm os dados do jogo.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -2422,7 +2436,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicação recebida pelo projeto, ainda sem fonte independente. Falta confirmar que o port existe como descrito e de onde vêm os dados do jogo.",
+      "reason": "Conferência à mão em 30/11/2026: o site promete jogo grátis no navegador, sem instalação e com carga automática, sem pedir arquivo, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -2458,7 +2472,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2499,7 +2513,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2593,7 +2607,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2634,7 +2648,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2675,7 +2689,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2716,7 +2730,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2757,7 +2771,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado era uma página estacionada da GoDaddy, sem jogo. Continua em análise até aparecer um endereço com o port.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2837,7 +2851,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Aparece em catálogo de ports, mas falta fonte que diga de onde vêm os dados do jogo. Se o site já traz o jogo, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o endereço do catálogo não traz o caminho do port, e a raiz do domínio não tem página. Continua em análise.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2879,7 +2893,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "A reportagem diz que o port segue no ar, mas não como ele obtém os dados do jogo. Outro port do mesmo autor, o de Mortal Kombat 9, caiu por notificação de direitos.",
+      "reason": "Conferência à mão em 30/11/2026: o domínio indicado não carregou. Continua em análise.",
       "added": "2026-11-11",
       "sources": [
         {
@@ -2999,7 +3013,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicação recebida pelo projeto, ainda sem fonte independente. Falta confirmar que o port existe como descrito e de onde vêm os dados do jogo.",
+      "reason": "Conferência à mão em 30/11/2026: a página no itch.io roda a decompilação no navegador e oferece um APK, sem pedir os arquivos do jogo original da Microsoft. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -3035,7 +3049,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicação recebida pelo projeto, ainda sem fonte independente. Falta confirmar que o port existe como descrito e de onde vêm os dados do jogo.",
+      "reason": "Conferência à mão em 30/11/2026: o site abre servidores para jogar sem pedir arquivo, mas a página de créditos não abriu e nada diz de onde vem o conteúdo. Continua em análise.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -3071,7 +3085,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicação recebida pelo projeto, ainda sem fonte independente. Falta confirmar que o port existe como descrito e de onde vêm os dados do jogo.",
+      "reason": "Conferência à mão em 30/11/2026: o site diz que não é preciso ter Counter-Strike: Source nem Steam, e os créditos dizem que usa texturas, modelos e sons de Counter-Strike: Source e Half-Life 2, da Valve. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -3109,7 +3123,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicação recebida pelo projeto, ainda sem fonte independente. Falta confirmar que o port existe como descrito e de onde vêm os dados do jogo.",
+      "reason": "Conferência à mão em 30/11/2026: o site baixa os arquivos do jogo ao abrir, sem pedir nada, mas não diz de onde vem o conteúdo. Continua em análise.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -3145,7 +3159,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicação recebida pelo projeto, descrita como port completo de um jogo que ainda está à venda. Sem fonte independente; se confirmar, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o site se apresenta como port não oficial e já carrega o jogo ao abrir, sem pedir arquivo. O jogo segue à venda. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -3182,7 +3196,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "Indicação recebida pelo projeto: seria um ambiente de navegador que transmite os arquivos do jogo. Sem fonte independente; se confirmar, vira ficha sem link.",
+      "reason": "Conferência à mão em 30/11/2026: o lançador oferece os modos história e sandbox e carrega o jogo sem pedir arquivo, o que indica que traz o jogo. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": []
     }
@@ -3218,7 +3232,7 @@
     "curation": {
       "state": "pending",
       "risk": null,
-      "reason": "A imprensa cita o modo Zombies rodando no navegador, inclusive no celular, mas não diz de onde vêm os dados. A Activision já notificou ports de Call of Duty.",
+      "reason": "Conferência à mão em 30/11/2026: o site é um jogo refeito por fãs que usa a arte de capa de Black Ops e abre sem pedir arquivo, sem ligação com a Activision. Continua em análise só porque a regra pede uma fonte publicada, e o endereço do site não pode ser gravado. Com uma fonte, vira ficha sem link.",
       "added": "2026-11-11",
       "sources": [
         {
