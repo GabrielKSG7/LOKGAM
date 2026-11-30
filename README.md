@@ -36,7 +36,7 @@ O projeto nasceu como uma vitrine no espírito do Click Jogos e do FRIV, e a vit
 - **Regras de curadoria executáveis:** `validate.py` recusa a base inteira se uma ficha violar o JSON Schema ou uma regra editorial (por exemplo, port que embute jogo comercial nunca vai para a vitrine com link).
 - **Disponibilidade medida com honestidade:** site que barra o robô é "não conferido", não "fora do ar", e não entra na conta.
 - **Dados abertos:** as tabelas saem em CSV com um `datapackage.json` (padrão Frictionless) que descreve cada coluna, publicados em [/dados/](https://gabrielksg7.github.io/LOKGAM/dados/) a cada execução dos robôs.
-- **155 testes** e um CI que falha se o site publicado não bater com o que a base gera.
+- **163 testes** e um CI que falha se o site publicado não bater com o que a base gera.
 
 O projeto é um protótipo em evolução.
 
@@ -147,11 +147,13 @@ Cada conferência tem um **estado**, que é o que a luz da capa mostra, e um **m
 | 5xx | `unstable` | `server_error` |
 | Sem resposta a tempo, conexão recusada, certificado inválido | `unstable` | `timeout`, `connection_error`, `tls_error` |
 | 2xx em página curta que diz que o jogo foi removido | `unstable` | `takedown_notice` |
+| 2xx em página de domínio estacionado (GoDaddy, Sedo, ParkingCrew) | `offline` | `parked_domain` |
 
 Decisões que valem saber:
 
 - **Site que barra o robô não é site fora do ar.** A conferência fica como "não conferido" e não entra na conta de disponibilidade.
 - **Falha passageira ganha mais duas tentativas.** Bloqueio, 404 e aviso de remoção não: insistir não muda a resposta.
+- **Domínio estacionado é port fora do ar.** A página responde 200, mas só mostra anúncios ou a oferta de venda do domínio. Sem essa regra, o robô contava como "no ar".
 - **Aviso de remoção pede conferência à mão.** O robô marca como instável e avisa na ficha, em vez de declarar o port morto sozinho.
 - **Robô sem rede não grava nada.** Se todas as conferências de uma passagem falharem por erro de rede, o script sai com erro e a base fica como estava.
 

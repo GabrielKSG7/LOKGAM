@@ -18,11 +18,11 @@
       "enum": ["online", "unstable", "offline", "unverified"]
     },
     "reason": {
-      "description": "Por que a conferência deu esse estado, para análise. ok: resposta normal. bot_blocked: o site barrou o robô (401, 403, 429 ou desafio). not_found: 404 ou 410. legal_block: 451. server_error: 5xx. timeout, dns_error, connection_error, tls_error: falhas de rede. takedown_notice: a página mostra aviso de remoção. other_http: qualquer outra resposta. Obrigatório nas linhas do robô.",
+      "description": "Por que a conferência deu esse estado, para análise. ok: resposta normal. bot_blocked: o site barrou o robô (401, 403, 429 ou desafio). not_found: 404 ou 410. legal_block: 451. server_error: 5xx. timeout, dns_error, connection_error, tls_error: falhas de rede. takedown_notice: a página mostra aviso de remoção. parked_domain: o domínio virou página estacionada (anúncios ou oferta de venda). other_http: qualquer outra resposta. Obrigatório nas linhas do robô.",
       "enum": [
         "ok", "bot_blocked", "not_found", "legal_block", "server_error",
         "timeout", "dns_error", "connection_error", "tls_error",
-        "takedown_notice", "other_http"
+        "takedown_notice", "parked_domain", "other_http"
       ]
     },
     "method": {
