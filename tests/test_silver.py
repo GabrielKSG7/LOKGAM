@@ -132,6 +132,42 @@ def test_games_get_platform_origin_and_compatibility():
     assert (games["driver-2"]["ports"], games["driver-2"]["ficha_ids"], games["driver-2"]["console"]) == (0, ["só-ficha"], True)
 
 
+def test_manual_links_group_names_the_title_does_not_join():
+    entries = [entry("Space Cadet", "https://a.example/"), entry("3D Pinball for Windows - Space Cadet", "https://b.example/"),
+               entry("sm64plus webport PoC", "https://c.example/"), entry("Doom 3 Demo", "https://d.example/")]
+    links = [{"title": "Space Cadet", "game": "3D Pinball for Windows - Space Cadet"},
+             {"title": "sm64plus webport PoC", "game": "Super Mario 64"}, {"title": "Doom 3 Demo", "game": "Doom 3"}]
+    reference = [{"title": "3D Pinball for Windows - Space Cadet", "platform": "PC"}, {"title": "Super Mario 64", "platform": "N64"}]
+    ports, games = silver.build_silver(SOURCES, bronze(entries), [], reference, links)
+    by_key = {p["id"].split(":")[1]: p for p in ports}
+    assert by_key["space-cadet"]["game_id"] == "3d-pinball-for-windows-space-cadet"
+    assert {g["id"] for g in games} == {"3d-pinball-for-windows-space-cadet", "super-mario-64", "doom-3"}
+    pinball, mario, doom = (next(g for g in games if g["id"] == i) for i in ("3d-pinball-for-windows-space-cadet", "super-mario-64", "doom-3"))
+    assert (pinball["ports"], pinball["origin"], pinball["console"]) == (2, "PC", False)
+    # O jogo que só existe pela ligação leva o nome da ligação, não o do port.
+    assert (mario["title"], mario["origin"], mario["console"]) == ("Super Mario 64", "N64", True)
+    assert (doom["title"], doom["origin"]) == ("Doom 3", None)
+
+
+@pytest.mark.parametrize("platform, console", [("PC", False), ("Amiga", False), ("Mobile", False), ("Web", False), ("Arcade", True), ("PICO-8", True)])
+def test_console_is_false_for_computer_phone_and_browser(platform, console):
+    _, games = build([entry("Jogo", "https://a.example/")], reference=[{"title": "Jogo", "platform": platform}])
+    assert games["jogo"]["console"] is console
+
+
+def test_link_errors():
+    ids = {"quake"}
+    assert validate.link_errors([{"title": "Quake TG", "game": "Quake"}], ids) == []
+    errors = validate.link_errors([
+        {"title": "Quake TG", "game": "Quake"}, {"title": "Quake  TG", "game": "Quake"},  # mesma chave duas vezes
+        {"title": "Doom!", "game": "Doom"},                                              # não muda a chave
+        {"title": "FNAF", "game": "FNAF 1"}, {"title": "FNAF 1", "game": "Five Nights at Freddy's"},  # cadeia
+        {"title": "Quake", "game": "Quake 1"},                                           # nome ligado está na referência
+    ], ids)
+    assert any("duas vezes" in e for e in errors) and any("não muda nada" in e for e in errors)
+    assert any("aponte direto" in e for e in errors) and any("classifique o jogo final" in e for e in errors)
+
+
 def test_base_summary():
     entries = [entry("Super Mario 64 (a)", "https://a.example/"), entry("Super Mario 64 (b)", "https://b.example/"), entry("Quake", "https://c.example/"),
                entry("Sex with Hitler", "https://d.example/"), entry("Sex with Hitler (2)", "https://e.example/"), entry("Sex with Hitler (3)", "https://f.example/")]

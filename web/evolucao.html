@@ -106,7 +106,7 @@
     <dl class="notas">
       <div><dt>De onde vem</dt><dd>Um robô coleta o catálogo uma vez por dia e grava só o que mudou: entradas que chegaram, saíram ou trocaram de endereço. Outro confere se cada versão jogável responde e grava só as trocas de situação. A lista de cada dia é refeita a partir desses registros.</dd></div>
       <div><dt>Um port</dt><dd>Entradas que apontam para o mesmo endereço jogável contam como um port. O jogo de cada port vem do nome, sem o que a lista põe entre parênteses.</dd></div>
-      <div><dt>Console de origem</dt><dd>Vem das fichas curadas e de uma tabela de referência mantida à mão. O que não está em nenhuma das duas aparece como "Não classificado": é a maior parte, e muita coisa ali é jogo de PC.</dd></div>
+      <div><dt>Console de origem</dt><dd>Vem das fichas curadas e de uma tabela de referência mantida à mão, com a plataforma em que cada jogo saiu primeiro: console, fliperama, computador (PC ou Amiga), celular ou navegador. Uma tabela de ligações manuais junta nomes que a lista escreve de jeitos diferentes, como demos, edições e nomes de port. O que não está em nenhuma delas aparece como "Não classificado". A classificação é editorial e pode ter erros.</dd></div>
       <div><dt>"Chegaram"</dt><dd>Só conta como novo o port que apareceu depois da primeira coleta, de 11/11/2026. Os que já estavam lá têm data desconhecida.</dd></div>
       <div><dt>Quebrado</dt><dd>Versão que respondeu com erro ou não respondeu na última conferência. Não diz se o jogo funciona quando a página abre.</dd></div>
       <div><dt>Os números</dt><dd>Tabelas em <a id="dado-gold" href="#">data/gold</a>, geradas por modelos dbt sobre DuckDB, com testes que conferem as contas contra o que os robôs registraram.</dd></div>
@@ -134,7 +134,7 @@
     return n;
   }
   var milhar = function (n) { return n.toLocaleString('pt-BR'); };
-  var NOME = { Arcade: 'Fliperama', 'Não classificado': 'Não classificado' };
+  var NOME = { Arcade: 'Fliperama', Mobile: 'Celular', Web: 'Navegador', 'Não classificado': 'Não classificado' };
   var nome = function (p) { return NOME[p] || p; };
   var dia = function (s, longo) { var p = s.slice(0, 10).split('-'); return p[2] + '/' + p[1] + (longo ? '/' + p[0] : ''); };
 
@@ -190,9 +190,9 @@
   L.alternarTabela($('#alternar-novos'), $('#tabela-novos'));
 
   var naoClass = D.platforms.filter(function (p) { return p.platform === 'Não classificado'; })[0];
-  /* Por console: consoles primeiro, do maior para o menor; PC e não classificados no fim */
+  /* Por console: consoles primeiro, do maior para o menor; computador, celular e navegador depois; não classificados no fim */
   var ordem = D.platforms.slice().sort(function (a, b) {
-    var grupo = function (p) { return p.is_console ? 0 : p.platform === 'PC' ? 1 : 2; };
+    var grupo = function (p) { return p.is_console ? 0 : p.platform === 'Não classificado' ? 2 : 1; };
     return grupo(a) - grupo(b) || b.ports - a.ports || a.platform.localeCompare(b.platform, 'pt-BR');
   });
   var maior = Math.max.apply(null, consoles.map(function (p) { return p.ports; }).concat([1]));

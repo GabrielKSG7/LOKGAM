@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "reference_game.schema.json",
   "title": "ReferenceGame",
-  "description": "Um jogo que nasceu em console ou fliperama, e em qual. Tabela de referência mantida à mão.",
+  "description": "A plataforma em que um jogo nasceu: console, fliperama, computador (PC, Amiga), celular (Mobile) ou navegador (Web). Tabela de referência mantida à mão.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -41,7 +41,10 @@
         "PSP",
         "Wii",
         "DS",
-        "Mega CD"
+        "Mega CD",
+        "Amiga",
+        "Mobile",
+        "Web"
       ]
     }
   }

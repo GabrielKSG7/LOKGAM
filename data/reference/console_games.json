@@ -1,7 +1,151 @@
 [
  {
+  "title": "0 A.D.",
+  "platform": "PC"
+ },
+ {
+  "title": "20 Minutes Till Dawn",
+  "platform": "PC"
+ },
+ {
+  "title": "3D Pinball for Windows - Space Cadet",
+  "platform": "PC"
+ },
+ {
+  "title": "60 Seconds!",
+  "platform": "PC"
+ },
+ {
+  "title": "A Bite at Freddy's",
+  "platform": "PC"
+ },
+ {
+  "title": "A Difficult Game About Climbing",
+  "platform": "PC"
+ },
+ {
+  "title": "A Game about Feeding a Black Hole",
+  "platform": "PC"
+ },
+ {
+  "title": "A2 Racer IV: De Politie slaat terug",
+  "platform": "PC"
+ },
+ {
+  "title": "Abuse",
+  "platform": "PC"
+ },
+ {
+  "title": "Ages of Conflict",
+  "platform": "PC"
+ },
+ {
+  "title": "Airfix Dogfighter",
+  "platform": "PC"
+ },
+ {
+  "title": "Albion",
+  "platform": "PC"
+ },
+ {
+  "title": "Alice Greenfingers",
+  "platform": "PC"
+ },
+ {
+  "title": "Alley Cat",
+  "platform": "PC"
+ },
+ {
+  "title": "Alone in the Dark",
+  "platform": "PC"
+ },
+ {
+  "title": "Amanda The Adventurer",
+  "platform": "PC"
+ },
+ {
+  "title": "Amazing Alex",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Among Us",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Andy's Apple Farm",
+  "platform": "PC"
+ },
+ {
+  "title": "Angband",
+  "platform": "PC"
+ },
+ {
+  "title": "Angry Birds 2",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Angry Birds Epic v3.0.1",
+  "platform": "Mobile"
+ },
+ {
   "title": "Animal Crossing",
   "platform": "GameCube"
+ },
+ {
+  "title": "Antonblast",
+  "platform": "PC"
+ },
+ {
+  "title": "Apotheon",
+  "platform": "PC"
+ },
+ {
+  "title": "Apotris",
+  "platform": "Game Boy Advance"
+ },
+ {
+  "title": "Arco",
+  "platform": "PC"
+ },
+ {
+  "title": "AstroMenace",
+  "platform": "PC"
+ },
+ {
+  "title": "Azimuth",
+  "platform": "PC"
+ },
+ {
+  "title": "Backyard Baseball '97",
+  "platform": "PC"
+ },
+ {
+  "title": "Bad Parenting 1",
+  "platform": "PC"
+ },
+ {
+  "title": "Bad Piggies",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Balatro",
+  "platform": "PC"
+ },
+ {
+  "title": "Baldi's Basics Birthday Bash",
+  "platform": "PC"
+ },
+ {
+  "title": "Baldi's Basics Classic Remastered",
+  "platform": "PC"
+ },
+ {
+  "title": "Baldi's Basics Plus",
+  "platform": "PC"
+ },
+ {
+  "title": "Banished",
+  "platform": "PC"
  },
  {
   "title": "Battle City",
@@ -12,12 +156,240 @@
   "platform": "PS2"
  },
  {
+  "title": "BattleTanx: Global Assault",
+  "platform": "N64"
+ },
+ {
+  "title": "Beatblock",
+  "platform": "PC"
+ },
+ {
+  "title": "Beavis and Butt-Head in Hock-A-Loogie",
+  "platform": "PC"
+ },
+ {
+  "title": "Bendy and The Ink Machine",
+  "platform": "PC"
+ },
+ {
+  "title": "BERGENTRUCK 201x",
+  "platform": "PC"
+ },
+ {
+  "title": "Bermuda Syndrome",
+  "platform": "PC"
+ },
+ {
+  "title": "Biolab Disaster",
+  "platform": "Web"
+ },
+ {
+  "title": "Blade of Darkness",
+  "platform": "PC"
+ },
+ {
+  "title": "Blast Corps",
+  "platform": "N64"
+ },
+ {
+  "title": "Blobby Volley 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Bloboats",
+  "platform": "PC"
+ },
+ {
+  "title": "Block Blast",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Blood: One Unit Whole Blood",
+  "platform": "PC"
+ },
+ {
+  "title": "BLOODMONEY!",
+  "platform": "PC"
+ },
+ {
+  "title": "Bombermaaan",
+  "platform": "PC"
+ },
+ {
+  "title": "Bounce Tales",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Brawlhalla",
+  "platform": "PC"
+ },
+ {
+  "title": "BreakHack",
+  "platform": "PC"
+ },
+ {
+  "title": "Brogue",
+  "platform": "PC"
+ },
+ {
+  "title": "Brotato",
+  "platform": "PC"
+ },
+ {
+  "title": "Brutal Doom",
+  "platform": "PC"
+ },
+ {
   "title": "Bubble Bobble",
   "platform": "Arcade"
  },
  {
+  "title": "Buckshot Roulette",
+  "platform": "PC"
+ },
+ {
   "title": "Burnout 3: Takedown",
   "platform": "PS2"
+ },
+ {
+  "title": "C-Dogs SDL",
+  "platform": "PC"
+ },
+ {
+  "title": "Caesar II",
+  "platform": "PC"
+ },
+ {
+  "title": "Caesar III",
+  "platform": "PC"
+ },
+ {
+  "title": "Call of Duty: Black Ops Zombies",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Call of Mini: Dino Hunter",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Candy Crisis",
+  "platform": "PC"
+ },
+ {
+  "title": "Carmageddon",
+  "platform": "PC"
+ },
+ {
+  "title": "Carmageddon II: Carpocalypse Now",
+  "platform": "PC"
+ },
+ {
+  "title": "Castle Crashers",
+  "platform": "Xbox 360"
+ },
+ {
+  "title": "Cat Goes Fishing",
+  "platform": "PC"
+ },
+ {
+  "title": "Cave Story",
+  "platform": "PC"
+ },
+ {
+  "title": "Celeste 64",
+  "platform": "PC"
+ },
+ {
+  "title": "Chasm: The Rift",
+  "platform": "PC"
+ },
+ {
+  "title": "Christmas Massacre",
+  "platform": "PC"
+ },
+ {
+  "title": "Chromium B.S.U.",
+  "platform": "PC"
+ },
+ {
+  "title": "Circus Linux!",
+  "platform": "PC"
+ },
+ {
+  "title": "Class of '09",
+  "platform": "PC"
+ },
+ {
+  "title": "Class of '09: The Flip Side",
+  "platform": "PC"
+ },
+ {
+  "title": "Class of '09: The Re-Up",
+  "platform": "PC"
+ },
+ {
+  "title": "Claw",
+  "platform": "PC"
+ },
+ {
+  "title": "Clover Pit",
+  "platform": "PC"
+ },
+ {
+  "title": "Clustertruck",
+  "platform": "PC"
+ },
+ {
+  "title": "Colin McRae Rally 2.0",
+  "platform": "PS1"
+ },
+ {
+  "title": "Command & Conquer",
+  "platform": "PC"
+ },
+ {
+  "title": "Command & Conquer: Generals",
+  "platform": "PC"
+ },
+ {
+  "title": "Command & Conquer: Generals Zero Hour",
+  "platform": "PC"
+ },
+ {
+  "title": "Command & Conquer: Red Alert",
+  "platform": "PC"
+ },
+ {
+  "title": "Command & Conquer: Red Alert 3",
+  "platform": "PC"
+ },
+ {
+  "title": "Command & Conquer: Tiberian Sun",
+  "platform": "PC"
+ },
+ {
+  "title": "Commander Keen",
+  "platform": "PC"
+ },
+ {
+  "title": "Cossacks: European Wars",
+  "platform": "PC"
+ },
+ {
+  "title": "Counter Strike & Half Life",
+  "platform": "PC"
+ },
+ {
+  "title": "Counter Strike 1.6",
+  "platform": "PC"
+ },
+ {
+  "title": "Counter-Strike: Source Bunnyhop",
+  "platform": "PC"
+ },
+ {
+  "title": "Counter-Strike: Source Surf",
+  "platform": "PC"
  },
  {
   "title": "Crash Bash",
@@ -36,24 +408,144 @@
   "platform": "PS1"
  },
  {
+  "title": "Crashout Crew",
+  "platform": "PC"
+ },
+ {
+  "title": "Crazy Cattle 3D",
+  "platform": "PC"
+ },
+ {
   "title": "Crisis Core: Final Fantasy VII",
   "platform": "PSP"
+ },
+ {
+  "title": "Cro-Mag Rally",
+  "platform": "PC"
+ },
+ {
+  "title": "Cruelty Squad",
+  "platform": "PC"
+ },
+ {
+  "title": "Cry of Fear",
+  "platform": "PC"
+ },
+ {
+  "title": "Cube 2: Sauerbraten",
+  "platform": "PC"
+ },
+ {
+  "title": "Cultures: 8th Wonder of the World / Northland",
+  "platform": "PC"
+ },
+ {
+  "title": "Cut the Rope",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Cuyo",
+  "platform": "PC"
+ },
+ {
+  "title": "Daggerfall",
+  "platform": "PC"
  },
  {
   "title": "Daytona USA",
   "platform": "Arcade"
  },
  {
+  "title": "Dead Plate",
+  "platform": "PC"
+ },
+ {
+  "title": "Deadseat",
+  "platform": "PC"
+ },
+ {
   "title": "Def Jam: Fight for NY",
   "platform": "PS2"
+ },
+ {
+  "title": "Deltarune",
+  "platform": "PC"
+ },
+ {
+  "title": "Deltatraveler",
+  "platform": "PC"
+ },
+ {
+  "title": "Deponia",
+  "platform": "PC"
+ },
+ {
+  "title": "Descent",
+  "platform": "PC"
+ },
+ {
+  "title": "Deus Ex: Game of the Year Edition",
+  "platform": "PC"
  },
  {
   "title": "Devil May Cry",
   "platform": "PS2"
  },
  {
+  "title": "Diablo II",
+  "platform": "PC"
+ },
+ {
+  "title": "Diablo II: Lord of Destruction",
+  "platform": "PC"
+ },
+ {
   "title": "Diddy Kong Racing",
   "platform": "N64"
+ },
+ {
+  "title": "Digital Logic Simulator",
+  "platform": "PC"
+ },
+ {
+  "title": "Diner Dash",
+  "platform": "PC"
+ },
+ {
+  "title": "Discworld Noir",
+  "platform": "PC"
+ },
+ {
+  "title": "Do NOT Take This Cat Home",
+  "platform": "PC"
+ },
+ {
+  "title": "Doki Doki Literature Club",
+  "platform": "PC"
+ },
+ {
+  "title": "Donkey Kong Country",
+  "platform": "SNES"
+ },
+ {
+  "title": "Doom",
+  "platform": "PC"
+ },
+ {
+  "title": "Doom / Doom II / Heretic",
+  "platform": "PC"
+ },
+ {
+  "title": "Doom 3",
+  "platform": "PC"
+ },
+ {
+  "title": "Doom 3: BFG Edition",
+  "platform": "PC"
+ },
+ {
+  "title": "DOOM I & II",
+  "platform": "PC"
  },
  {
   "title": "Downhill Domination",
@@ -80,8 +572,136 @@
   "platform": "PS2"
  },
  {
+  "title": "Drakan: The Ancients' Gates",
+  "platform": "PS2"
+ },
+ {
+  "title": "Drascula: The Vampire Strikes Back",
+  "platform": "PC"
+ },
+ {
+  "title": "Dude Simulator",
+  "platform": "PC"
+ },
+ {
+  "title": "Dude Simulator 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Duke Caribbean: Life's a Beach",
+  "platform": "PC"
+ },
+ {
+  "title": "Duke It Out in D.C.",
+  "platform": "PC"
+ },
+ {
+  "title": "Duke Nukem 3D",
+  "platform": "PC"
+ },
+ {
+  "title": "Duke Nukem II",
+  "platform": "PC"
+ },
+ {
+  "title": "Duke: Nuclear Winter",
+  "platform": "PC"
+ },
+ {
+  "title": "Dumb Ways to Die",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Dune II",
+  "platform": "PC"
+ },
+ {
+  "title": "Dungeon Keeper",
+  "platform": "PC"
+ },
+ {
+  "title": "Eaglercraft",
+  "platform": "PC"
+ },
+ {
+  "title": "Empire Earth",
+  "platform": "PC"
+ },
+ {
+  "title": "Empire Earth: The Art of Conquest",
+  "platform": "PC"
+ },
+ {
+  "title": "Empires: Dawn of the Modern World",
+  "platform": "PC"
+ },
+ {
+  "title": "Endoparasitic",
+  "platform": "PC"
+ },
+ {
+  "title": "Endoparasitic 2",
+  "platform": "PC"
+ },
+ {
   "title": "F-Zero X",
   "platform": "N64"
+ },
+ {
+  "title": "Fade To Black",
+  "platform": "PC"
+ },
+ {
+  "title": "Fallout",
+  "platform": "PC"
+ },
+ {
+  "title": "Fallout 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Fallout: Nevada / Sonora",
+  "platform": "PC"
+ },
+ {
+  "title": "Far Cry",
+  "platform": "PC"
+ },
+ {
+  "title": "Farm Frenzy",
+  "platform": "PC"
+ },
+ {
+  "title": "Faster Than Light: Demo",
+  "platform": "PC"
+ },
+ {
+  "title": "Fatal Racing",
+  "platform": "PC"
+ },
+ {
+  "title": "Fear and Hunger",
+  "platform": "PC"
+ },
+ {
+  "title": "Fear and Hunger 2: Termina",
+  "platform": "PC"
+ },
+ {
+  "title": "Fears To Fathom",
+  "platform": "PC"
+ },
+ {
+  "title": "Fears to Fathom: Home Alone",
+  "platform": "PC"
+ },
+ {
+  "title": "Feed & Grow Fish",
+  "platform": "PC"
+ },
+ {
+  "title": "FEZ",
+  "platform": "Xbox 360"
  },
  {
   "title": "FIFA Street",
@@ -92,15 +712,103 @@
   "platform": "PS2"
  },
  {
+  "title": "Five Nights at Candy's",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Candy's 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Freddy's",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Freddy's 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Freddy's 3",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Freddy's 4",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Freddy's 4: Halloween",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Freddy's: Pizzeria Simulator",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Freddy's: Sister Location",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Freddy's: Ultimate Custom Night",
+  "platform": "PC"
+ },
+ {
+  "title": "Five Nights at Freddy's: World",
+  "platform": "PC"
+ },
+ {
+  "title": "Flare",
+  "platform": "PC"
+ },
+ {
+  "title": "Flashback",
+  "platform": "Amiga"
+ },
+ {
   "title": "Formula One 06",
   "platform": "PS2"
+ },
+ {
+  "title": "Freeciv",
+  "platform": "PC"
+ },
+ {
+  "title": "Freegemas",
+  "platform": "PC"
+ },
+ {
+  "title": "Freegish",
+  "platform": "PC"
+ },
+ {
+  "title": "Freeserf",
+  "platform": "PC"
+ },
+ {
+  "title": "Gang Beasts",
+  "platform": "PC"
+ },
+ {
+  "title": "Geometry Dash",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Getting Over It with Bennett Foddy",
+  "platform": "PC"
  },
  {
   "title": "God of War II",
   "platform": "PS2"
  },
  {
+  "title": "God of War II / Gran Turismo 4",
+  "platform": "PS2"
+ },
+ {
   "title": "God of War: Chains of Olympus",
+  "platform": "PSP"
+ },
+ {
+  "title": "God of War: Chains of Olympus / Ghost of Sparta",
   "platform": "PSP"
  },
  {
@@ -116,12 +824,24 @@
   "platform": "N64"
  },
  {
+  "title": "Gothic",
+  "platform": "PC"
+ },
+ {
   "title": "Gran Turismo 2",
   "platform": "PS1"
  },
  {
   "title": "Gran Turismo 4",
   "platform": "PS2"
+ },
+ {
+  "title": "Grand Theft Auto",
+  "platform": "PC"
+ },
+ {
+  "title": "Grand Theft Auto 2",
+  "platform": "PC"
  },
  {
   "title": "Grand Theft Auto III",
@@ -144,36 +864,316 @@
   "platform": "PS2"
  },
  {
+  "title": "Granny",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Granny 2",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Granny 3",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Gravity Bone",
+  "platform": "PC"
+ },
+ {
+  "title": "Gravity Circuit",
+  "platform": "PC"
+ },
+ {
+  "title": "Gravity Defied",
+  "platform": "Mobile"
+ },
+ {
   "title": "Guitar Hero III",
   "platform": "Xbox 360"
+ },
+ {
+  "title": "Half Life",
+  "platform": "PC"
+ },
+ {
+  "title": "Half Life 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Half Life: Opposing Force",
+  "platform": "PC"
+ },
+ {
+  "title": "Half-Life and Counter-Strike 1.6",
+  "platform": "PC"
+ },
+ {
+  "title": "Half-Life: Uplink / Day One",
+  "platform": "PC"
  },
  {
   "title": "Halo: Combat Evolved",
   "platform": "Xbox"
  },
  {
+  "title": "Happy Wheels",
+  "platform": "Web"
+ },
+ {
+  "title": "Hard Truck / Hard Truck 2",
+  "platform": "PC"
+ },
+ {
   "title": "Haze",
   "platform": "PS3"
+ },
+ {
+  "title": "Hedgewars",
+  "platform": "PC"
+ },
+ {
+  "title": "Helltaker",
+  "platform": "PC"
+ },
+ {
+  "title": "HERETIC / HEXEN",
+  "platform": "PC"
+ },
+ {
+  "title": "Heroes of Might & Magic III",
+  "platform": "PC"
+ },
+ {
+  "title": "Heroes of Might and Magic II",
+  "platform": "PC"
+ },
+ {
+  "title": "Heroes of Might and Magic IV",
+  "platform": "PC"
+ },
+ {
+  "title": "Hexen II",
+  "platform": "PC"
+ },
+ {
+  "title": "Hill Climb Racing",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Hitman: Codename 47",
+  "platform": "PC"
+ },
+ {
+  "title": "Hollow Knight",
+  "platform": "PC"
+ },
+ {
+  "title": "Homeworld",
+  "platform": "PC"
  },
  {
   "title": "Hot Shots Tennis",
   "platform": "PS2"
  },
  {
+  "title": "Hotline Miami",
+  "platform": "PC"
+ },
+ {
+  "title": "House of 1000 Doors: Family Secrets",
+  "platform": "PC"
+ },
+ {
+  "title": "Hover!",
+  "platform": "PC"
+ },
+ {
+  "title": "Hoyle Casino",
+  "platform": "PC"
+ },
+ {
+  "title": "Human Expenditure Program",
+  "platform": "PC"
+ },
+ {
+  "title": "Hurrican",
+  "platform": "PC"
+ },
+ {
+  "title": "I Wanna Be The Guy",
+  "platform": "PC"
+ },
+ {
+  "title": "Ignition",
+  "platform": "PC"
+ },
+ {
+  "title": "In Stars and Time",
+  "platform": "PC"
+ },
+ {
+  "title": "Incubation: Time Is Running Out",
+  "platform": "PC"
+ },
+ {
+  "title": "Inscryption",
+  "platform": "PC"
+ },
+ {
+  "title": "Iron Lung",
+  "platform": "PC"
+ },
+ {
+  "title": "Jagged Alliance 2",
+  "platform": "PC"
+ },
+ {
   "title": "Jak and Daxter: The Lost Frontier",
   "platform": "PSP"
+ },
+ {
+  "title": "Jazz Jackrabbit",
+  "platform": "PC"
+ },
+ {
+  "title": "Jazz Jackrabbit 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Jelly Drift",
+  "platform": "PC"
+ },
+ {
+  "title": "Jump 'n Bump",
+  "platform": "PC"
+ },
+ {
+  "title": "Kagetsu Tohya",
+  "platform": "PC"
+ },
+ {
+  "title": "Karlson",
+  "platform": "PC"
+ },
+ {
+  "title": "Keep Talking and Nobody Explodes",
+  "platform": "PC"
+ },
+ {
+  "title": "Kerbal Space Program",
+  "platform": "PC"
+ },
+ {
+  "title": "Kindergarten",
+  "platform": "PC"
+ },
+ {
+  "title": "Kindergarten 1 & 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Kindergarten 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Kindergarten 3",
+  "platform": "PC"
  },
  {
   "title": "Kingdom Hearts: Chain of Memories",
   "platform": "Game Boy Advance"
  },
  {
+  "title": "Kingdom Rush",
+  "platform": "Web"
+ },
+ {
+  "title": "KinitoPET",
+  "platform": "PC"
+ },
+ {
   "title": "Kirby & The Amazing Mirror",
   "platform": "Game Boy Advance"
  },
  {
+  "title": "KKND2: Krossfire",
+  "platform": "PC"
+ },
+ {
+  "title": "LBreakoutHD",
+  "platform": "PC"
+ },
+ {
   "title": "Legend of Legaia",
   "platform": "PS1"
+ },
+ {
+  "title": "LEGO Island",
+  "platform": "PC"
+ },
+ {
+  "title": "LEGOLAND",
+  "platform": "PC"
+ },
+ {
+  "title": "Lemmings",
+  "platform": "Amiga"
+ },
+ {
+  "title": "Lethal Company",
+  "platform": "PC"
+ },
+ {
+  "title": "Li-Ri",
+  "platform": "PC"
+ },
+ {
+  "title": "Limbo",
+  "platform": "Xbox 360"
+ },
+ {
+  "title": "Lionheart",
+  "platform": "Amiga"
+ },
+ {
+  "title": "Little Big Adventure 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Lobotomy Corporation",
+  "platform": "PC"
+ },
+ {
+  "title": "Look Outside",
+  "platform": "PC"
+ },
+ {
+  "title": "Lords of the Realm II",
+  "platform": "PC"
+ },
+ {
+  "title": "Luanti",
+  "platform": "PC"
+ },
+ {
+  "title": "Lugaru",
+  "platform": "PC"
+ },
+ {
+  "title": "Mafia",
+  "platform": "PC"
+ },
+ {
+  "title": "Marathon 2 / Infinity",
+  "platform": "PC"
+ },
+ {
+  "title": "Marble Blast Gold & Marble Blast Platinum",
+  "platform": "PC"
+ },
+ {
+  "title": "Marble Marcher",
+  "platform": "PC"
  },
  {
   "title": "Mario Kart Wii",
@@ -200,6 +1200,18 @@
   "platform": "Arcade"
  },
  {
+  "title": "Master of Orion",
+  "platform": "PC"
+ },
+ {
+  "title": "Max Payne",
+  "platform": "PC"
+ },
+ {
+  "title": "MechCommander 2",
+  "platform": "PC"
+ },
+ {
   "title": "Medabots AX",
   "platform": "Game Boy Advance"
  },
@@ -210,6 +1222,50 @@
  {
   "title": "Midnight Club 3: DUB Edition",
   "platform": "PS2"
+ },
+ {
+  "title": "Midtown Madness 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Milk inside a bag of milk inside a bag of milk",
+  "platform": "PC"
+ },
+ {
+  "title": "Milk outside a bag of milk outside a bag of milk",
+  "platform": "PC"
+ },
+ {
+  "title": "Milkman Karlson",
+  "platform": "PC"
+ },
+ {
+  "title": "Mindustry",
+  "platform": "PC"
+ },
+ {
+  "title": "Mine Bombers",
+  "platform": "PC"
+ },
+ {
+  "title": "Minecraft 1.8.8",
+  "platform": "PC"
+ },
+ {
+  "title": "Minecraft LCE",
+  "platform": "Xbox 360"
+ },
+ {
+  "title": "Minecraft Pocket Edition",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Mini DayZ",
+  "platform": "Web"
+ },
+ {
+  "title": "MiSide",
+  "platform": "PC"
  },
  {
   "title": "Mobile Suit Gundam: Federation vs. Zeon DX",
@@ -232,6 +1288,18 @@
   "platform": "PS2"
  },
  {
+  "title": "Motocross Madness 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Muck",
+  "platform": "PC"
+ },
+ {
+  "title": "NAM / Napalm",
+  "platform": "PC"
+ },
+ {
   "title": "Naruto Shippuden: Ultimate Ninja 5",
   "platform": "PS2"
  },
@@ -240,8 +1308,32 @@
   "platform": "PSP"
  },
  {
+  "title": "Natalie Brooks: Secrets of Treasure House",
+  "platform": "PC"
+ },
+ {
   "title": "NBA Street V3",
   "platform": "PS2"
+ },
+ {
+  "title": "NBlood",
+  "platform": "PC"
+ },
+ {
+  "title": "Need for Speed III: Hot Pursuit",
+  "platform": "PS1"
+ },
+ {
+  "title": "Needy Streamer Overload",
+  "platform": "PC"
+ },
+ {
+  "title": "Neighbours from Hell",
+  "platform": "PC"
+ },
+ {
+  "title": "Neverball",
+  "platform": "PC"
  },
  {
   "title": "New Super Mario Bros. Wii",
@@ -260,12 +1352,100 @@
   "platform": "Mega Drive"
  },
  {
+  "title": "Night of the Consumers",
+  "platform": "PC"
+ },
+ {
+  "title": "Nikwi",
+  "platform": "PC"
+ },
+ {
+  "title": "No One Lives Forever",
+  "platform": "PC"
+ },
+ {
+  "title": "Nodebuster",
+  "platform": "PC"
+ },
+ {
+  "title": "Nubby's Number Factory",
+  "platform": "PC"
+ },
+ {
+  "title": "Numpty Physics",
+  "platform": "PC"
+ },
+ {
   "title": "Ogre Battle 64: Person of Lordly Caliber",
   "platform": "N64"
  },
  {
+  "title": "OMORI",
+  "platform": "PC"
+ },
+ {
+  "title": "One Must Fall 2097 Remastered",
+  "platform": "PC"
+ },
+ {
+  "title": "Oneshot",
+  "platform": "PC"
+ },
+ {
+  "title": "Open Sonic",
+  "platform": "PC"
+ },
+ {
+  "title": "OpenTTD",
+  "platform": "PC"
+ },
+ {
+  "title": "OpenTyrian",
+  "platform": "PC"
+ },
+ {
+  "title": "Pacman",
+  "platform": "Arcade"
+ },
+ {
+  "title": "Painkiller Black Edition",
+  "platform": "PC"
+ },
+ {
+  "title": "Paint the Town Red",
+  "platform": "PC"
+ },
+ {
+  "title": "Pang",
+  "platform": "Arcade"
+ },
+ {
   "title": "Paper Mario",
   "platform": "N64"
+ },
+ {
+  "title": "Passage",
+  "platform": "PC"
+ },
+ {
+  "title": "Patrick’s Parabox",
+  "platform": "PC"
+ },
+ {
+  "title": "PEAK",
+  "platform": "PC"
+ },
+ {
+  "title": "Peaks of Yore",
+  "platform": "PC"
+ },
+ {
+  "title": "Pekka Kana 2",
+  "platform": "PC"
+ },
+ {
+  "title": "People Playground",
+  "platform": "PC"
  },
  {
   "title": "Pepsiman",
@@ -274,6 +1454,18 @@
  {
   "title": "Perfect Dark",
   "platform": "N64"
+ },
+ {
+  "title": "Perimeter",
+  "platform": "PC"
+ },
+ {
+  "title": "Persona 1",
+  "platform": "PS1"
+ },
+ {
+  "title": "Persona 3 FES",
+  "platform": "PS2"
  },
  {
   "title": "Phantasy Star Online",
@@ -288,8 +1480,32 @@
   "platform": "GameCube"
  },
  {
+  "title": "Pizza Tower",
+  "platform": "PC"
+ },
+ {
+  "title": "Plague Inc",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Plague Inc: Evolved",
+  "platform": "PC"
+ },
+ {
+  "title": "Plants vs. Zombies",
+  "platform": "PC"
+ },
+ {
+  "title": "Please, Don't Touch Anything 3D",
+  "platform": "PC"
+ },
+ {
   "title": "Pokémon Emerald",
   "platform": "Game Boy Advance"
+ },
+ {
+  "title": "Pokémon Platinum",
+  "platform": "DS"
  },
  {
   "title": "Pokémon Snap",
@@ -300,12 +1516,92 @@
   "platform": "Game Boy"
  },
  {
+  "title": "Portal",
+  "platform": "PC"
+ },
+ {
+  "title": "POSTAL",
+  "platform": "PC"
+ },
+ {
+  "title": "POSTAL 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Potion Craft: Alchemist Simulator",
+  "platform": "PC"
+ },
+ {
+  "title": "Power Hover",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Powermanga",
+  "platform": "PC"
+ },
+ {
   "title": "Pro Evolution Soccer 6",
   "platform": "PS2"
  },
  {
+  "title": "Project I.G.I.: I'm Going In",
+  "platform": "PC"
+ },
+ {
+  "title": "Project Zomboid",
+  "platform": "PC"
+ },
+ {
+  "title": "Psychopomp",
+  "platform": "PC"
+ },
+ {
+  "title": "Purble Place",
+  "platform": "PC"
+ },
+ {
+  "title": "Quake 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Quake III Arena",
+  "platform": "PC"
+ },
+ {
+  "title": "QuakeWorld",
+  "platform": "PC"
+ },
+ {
+  "title": "R.E.P.O",
+  "platform": "PC"
+ },
+ {
   "title": "Rabbids Go Home",
   "platform": "Wii"
+ },
+ {
+  "title": "RAFT",
+  "platform": "PC"
+ },
+ {
+  "title": "Raft Wars 2",
+  "platform": "Web"
+ },
+ {
+  "title": "Ragnarok Online",
+  "platform": "PC"
+ },
+ {
+  "title": "Raiden II",
+  "platform": "Arcade"
+ },
+ {
+  "title": "Raldi's Crackhouse",
+  "platform": "PC"
+ },
+ {
+  "title": "Raptor - Call of the Shadows",
+  "platform": "PC"
  },
  {
   "title": "Ratchet & Clank",
@@ -316,12 +1612,108 @@
   "platform": "PSP"
  },
  {
+  "title": "Ravenfield",
+  "platform": "PC"
+ },
+ {
+  "title": "Rayman 2: The Great Escape",
+  "platform": "N64"
+ },
+ {
+  "title": "Re-Volt",
+  "platform": "PC"
+ },
+ {
+  "title": "Red Faction",
+  "platform": "PS2"
+ },
+ {
+  "title": "Red Stone Online",
+  "platform": "PC"
+ },
+ {
+  "title": "Redneck Rampage",
+  "platform": "PC"
+ },
+ {
+  "title": "Redneck Rampage: Rides Again",
+  "platform": "PC"
+ },
+ {
+  "title": "Redneck Rampage: Route 66",
+  "platform": "PC"
+ },
+ {
   "title": "Resident Evil 4",
   "platform": "GameCube"
  },
  {
   "title": "Resident Evil Outbreak",
   "platform": "PS2"
+ },
+ {
+  "title": "Resident Evil Outbreak File #1 & #2",
+  "platform": "PS2"
+ },
+ {
+  "title": "Return to Castle Wolfenstein",
+  "platform": "PC"
+ },
+ {
+  "title": "Rimworld",
+  "platform": "PC"
+ },
+ {
+  "title": "Rise of the Triad",
+  "platform": "PC"
+ },
+ {
+  "title": "Road Rash",
+  "platform": "Mega Drive"
+ },
+ {
+  "title": "Rockbot",
+  "platform": "PC"
+ },
+ {
+  "title": "Rocks'n'Diamonds",
+  "platform": "PC"
+ },
+ {
+  "title": "RollerCoaster Tycoon 2",
+  "platform": "PC"
+ },
+ {
+  "title": "RollerCoaster Tycoon Deluxe",
+  "platform": "PC"
+ },
+ {
+  "title": "Rolling Sky",
+  "platform": "Mobile"
+ },
+ {
+  "title": "ROUNDS",
+  "platform": "PC"
+ },
+ {
+  "title": "RuneScape Classic",
+  "platform": "Web"
+ },
+ {
+  "title": "Rust Legacy",
+  "platform": "PC"
+ },
+ {
+  "title": "S.T.A.L.K.E.R.: Call of Pripyat",
+  "platform": "PC"
+ },
+ {
+  "title": "Saihate Station",
+  "platform": "PC"
+ },
+ {
+  "title": "Samogonki",
+  "platform": "PC"
  },
  {
   "title": "San Francisco Rush 2049",
@@ -332,6 +1724,50 @@
   "platform": "Arcade"
  },
  {
+  "title": "SCP: Containment Breach",
+  "platform": "PC"
+ },
+ {
+  "title": "SDL Sopwith",
+  "platform": "PC"
+ },
+ {
+  "title": "SDL-Ball",
+  "platform": "PC"
+ },
+ {
+  "title": "Sea Dogs",
+  "platform": "PC"
+ },
+ {
+  "title": "Serial Experiments Lain",
+  "platform": "PS1"
+ },
+ {
+  "title": "Serious Sam: The First Encounter",
+  "platform": "PC"
+ },
+ {
+  "title": "Shadow Warrior",
+  "platform": "PC"
+ },
+ {
+  "title": "Shadow Warrior: Twin Dragon",
+  "platform": "PC"
+ },
+ {
+  "title": "Shadow Warrior: Wanton Destruction",
+  "platform": "PC"
+ },
+ {
+  "title": "Shiromino",
+  "platform": "PC"
+ },
+ {
+  "title": "Sid Meier's SimGolf",
+  "platform": "PC"
+ },
+ {
   "title": "Silent Hill",
   "platform": "PS1"
  },
@@ -340,8 +1776,40 @@
   "platform": "PSP"
  },
  {
+  "title": "Silkroad Online",
+  "platform": "PC"
+ },
+ {
+  "title": "SimTower",
+  "platform": "PC"
+ },
+ {
+  "title": "Simutrans",
+  "platform": "PC"
+ },
+ {
   "title": "Skate 3",
   "platform": "Xbox 360"
+ },
+ {
+  "title": "Slay the Spire",
+  "platform": "PC"
+ },
+ {
+  "title": "Slender: The 8 Pages",
+  "platform": "PC"
+ },
+ {
+  "title": "Slendytubbies",
+  "platform": "PC"
+ },
+ {
+  "title": "Slendytubbies 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Slime Rancher",
+  "platform": "PC"
  },
  {
   "title": "SOCOM II: U.S. Navy SEALs",
@@ -352,8 +1820,20 @@
   "platform": "Mega CD"
  },
  {
+  "title": "Sonic Robo Blast 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Sonic Robo Blast 2 Kart",
+  "platform": "PC"
+ },
+ {
   "title": "Sonic the Fighters",
   "platform": "Arcade"
+ },
+ {
+  "title": "Sonic the Hedgehog",
+  "platform": "Mega Drive"
  },
  {
   "title": "Sonic the Hedgehog 1 & 2",
@@ -362,6 +1842,26 @@
  {
   "title": "Sonic the Hedgehog 2",
   "platform": "Mega Drive"
+ },
+ {
+  "title": "Space Rangers: Quests",
+  "platform": "PC"
+ },
+ {
+  "title": "Space Station 13",
+  "platform": "PC"
+ },
+ {
+  "title": "Spaceflight Simulator",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Speedy Blupi / Speedy Eggbert 2 / Planet Blupi",
+  "platform": "PC"
+ },
+ {
+  "title": "Spelunky Classic HD",
+  "platform": "PC"
  },
  {
   "title": "Spider-Man 2",
@@ -376,12 +1876,60 @@
   "platform": "GameCube"
  },
  {
+  "title": "Star Wars Episode I: Battle for Naboo",
+  "platform": "N64"
+ },
+ {
+  "title": "Star Wars Jedi Knight Dark Forces 2",
+  "platform": "PC"
+ },
+ {
+  "title": "Star Wars Jedi Knight: Jedi Academy",
+  "platform": "PC"
+ },
+ {
+  "title": "Star Wars: Empire at War",
+  "platform": "PC"
+ },
+ {
+  "title": "StarCraft / Brood War",
+  "platform": "PC"
+ },
+ {
+  "title": "Stardew Valley",
+  "platform": "PC"
+ },
+ {
+  "title": "Starfighter",
+  "platform": "PC"
+ },
+ {
+  "title": "Stick War",
+  "platform": "Web"
+ },
+ {
   "title": "Street Fighter Anniversary Collection",
   "platform": "PS2"
  },
  {
   "title": "Street Fighter III: 3rd Strike",
   "platform": "Arcade"
+ },
+ {
+  "title": "Stunts",
+  "platform": "PC"
+ },
+ {
+  "title": "Subway Surfers: Las Vegas",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Sugary Spire",
+  "platform": "PC"
+ },
+ {
+  "title": "Supaplex",
+  "platform": "PC"
  },
  {
   "title": "Super Mario 64",
@@ -404,8 +1952,16 @@
   "platform": "GameCube"
  },
  {
+  "title": "Super Mario War",
+  "platform": "PC"
+ },
+ {
   "title": "Super Monkey Ball",
   "platform": "Arcade"
+ },
+ {
+  "title": "Super Monkey Ball Jr.",
+  "platform": "Game Boy Advance"
  },
  {
   "title": "Super Smash Bros.",
@@ -420,8 +1976,32 @@
   "platform": "Switch"
  },
  {
+  "title": "Superflight",
+  "platform": "PC"
+ },
+ {
+  "title": "SuperTux",
+  "platform": "PC"
+ },
+ {
+  "title": "SuperTuxKart",
+  "platform": "PC"
+ },
+ {
+  "title": "System Shock 2",
+  "platform": "PC"
+ },
+ {
   "title": "Taiko no Tatsujin",
   "platform": "Arcade"
+ },
+ {
+  "title": "Tattletail",
+  "platform": "PC"
+ },
+ {
+  "title": "Team Fortress 2",
+  "platform": "PC"
  },
  {
   "title": "Tekken 3",
@@ -448,6 +2028,38 @@
   "platform": "PS1"
  },
  {
+  "title": "Terraria",
+  "platform": "PC"
+ },
+ {
+  "title": "That's Not My Neighbor",
+  "platform": "PC"
+ },
+ {
+  "title": "The Blackwell Legacy",
+  "platform": "PC"
+ },
+ {
+  "title": "The Dark Eye: Chains of Satinav",
+  "platform": "PC"
+ },
+ {
+  "title": "The Elder Scrolls Adventures: Redguard",
+  "platform": "PC"
+ },
+ {
+  "title": "The Elder Scrolls III: Morrowind",
+  "platform": "PC"
+ },
+ {
+  "title": "The House of the Dead",
+  "platform": "Arcade"
+ },
+ {
+  "title": "The Legend of Sword and Fairy",
+  "platform": "PC"
+ },
+ {
   "title": "The Legend of Zelda",
   "platform": "NES"
  },
@@ -460,19 +2072,59 @@
   "platform": "Game Boy Color"
  },
  {
+  "title": "The Legend of Zelda: Ocarina of Time",
+  "platform": "N64"
+ },
+ {
   "title": "The Legend of Zelda: Twilight Princess",
   "platform": "GameCube"
+ },
+ {
+  "title": "The Longest Journey",
+  "platform": "PC"
+ },
+ {
+  "title": "The Man From the Window",
+  "platform": "PC"
+ },
+ {
+  "title": "The Man From the Window 2",
+  "platform": "PC"
  },
  {
   "title": "The Simpsons: Hit & Run",
   "platform": "PS2"
  },
  {
+  "title": "The Specialists",
+  "platform": "PC"
+ },
+ {
+  "title": "The Ur-Quan Masters",
+  "platform": "PC"
+ },
+ {
   "title": "The Warriors",
   "platform": "PS2"
  },
  {
+  "title": "The X-Files Game",
+  "platform": "PC"
+ },
+ {
+  "title": "There is No Game: Wrong Dimension",
+  "platform": "PC"
+ },
+ {
+  "title": "Thief Gold",
+  "platform": "PC"
+ },
+ {
   "title": "Tony Hawk's Pro Skater",
+  "platform": "PS1"
+ },
+ {
+  "title": "Tony Hawk's Pro Skater 2",
   "platform": "PS1"
  },
  {
@@ -484,8 +2136,112 @@
   "platform": "PS2"
  },
  {
+  "title": "Toonstruck",
+  "platform": "PC"
+ },
+ {
+  "title": "Torus Trooper",
+  "platform": "PC"
+ },
+ {
+  "title": "Total Annihilation: Kingdoms",
+  "platform": "PC"
+ },
+ {
+  "title": "Totally Accurate Battle Simulator",
+  "platform": "PC"
+ },
+ {
+  "title": "Touhou Mother",
+  "platform": "PC"
+ },
+ {
+  "title": "Traffic Racer",
+  "platform": "Mobile"
+ },
+ {
+  "title": "Tremulous",
+  "platform": "PC"
+ },
+ {
+  "title": "Trombone Champ",
+  "platform": "PC"
+ },
+ {
+  "title": "Tsukihime",
+  "platform": "PC"
+ },
+ {
+  "title": "Turok 2: Seeds of Evil",
+  "platform": "N64"
+ },
+ {
+  "title": "Turok 3: Shadow of Oblivion",
+  "platform": "N64"
+ },
+ {
+  "title": "Turok: Dinosaur Hunter",
+  "platform": "N64"
+ },
+ {
+  "title": "Tyrian",
+  "platform": "PC"
+ },
+ {
+  "title": "Ultima VI",
+  "platform": "PC"
+ },
+ {
+  "title": "ULTRAKILL",
+  "platform": "PC"
+ },
+ {
+  "title": "Uncle Albert's Magical Album",
+  "platform": "PC"
+ },
+ {
+  "title": "Undertale",
+  "platform": "PC"
+ },
+ {
+  "title": "Undertale Yellow",
+  "platform": "PC"
+ },
+ {
+  "title": "Unreal Gold",
+  "platform": "PC"
+ },
+ {
+  "title": "Unreal Tournament",
+  "platform": "PC"
+ },
+ {
+  "title": "Upload Labs",
+  "platform": "PC"
+ },
+ {
+  "title": "Urban Chaos",
+  "platform": "PC"
+ },
+ {
   "title": "Urban Reign",
   "platform": "PS2"
+ },
+ {
+  "title": "Urban Terror",
+  "platform": "PC"
+ },
+ {
+  "title": "Vangers",
+  "platform": "PC"
+ },
+ {
+  "title": "Vega Strike",
+  "platform": "PC"
+ },
+ {
+  "title": "Violetland",
+  "platform": "PC"
  },
  {
   "title": "Virtua Fighter",
@@ -500,8 +2256,72 @@
   "platform": "Arcade"
  },
  {
+  "title": "VVVVVV",
+  "platform": "PC"
+ },
+ {
+  "title": "Warcraft II",
+  "platform": "PC"
+ },
+ {
+  "title": "Warcraft III",
+  "platform": "PC"
+ },
+ {
+  "title": "Warcraft III: Reign of Chaos / The Frozen Throne",
+  "platform": "PC"
+ },
+ {
+  "title": "Webfishing",
+  "platform": "PC"
+ },
+ {
+  "title": "while True: learn",
+  "platform": "PC"
+ },
+ {
+  "title": "Who's Your Daddy?",
+  "platform": "PC"
+ },
+ {
+  "title": "Wii Forecast Channel",
+  "platform": "Wii"
+ },
+ {
+  "title": "William Shatner's TekWar",
+  "platform": "PC"
+ },
+ {
   "title": "WipEout",
   "platform": "PS1"
+ },
+ {
+  "title": "Witchaven",
+  "platform": "PC"
+ },
+ {
+  "title": "Witchaven II",
+  "platform": "PC"
+ },
+ {
+  "title": "Wolfenstein 3D",
+  "platform": "PC"
+ },
+ {
+  "title": "World of Warcraft",
+  "platform": "PC"
+ },
+ {
+  "title": "Worms World Party Remastered",
+  "platform": "PC"
+ },
+ {
+  "title": "Worms: Armageddon",
+  "platform": "PC"
+ },
+ {
+  "title": "WW2 GI: Platoon Leader",
+  "platform": "PC"
  },
  {
   "title": "WWE SmackDown vs. Raw 2010",
@@ -520,7 +2340,59 @@
   "platform": "PS2"
  },
  {
+  "title": "WWII GI",
+  "platform": "PC"
+ },
+ {
+  "title": "xbattle",
+  "platform": "PC"
+ },
+ {
+  "title": "XBill",
+  "platform": "PC"
+ },
+ {
+  "title": "XCOM",
+  "platform": "PC"
+ },
+ {
+  "title": "XEvil",
+  "platform": "PC"
+ },
+ {
+  "title": "XGalaga",
+  "platform": "PC"
+ },
+ {
+  "title": "Xiao Xiao 4: Bar Shootout",
+  "platform": "Web"
+ },
+ {
+  "title": "Yandere Simulator",
+  "platform": "PC"
+ },
+ {
+  "title": "Your Only Move is Hustle",
+  "platform": "PC"
+ },
+ {
+  "title": "Youtubers Life OMG!",
+  "platform": "PC"
+ },
+ {
+  "title": "Yume Nikki",
+  "platform": "PC"
+ },
+ {
   "title": "Zelda II: The Adventure of Link",
   "platform": "NES"
+ },
+ {
+  "title": "Zeliard",
+  "platform": "PC"
+ },
+ {
+  "title": "Zuma Deluxe",
+  "platform": "PC"
  }
 ]

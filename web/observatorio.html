@@ -755,7 +755,7 @@
     $('#base-numeros').appendChild(li);
   });
   $('#base-nota').textContent = 'A origem só é conhecida para ' + milhar(B.classified_games) + ' dos ' + milhar(B.games) +
-    ' jogos: vem das fichas curadas e de uma tabela de referência mantida à mão. O resto ainda não foi classificado, e boa parte é jogo de PC.';
+    ' jogos: vem das fichas curadas e de uma tabela de referência mantida à mão, que diz se o jogo nasceu em console, fliperama, computador, celular ou navegador. O resto ainda não foi classificado.';
   function barras(corpo, linhas) {
     var maior = Math.max.apply(null, linhas.map(function (x) { return x[1]; }).concat([1]));
     linhas.forEach(function (x) {

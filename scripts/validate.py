@@ -205,6 +205,7 @@ def silver_checks() -> list[str]:
     ids = [silver.game_id(row["title"]) for row in reference]
     for dup in sorted({i for i in ids if ids.count(i) > 1}):
         errors.append(f"reference: jogo repetido: {dup}")
+    errors += link_errors(silver.load_links(), set(ids))
     wanted = dict(zip(("ports.jsonl", "games.jsonl"), silver.current()))
     for name, schema in (("ports.jsonl", "silver_port.schema.json"), ("games.jsonl", "silver_game.schema.json")):
         path = silver.SILVER / name
@@ -212,6 +213,25 @@ def silver_checks() -> list[str]:
             errors.append(f"data/silver/{name} está desatualizado. Rode: python3 scripts/silver.py")
         else:
             errors += schema_errors(load_jsonl(path), schema, "id")
+    return errors
+
+
+def link_errors(links: list[dict], reference_ids: set[str]) -> list[str]:
+    """Ligações manuais: formato, nome repetido, ligação para si mesma, cadeia e conflito com a referência."""
+    import silver
+
+    errors = schema_errors(links, "reference_link.schema.json", "title")
+    sources = [silver.game_id(row["title"]) for row in links]
+    for dup in sorted({i for i in sources if sources.count(i) > 1}):
+        errors.append(f"links: nome ligado duas vezes: {dup}")
+    for row, source in zip(links, sources):
+        target = silver.game_id(row["game"])
+        if target == source:
+            errors.append(f"links: {row['title']!r} já tem a mesma chave de {row['game']!r}; a ligação não muda nada")
+        elif target in sources:
+            errors.append(f"links: {row['game']!r} também é um nome ligado; aponte direto para o jogo final")
+        if source in reference_ids:
+            errors.append(f"links: {row['title']!r} está na tabela de referência; classifique o jogo final, não o nome ligado")
     return errors
 
 

@@ -83,7 +83,10 @@
           "PSP",
           "Wii",
           "DS",
-          "Mega CD"
+          "Mega CD",
+          "Amiga",
+          "Mobile",
+          "Web"
         ]
       }
     },
@@ -124,11 +127,14 @@
         "PSP",
         "Wii",
         "DS",
-        "Mega CD"
+        "Mega CD",
+        "Amiga",
+        "Mobile",
+        "Web"
       ]
     },
     "console": {
-      "description": "true: nasceu em console ou fliperama. false: nasceu no PC. null: não classificado.",
+      "description": "true: nasceu em console ou fliperama. false: nasceu no computador (PC, Amiga), no celular ou no navegador. null: não classificado.",
       "type": [
         "boolean",
         "null"
