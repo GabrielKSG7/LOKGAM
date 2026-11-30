@@ -36,7 +36,7 @@ O projeto nasceu como uma vitrine no espírito do Click Jogos e do FRIV, e a vit
 - **Regras de curadoria executáveis:** `validate.py` recusa a base inteira se uma ficha violar o JSON Schema ou uma regra editorial (por exemplo, port que embute jogo comercial nunca vai para a vitrine com link).
 - **Disponibilidade medida com honestidade:** site que barra o robô é "não conferido", não "fora do ar", e não entra na conta.
 - **Dados abertos:** as tabelas saem em CSV com um `datapackage.json` (padrão Frictionless) que descreve cada coluna, publicados em [/dados/](https://gabrielksg7.github.io/LOKGAM/dados/) a cada execução dos robôs.
-- **163 testes** e um CI que falha se o site publicado não bater com o que a base gera.
+- **164 testes** e um CI que falha se o site publicado não bater com o que a base gera.
 
 O projeto é um protótipo em evolução.
 
@@ -116,7 +116,7 @@ O `validate.py` recusa a base se alguma destas regras falhar:
 - Port que embute o jogo de terceiros (`bundled`) só existe como ficha rejeitada.
 - Ficha rejeitada não guarda link para jogar, mas tem capa: aparece na prateleira "Só a ficha", sem botão de jogar, e seus eventos alimentam o histórico de quedas.
 - `own_copy_route` só pode apontar para uma ficha `byo_files` que não esteja rejeitada.
-- Ficha aprovada ou rejeitada precisa de fonte. Ficha em análise pode entrar sem fonte, como indicação a conferir.
+- Ficha aprovada precisa de fonte publicada. Ficha rejeitada também, ou de uma conferência à mão em `checks.jsonl` com nota dizendo o que se viu: rejeitar só tira o link, e o endereço do site não pode ser gravado. Ficha em análise pode entrar sem fonte, como indicação a conferir.
 - Catálogo só guarda endereço quando há fonte dizendo que ele não hospeda jogos. Os que hospedam, e os ainda não conferidos, aparecem só pelo nome.
 
 O risco é uma avaliação editorial, não um parecer jurídico.

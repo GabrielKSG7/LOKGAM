@@ -106,6 +106,11 @@ def storefront_payload(ports: list[dict], events: list[dict], checks: list[dict]
             card["seen"] = check_summary(latest(history, observed_only=True))
             card["last"] = check_summary(latest(history))
             card["history"] = [[row["checked_at"], row["state"]] for row in history[-HISTORY_LENGTH:]]
+        if not port["curation"]["sources"]:
+            # Ficha rejeitada pela conferência à mão: a nota faz as vezes da fonte.
+            notes = [row for row in grouped.get(port["id"], []) if row.get("method") == "manual" and row.get("note")]
+            if notes:
+                card["by_hand"] = {"checked_at": notes[-1]["checked_at"], "note": notes[-1]["note"]}
         cards.append(card)
     return {
         "repo": REPO_URL,
