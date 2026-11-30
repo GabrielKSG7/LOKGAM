@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dados abertos · LOKGAM</title>
+<meta name="description" content="As tabelas da LOKGAM em CSV, com dicionário de dados: jogos, ports, fichas, eventos, quedas e curvas de sobrevivência. Licença CC BY 4.0, atualizadas pelos robôs do projeto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+/*__BASE_CSS__*/
+/*__DADOS_CSS__*/
+.arquivos{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.arquivo{padding:16px 0;border-bottom:1px solid var(--wall-2)}
+.arquivo__topo{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.arquivo__nome{font-weight:700;font-size:1.05rem}
+.arquivo__meta{font-family:var(--font-mono);font-size:.68rem;color:var(--ink-2)}
+.arquivo__baixar{margin-left:auto;font-family:var(--font-mono);font-size:.74rem}
+.arquivo p{margin:6px 0 0;max-width:70ch;color:var(--ink-2);font-size:.92rem}
+.arquivo details{margin-top:8px}
+.arquivo summary{cursor:pointer;font-family:var(--font-mono);font-size:.72rem}
+.arquivo summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.colunas{margin:10px 0 0;display:grid;grid-template-columns:minmax(8rem,auto) 5.5rem minmax(0,1fr);gap:6px 14px;font-size:.86rem}
+.colunas dt{font-family:var(--font-mono);font-size:.74rem;font-weight:600;overflow-wrap:anywhere}
+.colunas dd{margin:0;color:var(--ink-2)}
+.colunas .tipo{font-family:var(--font-mono);font-size:.68rem}
+.codigo{margin:0;padding:12px 14px;overflow-x:auto;background:var(--wall-2);border-radius:6px;font-family:var(--font-mono);font-size:.74rem;line-height:1.6}
+@media (max-width:560px){.colunas{grid-template-columns:minmax(0,1fr) auto}.colunas dd.desc{grid-column:1/-1;margin-bottom:6px}.arquivo__baixar{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="pagina">
+  <nav class="trilho" aria-label="Páginas do site">
+    <a href="../">Observatório</a>
+    <a href="../evolucao/">Evolução</a>
+    <a href="../vitrine/">Onde jogar</a>
+    <a href="./" aria-current="page">Dados</a>
+    <a class="trilho__fora" id="link-repo" href="https://github.com/GabrielKSG7/LOKGAM" rel="noopener noreferrer">Código e dados no GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+
+  <header class="balcao">
+    <div class="marca">
+      <p class="marca__sobre">Observatório · <span id="atualizado"></span></p>
+      <h1 class="marca__nome" id="marca-nome"><span>Dados</span></h1>
+      <p class="marca__sub">abertos, em CSV</p>
+    </div>
+    <p class="tese">As tabelas que alimentam o site, para baixar e usar: jogos, ports, fichas, eventos, quedas e curvas de sobrevivência. Os robôs atualizam tudo junto com as páginas, e cada coluna está descrita abaixo.</p>
+  </header>
+
+  <section class="secao" id="arquivos" aria-labelledby="arquivos-titulo">
+    <h2 class="secao__titulo" id="arquivos-titulo">Tabelas</h2>
+    <p class="secao__lide" id="arquivos-lide"></p>
+    <ul class="arquivos" id="arquivos-lista"></ul>
+  </section>
+
+  <section class="secao" id="usar" aria-labelledby="usar-titulo">
+    <h2 class="secao__titulo" id="usar-titulo">Como usar</h2>
+    <p class="secao__lide">Os arquivos têm endereço fixo. Dá para ler direto, sem baixar, em qualquer ferramenta que leia CSV pela web. Um exemplo com DuckDB:</p>
+    <pre class="codigo" id="exemplo"></pre>
+    <p class="nota">O <a href="datapackage.json">datapackage.json</a> segue o padrão Frictionless Data Package: traz a licença, as fontes, a chave de cada tabela e o tipo e o significado de cada coluna. Bibliotecas como frictionless-py leem e validam o conjunto a partir dele.</p>
+  </section>
+
+  <section class="secao" id="metodo" aria-labelledby="metodo-titulo">
+    <h2 class="secao__titulo" id="metodo-titulo">O que saber antes de usar</h2>
+    <dl class="notas">
+      <div><dt>Licença</dt><dd>CC BY 4.0: use à vontade, citando a LOKGAM e o endereço do repositório. Os catálogos de origem continuam sendo de quem os mantém; as ressalvas estão em <a id="link-licenca" href="#">data/README.md</a>.</dd></div>
+      <div><dt>O que fica de fora</dt><dd>Títulos adultos ou sensíveis não entram em nenhuma tabela. Endereço completo só aparece nas fichas aprovadas, que já estão na vitrine; dos outros ports, só o domínio.</dd></div>
+      <div><dt>Valores</dt><dd>Datas e horas em UTC, no formato ISO 8601. Campo vazio quer dizer valor desconhecido ou que não se aplica. Listas vêm separadas por ponto e vírgula; fontes, por espaço.</dd></div>
+      <div><dt>Limites</dt><dd>"No ar" quer dizer que a página respondeu, não que o jogo funciona. A precisão é de um dia. A origem dos jogos é uma classificação editorial e cobre só parte da lista. As curvas de sobrevivência ainda têm poucas semanas.</dd></div>
+    </dl>
+  </section>
+
+  <footer class="rodape">
+    <p>Jogos, nomes e marcas pertencem aos seus donos. A LOKGAM não hospeda jogos.</p>
+  </footer>
+</div>
+
+<script type="application/json" id="dados">__DADOS__</script>
+<script>
+/*__BASE_JS__*/
+</script>
+<script>
+(function () {
+  var L = window.LOKGAM;
+  var D = JSON.parse(document.getElementById('dados').textContent);
+  var $ = function (s) { return document.querySelector(s); };
+  function no(tag, classe, texto) {
+    var n = document.createElement(tag);
+    if (classe) n.className = classe;
+    if (texto != null) n.textContent = texto;
+    return n;
+  }
+  var milhar = function (n) { return n.toLocaleString('pt-BR'); };
+  var tamanho = function (b) { return b < 1024 ? b + ' B' : (b / 1024).toLocaleString('pt-BR', { maximumFractionDigits: b < 10240 ? 1 : 0 }) + ' KB'; };
+  var TIPO = { string: 'texto', integer: 'inteiro', number: 'número', boolean: 'sim/não', date: 'data', datetime: 'data e hora' };
+  var P = D.package;
+
+  $('#link-repo').href = D.repo;
+  $('#link-licenca').href = D.repo + '/blob/main/data/README.md';
+  L.ajustarLetreiro($('#marca-nome'));
+  L.aoRedimensionar(function () { L.ajustarLetreiro($('#marca-nome')); });
+  if (P.updated) L.aCadaMinuto(function () { $('#atualizado').textContent = 'dados ' + L.quando({ checked_at: P.updated }, Date.now()); });
+
+  $('#arquivos-lide').textContent = P.resources.length + ' tabelas em CSV (UTF-8, vírgula, uma linha de cabeçalho), com ' +
+    milhar(P.resources.reduce(function (t, r) { return t + r.rows; }, 0)) + ' linhas no total.';
+  P.resources.forEach(function (r) {
+    var li = no('li', 'arquivo');
+    var topo = no('div', 'arquivo__topo');
+    topo.appendChild(no('span', 'arquivo__nome', r.title));
+    topo.appendChild(no('span', 'arquivo__meta', r.path + ' · ' + L.plural(r.rows, 'linha', 'linhas') + ' · ' + tamanho(r.bytes)));
+    var baixar = no('a', 'arquivo__baixar', 'Baixar CSV');
+    baixar.href = r.path;
+    baixar.setAttribute('download', '');
+    topo.appendChild(baixar);
+    li.appendChild(topo);
+    li.appendChild(no('p', '', r.description));
+    var det = no('details');
+    det.appendChild(no('summary', '', L.plural(r.schema.fields.length, 'coluna', 'colunas') + ' · chave: ' + r.schema.primaryKey.join(' + ')));
+    var dl = no('dl', 'colunas');
+    r.schema.fields.forEach(function (f) {
+      dl.appendChild(no('dt', '', f.name));
+      dl.appendChild(no('dd', 'tipo', TIPO[f.type] || f.type));
+      dl.appendChild(no('dd', 'desc', f.description));
+    });
+    det.appendChild(dl);
+    li.appendChild(det);
+    $('#arquivos-lista').appendChild(li);
+  });
+
+  var base = D.site + 'dados/';
+  $('#exemplo').textContent =
+    "-- Ports listados por plataforma de origem do jogo\n" +
+    "select j.origin, count(*) as ports\n" +
+    "from '" + base + "ports.csv' p\n" +
+    "join '" + base + "jogos.csv' j on j.id = p.game_id\n" +
+    "where p.listed\n" +
+    "group by all\n" +
+    "order by ports desc;";
+})();
+</script>
+</body>
+</html>

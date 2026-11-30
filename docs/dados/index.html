@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dados abertos · LOKGAM</title>
+<meta name="description" content="As tabelas da LOKGAM em CSV, com dicionário de dados: jogos, ports, fichas, eventos, quedas e curvas de sobrevivência. Licença CC BY 4.0, atualizadas pelos robôs do projeto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Parede de locadora: balcão compacto no topo, um mosaico só de capas geradas, e a ficha abre como cartão de locação.
+     O observatório usa o mesmo balcão e troca a parede por medidas: situação agora, faixas de conferência e um gráfico por mês. */
+  --wall:#ECE9F5;
+  --wall-2:#D6D0EA;
+  --ink:#1A1630;
+  --ink-2:#5A5378;
+  --paper:#FFFDF6;
+  --paper-2:#F4EFDE;
+  --paper-ink:#1A1630;
+  --paper-ink-2:#5F5873;
+  --paper-line:#D8D1BD;
+  --accent:#FFD21F;
+  --accent-ink:#1A1630;
+  --plastico:#A7A2BD;
+  --plastico-ink:#221D3D;
+  /* Estado de um link: nunca usado para outra coisa */
+  --ok:#157A4B;
+  --warn:#9A5800;
+  --bad:#BF2F1E;
+  --idle:#6A6485;
+  /* Séries de gráfico, validadas contra a parede clara e a escura */
+  --serie-1:#3C49D6;
+  --serie-2:#D6478E;
+  --font-display:"Anybody","Arial Narrow","Helvetica Neue",Impact,sans-serif;
+  --font-body:"Schibsted Grotesk","Segoe UI",system-ui,-apple-system,sans-serif;
+  --font-mono:"Martian Mono",ui-monospace,"Cascadia Mono","SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --wall:#15122B;
+    --wall-2:#2B2654;
+    --ink:#F1EEFF;
+    --ink-2:#ABA5CC;
+    --paper:#231F42;
+    --paper-2:#2D2853;
+    --paper-ink:#F1EEFF;
+    --paper-ink-2:#B3ADD2;
+    --paper-line:#433D73;
+    --accent:#FFD21F;
+    --accent-ink:#1A1630;
+    --plastico:#6B6690;
+    --plastico-ink:#100D22;
+    --ok:#57DDA0;
+    --warn:#FFBB55;
+    --bad:#FF8572;
+    --idle:#9D97BD;
+    --serie-1:#6E7BF2;
+    --serie-2:#D55181;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --wall:#15122B;
+  --wall-2:#2B2654;
+  --ink:#F1EEFF;
+  --ink-2:#ABA5CC;
+  --paper:#231F42;
+  --paper-2:#2D2853;
+  --paper-ink:#F1EEFF;
+  --paper-ink-2:#B3ADD2;
+  --paper-line:#433D73;
+  --accent:#FFD21F;
+  --accent-ink:#1A1630;
+  --plastico:#6B6690;
+  --plastico-ink:#100D22;
+  --ok:#57DDA0;
+  --warn:#FFBB55;
+  --bad:#FF8572;
+  --idle:#9D97BD;
+  --serie-1:#6E7BF2;
+  --serie-2:#D55181;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--wall);color:var(--ink);font-family:var(--font-body);font-size:1rem;line-height:1.5}
+[hidden]{display:none !important}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}
+
+.pagina{max-width:1180px;margin:0 auto;padding:clamp(14px,2.4vw,24px) clamp(16px,4vw,40px) 56px;display:flex;flex-direction:column;gap:clamp(30px,5vw,60px)}
+
+/* Trilho de navegação */
+.trilho{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;font-family:var(--font-mono);font-size:.74rem;letter-spacing:.04em}
+.trilho a{padding:.5em 0;text-decoration:none;border-bottom:3px solid transparent}
+.trilho a:hover{border-bottom-color:var(--ink-2)}
+.trilho a[aria-current="page"]{font-weight:600;border-bottom-color:var(--ink)}
+.trilho__fora{margin-left:auto;color:var(--ink-2)}
+
+/* Balcão */
+.balcao{display:grid;gap:16px;container-type:inline-size}
+.marca{display:grid;gap:4px}
+.marca__sobre{margin:0;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.marca__nome{margin:0;font-family:var(--font-display);font-stretch:150%;font-weight:900;font-size:clamp(2rem,10.4cqi,9rem);line-height:.8;letter-spacing:-.015em;text-transform:uppercase;white-space:nowrap;overflow:hidden;padding-block:.05em}
+.marca__sub{margin:0;font-family:var(--font-display);font-stretch:150%;font-weight:500;font-size:clamp(.82rem,2.4cqi,1.6rem);line-height:1.1;letter-spacing:.3em;text-transform:uppercase}
+.tese{margin:6px 0 0;max-width:60ch;font-size:clamp(1.02rem,1.7cqi,1.22rem);text-wrap:pretty}
+.placar{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:0;list-style:none;font-family:var(--font-mono);font-size:.74rem;color:var(--ink-2)}
+.placar b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.placar a{text-underline-offset:3px}
+
+/* Selos: os adesivos de classificação */
+.selo{display:inline-flex;align-items:center;gap:.5em;font-family:var(--font-mono);font-weight:600;font-size:.66rem;line-height:1;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;padding:.55em .8em;border-radius:999px;border:2px solid transparent;background:var(--selo-bg);color:var(--selo-fg)}
+.selo--official{--selo-bg:#8DB8FF;--selo-fg:#0A1B4D}
+.selo--free{--selo-bg:#5FE3A4;--selo-fg:#06301C}
+.selo--demo{--selo-bg:#FFB74A;--selo-fg:#3D2000}
+.selo--byo_files{--selo-bg:#FF93CC;--selo-fg:#4D0A2E}
+
+/* Luz de status da capa */
+.led{flex:none;display:inline-block;width:.85em;height:.85em;border-radius:50%;box-shadow:0 0 0 1.5px rgba(8,5,25,.75)}
+.led--online{background:#3BE590}
+.led--unstable{background:#FFB020}
+.led--offline{background:#FF4D3D}
+.led--unverified{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}
+
+/* Faixa de conferências: cada barrinha é uma conferência, e a altura repete o que a cor diz */
+.faixa{display:flex;align-items:flex-end;justify-content:flex-end;gap:2px;height:18px;min-width:0;overflow:hidden}
+.pulso{flex:none;display:inline-block;width:6px;height:18px;border-radius:2px;background:currentColor}
+.pulso--online{color:var(--ok)}
+.pulso--unstable{color:var(--warn);height:11px}
+.pulso--offline{color:var(--bad);height:5px}
+.pulso--unverified{color:var(--idle);background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}
+.pulso--vazio{height:2px;color:var(--wall-2)}
+.legenda-pulso{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0;padding:0;list-style:none;font-family:var(--font-mono);font-size:.7rem;color:var(--ink-2)}
+.legenda-pulso li{display:inline-flex;align-items:flex-end;gap:7px;line-height:1.2}
+
+/* Seções */
+.secao{display:grid;gap:18px}
+.secao__titulo{margin:0;font-family:var(--font-display);font-stretch:130%;font-weight:800;font-size:clamp(1.35rem,3vw,2.1rem);line-height:1;text-transform:uppercase;text-wrap:balance}
+.secao__lide{margin:0;max-width:64ch;color:var(--ink-2)}
+.notas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px 28px;margin:0;padding:18px 0 0;border-top:2px solid var(--wall-2)}
+.notas div{display:grid;gap:4px;align-content:start}
+.notas dt{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.notas dd{margin:0;font-size:.92rem;color:var(--ink-2)}
+.rodape{display:grid;gap:6px;padding-top:22px;border-top:2px solid var(--ink);font-size:.86rem;color:var(--ink-2);max-width:78ch}
+.rodape p{margin:0}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+}
+
+/* Peças de dados que mais de uma página usa: números grandes, gráfico de colunas e tabelas */
+.nota{margin:0;max-width:70ch;font-size:.88rem;color:var(--ink-2)}
+.agora{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.agora li{display:grid;gap:6px;padding:16px 18px 18px 0}
+.agora li + li{padding-left:18px;border-left:1px solid var(--wall-2)}
+.agora__rotulo{display:flex;align-items:flex-end;gap:8px;font-size:.9rem;color:var(--ink-2);line-height:1.2}
+.agora__valor{font-size:clamp(2rem,5vw,3.1rem);font-weight:700;line-height:1;letter-spacing:-.02em}
+.figura{margin:0;display:grid;gap:14px}
+.figura__topo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px}
+.legenda{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0;padding:0;list-style:none;font-size:.86rem}
+.legenda li{display:inline-flex;align-items:center;gap:8px}
+.legenda small{color:var(--ink-2);font-size:.8rem}
+.amostra{flex:none;width:12px;height:12px;border-radius:3px}
+.amostra--1{background:var(--serie-1)}
+.amostra--2{background:var(--serie-2)}
+.plot{position:relative}
+.plot svg{display:block;width:100%;height:auto;overflow:visible}
+.plot .grade{stroke:var(--wall-2);stroke-width:1}
+.plot .eixo{stroke:var(--ink-2);stroke-width:1}
+.plot text{font-family:var(--font-mono);font-size:10px;fill:var(--ink-2)}
+.plot .rotulo-valor{font-family:var(--font-body);font-size:12px;font-weight:700;fill:var(--ink)}
+.plot .seg-1{fill:var(--serie-1)}
+.plot .seg-2{fill:var(--serie-2)}
+.plot .faixa-alvo{fill:var(--ink);opacity:0}
+.plot .coluna{cursor:default;outline:none}
+.plot .coluna:hover .faixa-alvo,.plot .coluna:focus-visible .faixa-alvo{opacity:.07}
+.plot .coluna:hover .seg-1,.plot .coluna:hover .seg-2,.plot .coluna:focus-visible .seg-1,.plot .coluna:focus-visible .seg-2{filter:brightness(1.14)}
+.plot .coluna:focus-visible .faixa-alvo{stroke:var(--ink);stroke-width:2;opacity:.1}
+.dica{position:absolute;z-index:3;pointer-events:none;min-width:11rem;padding:10px 12px;border-radius:6px;background:var(--ink);color:var(--wall);font-size:.82rem;line-height:1.35;box-shadow:0 8px 20px rgba(8,5,25,.3)}
+.dica__valor{font-size:1rem;font-weight:700}
+.dica__rotulo{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;opacity:.75;padding-bottom:6px}
+.dica__linha{display:flex;align-items:center;gap:8px}
+.dica__linha b{font-variant-numeric:tabular-nums}
+.chave{flex:none;width:12px;height:3px;border-radius:2px}
+.chave--1{background:var(--serie-1)}
+.chave--2{background:var(--serie-2)}
+.alternar{justify-self:start;font:inherit;font-family:var(--font-mono);font-size:.72rem;color:var(--ink);background:none;border:0;padding:.4em 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.tabela-rolagem{overflow-x:auto}
+.tabela{width:100%;border-collapse:collapse;font-size:.92rem}
+.tabela th{text-align:left;font-family:var(--font-mono);font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);padding:0 14px 8px 0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+.tabela td{vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--wall-2)}
+.tabela .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tabela th.num{text-align:right;white-space:normal}
+.tabela small{display:block;font-weight:400;color:var(--ink-2)}
+.tabela--estreita{max-width:34rem}
+.figura__titulo{margin:0;font-family:var(--font-mono);font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.tabela__legenda{caption-side:top;text-align:left;padding-bottom:10px;font-family:var(--font-mono);font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.agora__valor a{text-decoration:none}
+.agora__valor a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
+.agora__detalhe{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.02em;color:var(--ink-2)}
+.tabela td.dominio{font-family:var(--font-mono);font-size:.82rem;overflow-wrap:anywhere}
+.barra{display:block;height:8px;min-width:2px;border-radius:4px;background:var(--serie-1)}
+.celula-barra{width:26%;vertical-align:middle !important}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(30px,5vw,60px) 48px;align-items:start}
+.duas > *{min-width:0}
+@media (max-width:760px){
+  .celula-barra,.coluna-barra{display:none}
+  .agora{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .agora li:nth-child(3){padding-left:0;border-left:0}
+  .agora li:nth-child(n+3){border-top:1px solid var(--wall-2)}
+}
+
+.arquivos{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.arquivo{padding:16px 0;border-bottom:1px solid var(--wall-2)}
+.arquivo__topo{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.arquivo__nome{font-weight:700;font-size:1.05rem}
+.arquivo__meta{font-family:var(--font-mono);font-size:.68rem;color:var(--ink-2)}
+.arquivo__baixar{margin-left:auto;font-family:var(--font-mono);font-size:.74rem}
+.arquivo p{margin:6px 0 0;max-width:70ch;color:var(--ink-2);font-size:.92rem}
+.arquivo details{margin-top:8px}
+.arquivo summary{cursor:pointer;font-family:var(--font-mono);font-size:.72rem}
+.arquivo summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.colunas{margin:10px 0 0;display:grid;grid-template-columns:minmax(8rem,auto) 5.5rem minmax(0,1fr);gap:6px 14px;font-size:.86rem}
+.colunas dt{font-family:var(--font-mono);font-size:.74rem;font-weight:600;overflow-wrap:anywhere}
+.colunas dd{margin:0;color:var(--ink-2)}
+.colunas .tipo{font-family:var(--font-mono);font-size:.68rem}
+.codigo{margin:0;padding:12px 14px;overflow-x:auto;background:var(--wall-2);border-radius:6px;font-family:var(--font-mono);font-size:.74rem;line-height:1.6}
+@media (max-width:560px){.colunas{grid-template-columns:minmax(0,1fr) auto}.colunas dd.desc{grid-column:1/-1;margin-bottom:6px}.arquivo__baixar{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="pagina">
+  <nav class="trilho" aria-label="Páginas do site">
+    <a href="../">Observatório</a>
+    <a href="../evolucao/">Evolução</a>
+    <a href="../vitrine/">Onde jogar</a>
+    <a href="./" aria-current="page">Dados</a>
+    <a class="trilho__fora" id="link-repo" href="https://github.com/GabrielKSG7/LOKGAM" rel="noopener noreferrer">Código e dados no GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+
+  <header class="balcao">
+    <div class="marca">
+      <p class="marca__sobre">Observatório · <span id="atualizado"></span></p>
+      <h1 class="marca__nome" id="marca-nome"><span>Dados</span></h1>
+      <p class="marca__sub">abertos, em CSV</p>
+    </div>
+    <p class="tese">As tabelas que alimentam o site, para baixar e usar: jogos, ports, fichas, eventos, quedas e curvas de sobrevivência. Os robôs atualizam tudo junto com as páginas, e cada coluna está descrita abaixo.</p>
+  </header>
+
+  <section class="secao" id="arquivos" aria-labelledby="arquivos-titulo">
+    <h2 class="secao__titulo" id="arquivos-titulo">Tabelas</h2>
+    <p class="secao__lide" id="arquivos-lide"></p>
+    <ul class="arquivos" id="arquivos-lista"></ul>
+  </section>
+
+  <section class="secao" id="usar" aria-labelledby="usar-titulo">
+    <h2 class="secao__titulo" id="usar-titulo">Como usar</h2>
+    <p class="secao__lide">Os arquivos têm endereço fixo. Dá para ler direto, sem baixar, em qualquer ferramenta que leia CSV pela web. Um exemplo com DuckDB:</p>
+    <pre class="codigo" id="exemplo"></pre>
+    <p class="nota">O <a href="datapackage.json">datapackage.json</a> segue o padrão Frictionless Data Package: traz a licença, as fontes, a chave de cada tabela e o tipo e o significado de cada coluna. Bibliotecas como frictionless-py leem e validam o conjunto a partir dele.</p>
+  </section>
+
+  <section class="secao" id="metodo" aria-labelledby="metodo-titulo">
+    <h2 class="secao__titulo" id="metodo-titulo">O que saber antes de usar</h2>
+    <dl class="notas">
+      <div><dt>Licença</dt><dd>CC BY 4.0: use à vontade, citando a LOKGAM e o endereço do repositório. Os catálogos de origem continuam sendo de quem os mantém; as ressalvas estão em <a id="link-licenca" href="#">data/README.md</a>.</dd></div>
+      <div><dt>O que fica de fora</dt><dd>Títulos adultos ou sensíveis não entram em nenhuma tabela. Endereço completo só aparece nas fichas aprovadas, que já estão na vitrine; dos outros ports, só o domínio.</dd></div>
+      <div><dt>Valores</dt><dd>Datas e horas em UTC, no formato ISO 8601. Campo vazio quer dizer valor desconhecido ou que não se aplica. Listas vêm separadas por ponto e vírgula; fontes, por espaço.</dd></div>
+      <div><dt>Limites</dt><dd>"No ar" quer dizer que a página respondeu, não que o jogo funciona. A precisão é de um dia. A origem dos jogos é uma classificação editorial e cobre só parte da lista. As curvas de sobrevivência ainda têm poucas semanas.</dd></div>
+    </dl>
+  </section>
+
+  <footer class="rodape">
+    <p>Jogos, nomes e marcas pertencem aos seus donos. A LOKGAM não hospeda jogos.</p>
+  </footer>
+</div>
+
+<script type="application/json" id="dados">{"repo":"https://github.com/GabrielKSG7/LOKGAM","site":"https://gabrielksg7.github.io/LOKGAM/","package":{"profile":"tabular-data-package","name":"lokgam","title":"LOKGAM: observatório dos ports de jogos de console para navegador","description":"Ports de jogos que rodam no navegador: o que os catálogos públicos listam, se cada versão continua no ar, fichas curadas sobre o que cada port distribui e quanto tempo os ports duram. Atualizado pelos robôs do projeto.","homepage":"https://gabrielksg7.github.io/LOKGAM/","updated":"2026-11-30T16:10:21Z","licenses":[{"name":"CC-BY-4.0","title":"Creative Commons Atribuição 4.0","path":"https://creativecommons.org/licenses/by/4.0/"}],"sources":[{"title":"Repositório da LOKGAM","path":"https://github.com/GabrielKSG7/LOKGAM"},{"title":"Catálogos de origem e suas licenças","path":"https://github.com/GabrielKSG7/LOKGAM/blob/main/data/README.md"}],"resources":[{"name":"jogos","title":"Jogos","description":"Um jogo por linha: quantos ports as listas trazem e a plataforma em que ele saiu primeiro.","path":"jogos.csv","format":"csv","mediatype":"text/csv","encoding":"utf-8","rows":948,"bytes":63036,"schema":{"fields":[{"name":"id","type":"string","description":"Chave do jogo: o nome sem o que a lista põe entre parênteses, sem pontuação e com as grafias niveladas."},{"name":"title","type":"string","description":"Nome do jogo."},{"name":"origin","type":"string","description":"Plataforma em que o jogo saiu primeiro. Vazio: não classificado."},{"name":"console","type":"boolean","description":"true: console ou fliperama. false: computador, celular ou navegador. Vazio: não classificado."},{"name":"ports","type":"integer","description":"Ports conhecidos, listados ou que já saíram da lista."},{"name":"listed_ports","type":"integer","description":"Ports listados agora."},{"name":"playable_ports","type":"integer","description":"Ports listados agora com versão para abrir no navegador."},{"name":"sources","type":"string","description":"Catálogos em que o jogo aparece, separados por ponto e vírgula."},{"name":"ficha_ids","type":"string","description":"Fichas curadas do jogo, separadas por ponto e vírgula."}],"primaryKey":["id"],"missingValues":[""]}},{"name":"ports","title":"Ports","description":"Um port por linha: entradas de catálogo que apontam para a mesma versão jogável viram uma só. O endereço completo não é publicado, só o domínio.","path":"ports.csv","format":"csv","mediatype":"text/csv","encoding":"utf-8","rows":1059,"bytes":166062,"schema":{"fields":[{"name":"id","type":"string","description":"Chave do port: a primeira entrada de catálogo, como fonte:chave."},{"name":"game_id","type":"string","description":"Jogo do port (jogos.id)."},{"name":"title","type":"string","description":"Título como o catálogo escreve."},{"name":"variant","type":"string","description":"O que o catálogo põe entre parênteses no fim do título, quando não é só um número."},{"name":"play_host","type":"string","description":"Domínio da versão jogável. Vazio: só código-fonte."},{"name":"hosting","type":"string","description":"own: domínio próprio. shared: hospedagem compartilhada (GitHub Pages, itch.io etc.). none: sem versão jogável."},{"name":"source_owner","type":"string","description":"Dono do repositório do código, quando há."},{"name":"ficha_ids","type":"string","description":"Fichas curadas ligadas ao port, separadas por ponto e vírgula."},{"name":"first_seen","type":"datetime","description":"Quando a coleta viu o port pela primeira vez (UTC)."},{"name":"first_seen_basis","type":"string","description":"added: o port chegou depois do primeiro retrato e a data é a da chegada. baseline: já estava no primeiro retrato, e a data é só um teto."},{"name":"listed","type":"boolean","description":"Se o port está listado agora."},{"name":"removed_at","type":"datetime","description":"Quando saiu da lista (UTC), se saiu."},{"name":"state","type":"string","description":"Situação na última conferência: online, unstable, offline ou unverified (o site barrou o robô)."},{"name":"state_since","type":"datetime","description":"Desde quando está nessa situação (UTC)."}],"primaryKey":["id"],"missingValues":[""]}},{"name":"fichas","title":"Fichas","description":"As fichas curadas: o que cada port distribui, com que direito, e a avaliação editorial. O endereço para jogar só aparece nas fichas aprovadas.","path":"fichas.csv","format":"csv","mediatype":"text/csv","encoding":"utf-8","rows":72,"bytes":15208,"schema":{"fields":[{"name":"id","type":"string","description":"Chave da ficha."},{"name":"title","type":"string","description":"Nome do jogo, revisado."},{"name":"year","type":"integer","description":"Ano do primeiro lançamento do jogo."},{"name":"platforms","type":"string","description":"Plataformas originais, separadas por ponto e vírgula."},{"name":"rights_holder","type":"string","description":"Dono dos direitos do jogo."},{"name":"port_name","type":"string","description":"Nome do port."},{"name":"technique","type":"string","description":"Como o jogo chegou ao navegador."},{"name":"rights_status","type":"string","description":"O que o port distribui: official, free, demo, byo_files (pede a cópia do jogador), bundled (traz o jogo comercial) ou unknown."},{"name":"curation_state","type":"string","description":"approved (na vitrine), pending (em análise) ou rejected (só a ficha)."},{"name":"risk","type":"string","description":"Avaliação editorial do risco de remoção. Não é parecer jurídico."},{"name":"play_url","type":"string","description":"Endereço para jogar. Só nas fichas aprovadas."},{"name":"source_urls","type":"string","description":"Fontes da ficha, separadas por espaço."}],"primaryKey":["id"],"missingValues":[""]}},{"name":"eventos","title":"Eventos","description":"Fatos datados sobre as fichas, cada um com fonte: lançamentos, notificações de direitos, remoções e quedas.","path":"eventos.csv","format":"csv","mediatype":"text/csv","encoding":"utf-8","rows":19,"bytes":5809,"schema":{"fields":[{"name":"id","type":"string","description":"Chave do evento."},{"name":"port_id","type":"string","description":"Ficha a que o evento se refere (fichas.id)."},{"name":"date","type":"string","description":"Data com a precisão conhecida: AAAA-MM ou AAAA-MM-DD."},{"name":"date_basis","type":"string","description":"occurred: dia do fato. reported: dia em que foi noticiado."},{"name":"kind","type":"string","description":"launch, dmca_notice, removal, outage, restored ou model_change."},{"name":"actor","type":"string","description":"Quem agiu, quando se sabe."},{"name":"summary","type":"string","description":"Resumo do fato."},{"name":"source_urls","type":"string","description":"Fontes, separadas por espaço."}],"primaryKey":["id"],"missingValues":[""]}},{"name":"quedas","title":"Quedas","description":"Cada período fora do ar de uma versão listada, visto pela conferência diária.","path":"quedas.csv","format":"csv","mediatype":"text/csv","encoding":"utf-8","rows":93,"bytes":11441,"schema":{"fields":[{"name":"source","type":"string","description":"Catálogo."},{"name":"key","type":"string","description":"Chave da entrada no catálogo."},{"name":"title","type":"string","description":"Título como o catálogo escreve."},{"name":"play_host","type":"string","description":"Domínio da versão."},{"name":"started_at","type":"datetime","description":"Conferência em que a queda foi vista (UTC)."},{"name":"started_basis","type":"string","description":"observed: vista acontecer. before_first_check: já estava fora do ar na primeira conferência."},{"name":"ended_at","type":"datetime","description":"Fim da queda (UTC). Vazio enquanto dura."},{"name":"end_reason","type":"string","description":"recovered (voltou) ou removed (saiu da lista ainda fora do ar)."},{"name":"hours_down","type":"number","description":"Horas fora do ar, com a resolução de uma conferência por dia."},{"name":"collective","type":"boolean","description":"Se fez parte de uma queda coletiva: três ou mais versões do mesmo domínio na mesma conferência."}],"primaryKey":["source","key","started_at"],"missingValues":[""]}},{"name":"situacao_diaria","title":"Situação diária","description":"Quantas versões estavam em cada situação em cada conferência.","path":"situacao_diaria.csv","format":"csv","mediatype":"text/csv","encoding":"utf-8","rows":21,"bytes":1374,"schema":{"fields":[{"name":"source","type":"string","description":"Catálogo."},{"name":"run_at","type":"datetime","description":"Conferência (UTC)."},{"name":"checked","type":"integer","description":"Versões conferidas."},{"name":"online","type":"integer","description":"No ar."},{"name":"unstable","type":"integer","description":"Instáveis."},{"name":"offline","type":"integer","description":"Fora do ar."},{"name":"offline_collective","type":"integer","description":"Fora do ar em queda coletiva."},{"name":"offline_isolated","type":"integer","description":"Fora do ar sozinhas."},{"name":"unverified","type":"integer","description":"Não conferidas: o site barrou o robô."}],"primaryKey":["source","run_at"],"missingValues":[""]}},{"name":"evolucao_diaria","title":"Evolução diária","description":"A lista de cada dia de coleta, refeita a partir do registro de mudanças.","path":"evolucao_diaria.csv","format":"csv","mediatype":"text/csv","encoding":"utf-8","rows":20,"bytes":726,"schema":{"fields":[{"name":"day","type":"date","description":"Dia da coleta."},{"name":"ports","type":"integer","description":"Ports listados."},{"name":"console_ports","type":"integer","description":"Ports listados de jogos de console ou fliperama."},{"name":"added","type":"integer","description":"Ports que entraram neste dia."},{"name":"added_console","type":"integer","description":"Dos que entraram, os de console ou fliperama."},{"name":"removed","type":"integer","description":"Ports que saíram neste dia."},{"name":"checked","type":"integer","description":"Versões conferidas na última conferência do dia."},{"name":"offline","type":"integer","description":"Versões fora do ar na última conferência do dia."}],"primaryKey":["day"],"missingValues":[""]}},{"name":"sobrevivencia","title":"Sobrevivência","description":"Curvas de Kaplan-Meier por dia: quanto tempo uma versão fica sem cair (online) e quanto tempo um port novo fica na lista (listed). Com poucas semanas de coleta, o fim de cada curva se apoia em poucos casos.","path":"sobrevivencia.csv","format":"csv","mediatype":"text/csv","encoding":"utf-8","rows":38,"bytes":1042,"schema":{"fields":[{"name":"measure","type":"string","description":"online: até a primeira queda, para quem estava no ar na primeira conferência. listed: até sair da lista, só para quem chegou depois do primeiro retrato."},{"name":"day","type":"integer","description":"Dias desde o começo da observação."},{"name":"at_risk","type":"integer","description":"Quantos ainda estavam sendo observados no começo do dia."},{"name":"events","type":"integer","description":"Quantos tiveram o evento neste dia."},{"name":"censored","type":"integer","description":"Quantos deixaram de ser observados neste dia sem ter o evento."},{"name":"survival","type":"number","description":"Fração estimada que ainda não teve o evento ao fim do dia."},{"name":"cohort","type":"integer","description":"Tamanho do grupo acompanhado."}],"primaryKey":["measure","day"],"missingValues":[""]}}]}}</script>
+<script>
+/* Funções que a vitrine e o observatório dividem: textos, datas e a regra da luz de status. */
+window.LOKGAM = (function () {
+  'use strict';
+  var L = {};
+
+  L.esc = function (s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  };
+  L.plural = function (n, um, varios) { return n + ' ' + (n === 1 ? um : varios); };
+  L.lista = function (a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' e ' + a[a.length - 1]; };
+
+  L.ESTADO = { online: 'No ar', unstable: 'Instável', offline: 'Fora do ar', unverified: 'Não conferido' };
+  L.ESTADO_CURTO = { online: 'no ar', unstable: 'instável', offline: 'fora do ar', unverified: 'não conferido' };
+  L.TIPO = { launch: 'Lançamento', dmca_notice: 'Notificação de direitos autorais', removal: 'Remoção', outage: 'Queda', restored: 'Voltou ao ar', model_change: 'Mudou de modelo' };
+  L.TECNICA = {
+    native_web: 'Feito para a web',
+    source_port: 'Compilado a partir do código-fonte',
+    reimplementation: 'Motor reescrito do zero',
+    decompilation: 'Código reconstruído por engenharia reversa',
+    recompilation: 'Recompilação estática do código original',
+    emulation: 'Emulação no navegador',
+    unknown: 'Ainda não identificada'
+  };
+  L.MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+
+  /* "2026-11-10" vira 10/11/2026, "2026-09" vira set/2026, "2015" fica 2015 */
+  L.data = function (s) {
+    if (!s) return '';
+    var p = s.slice(0, 10).split('-');
+    if (p[2]) return p[2] + '/' + p[1] + '/' + p[0];
+    if (p[1]) return L.MES[+p[1] - 1] + '/' + p[0];
+    return p[0];
+  };
+  /* Data só com mês vai para o fim daquele mês na ordenação */
+  L.chave = function (d) { return d.length === 7 ? d + '-99' : d; };
+  L.temHora = function (s) { return s.length > 10; };
+  L.instante = function (s) { return Date.parse(L.temHora(s) ? s : s + 'T12:00:00Z'); };
+  L.dataHora = function (s) {
+    if (!L.temHora(s)) return L.data(s);
+    return new Date(s).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+  };
+  L.idadeCurta = function (ms) {
+    var min = Math.max(0, Math.round(ms / 60000));
+    if (min < 1) return 'agora';
+    if (min < 60) return min + ' min';
+    var h = Math.round(min / 60);
+    return h < 48 ? h + ' h' : Math.round(h / 24) + ' d';
+  };
+  L.ha = function (ms) {
+    var curta = L.idadeCurta(ms);
+    return curta === 'agora' ? 'agora há pouco' : 'há ' + curta;
+  };
+  /* Quando foi uma conferência: "há 3 h", ou "em 10/11" se ela só tem o dia */
+  L.quando = function (check, agora, curto) {
+    if (!check) return '';
+    if (!L.temHora(check.checked_at)) {
+      var p = check.checked_at.split('-');
+      return (curto ? '' : 'em ') + p[2] + '/' + p[1];
+    }
+    var ms = agora - Date.parse(check.checked_at);
+    return curto ? L.idadeCurta(ms) : L.ha(ms);
+  };
+
+  /* A regra da luz. Vale a última conferência que de fato viu o site, e ela vale
+     por 72 horas. Depois disso, ou sem nenhuma, a luz volta para "não conferido":
+     a página nunca afirma o estado de agora com base em dado velho. */
+  L.VALIDADE_MS = 72 * 3600 * 1000;
+  L.situacao = function (item, agora) {
+    var visto = item.seen;
+    if (visto && agora - L.instante(visto.checked_at) <= L.VALIDADE_MS) return { state: visto.state, check: visto, vencida: false };
+    return { state: 'unverified', check: visto || item.last || null, vencida: !!visto };
+  };
+
+  /* Faixa de conferências, da mais antiga para a mais recente. `vagas` completa
+     com traços à esquerda para todas as faixas de uma lista terem o mesmo tamanho. */
+  L.faixa = function (historico, vagas) {
+    var caixa = document.createElement('span');
+    caixa.className = 'faixa';
+    caixa.setAttribute('role', 'img');
+    var conta = { online: 0, unstable: 0, offline: 0, unverified: 0 };
+    for (var i = historico.length; i < (vagas || 0); i++) {
+      var vazio = document.createElement('i');
+      vazio.className = 'pulso pulso--vazio';
+      caixa.appendChild(vazio);
+    }
+    historico.forEach(function (h) {
+      var b = document.createElement('i');
+      b.className = 'pulso pulso--' + h[1];
+      b.title = L.dataHora(h[0]) + ': ' + L.ESTADO_CURTO[h[1]];
+      conta[h[1]]++;
+      caixa.appendChild(b);
+    });
+    var partes = Object.keys(conta).filter(function (k) { return conta[k]; }).map(function (k) { return conta[k] + ' ' + L.ESTADO_CURTO[k]; });
+    caixa.setAttribute('aria-label', historico.length
+      ? L.plural(historico.length, 'conferência', 'conferências') + ': ' + L.lista(partes)
+      : 'Nenhuma conferência ainda');
+    return caixa;
+  };
+
+  /* Letreiro: mantém a letra na largura máxima e ajusta o tamanho para ocupar a linha */
+  L.ajustarLetreiro = function (el, maximo) {
+    var letras = el.firstElementChild;
+    el.style.fontSize = '';
+    var fs = parseFloat(getComputedStyle(el).fontSize);
+    var w = letras.getBoundingClientRect().width;
+    if (w > 0) el.style.fontSize = Math.min(fs * el.clientWidth / w * 0.992, maximo || 190) + 'px';
+  };
+
+  L.aCadaMinuto = function (fn) { fn(); setInterval(fn, 60000); };
+
+  /* Colunas empilhadas, de uma ou duas séries, numa escala só a partir de zero.
+     opcoes: linhas, series [{valor: fn(linha), classe: 'seg-1'|'seg-2', rotulo}], rotulo(linha, i),
+     descricao(linha), dica(linha) -> {titulo, subtitulo, extra?}, titulo (para leitores de tela).
+     Devolve a função que redesenha; ela já é chamada de novo quando a janela muda de tamanho. */
+  L.colunas = function (plot, o) {
+    var NS = 'http://www.w3.org/2000/svg';
+    function el(tag, attrs, texto) {
+      var n = document.createElementNS(NS, tag);
+      for (var k in attrs) n.setAttribute(k, attrs[k]);
+      if (texto != null) n.textContent = texto;
+      return n;
+    }
+    function div(classe, texto) { var n = document.createElement('div'); n.className = classe; if (texto != null) n.textContent = texto; return n; }
+    function topo(x, y, w, h) {
+      var r = Math.min(4, h, w / 2);
+      return 'M' + x + ',' + (y + h) + ' L' + x + ',' + (y + r) + ' Q' + x + ',' + y + ' ' + (x + r) + ',' + y +
+        ' L' + (x + w - r) + ',' + y + ' Q' + (x + w) + ',' + y + ' ' + (x + w) + ',' + (y + r) + ' L' + (x + w) + ',' + (y + h) + ' Z';
+    }
+    var dica = div('dica');
+    dica.hidden = true;
+    function total(linha) { return o.series.reduce(function (t, s) { return t + s.valor(linha); }, 0); }
+    function mostrar(linha, x, y) {
+      var d = o.dica(linha);
+      dica.textContent = '';
+      dica.appendChild(div('dica__valor', d.titulo));
+      dica.appendChild(div('dica__rotulo', d.subtitulo));
+      if (o.series.length > 1) o.series.forEach(function (s, i) {
+        var l = div('dica__linha');
+        var chave = document.createElement('i');
+        chave.className = 'chave chave--' + (i + 1);
+        l.appendChild(chave);
+        var b = document.createElement('b');
+        b.textContent = s.valor(linha);
+        l.appendChild(b);
+        l.appendChild(document.createTextNode(s.rotulo));
+        dica.appendChild(l);
+      });
+      if (d.extra) dica.appendChild(div('dica__linha', d.extra));
+      dica.hidden = false;
+      var largura = dica.offsetWidth, altura = dica.offsetHeight, folga = 22;
+      var direita = x + folga, esquerda = x - folga - largura;
+      dica.style.left = Math.max(0, direita + largura <= plot.clientWidth ? direita : esquerda) + 'px';
+      dica.style.top = Math.max(0, Math.min(y - 6, plot.clientHeight - altura)) + 'px';
+    }
+    function desenhar() {
+      var linhas = o.linhas;
+      plot.textContent = '';
+      plot.appendChild(dica);
+      var W = Math.max(280, plot.clientWidth), esq = 34, dir = 6, alto = 24, alturaPlot = o.altura || 170, base = 22;
+      var H = alto + alturaPlot + base;
+      var banda = (W - esq - dir) / Math.max(1, linhas.length);
+      var larguraBarra = Math.min(28, Math.max(6, banda * 0.5));
+      var maior = Math.max.apply(null, linhas.map(total).concat([1]));
+      var passos = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
+      var passo = passos.filter(function (p) { return maior / p <= 5; })[0] || Math.ceil(maior / 5);
+      var teto = Math.ceil(maior / passo) * passo;
+      var y = function (v) { return alto + alturaPlot - v / teto * alturaPlot; };
+      var desenho = el('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: 'group', 'aria-label': o.titulo });
+      for (var t = 0; t <= teto; t += passo) {
+        desenho.appendChild(el('line', { x1: esq, x2: W - dir, y1: y(t), y2: y(t), 'class': t ? 'grade' : 'eixo' }));
+        desenho.appendChild(el('text', { x: esq - 8, y: y(t) + 3.5, 'text-anchor': 'end' }, t));
+      }
+      var pico = 0;
+      linhas.forEach(function (l, i) { if (total(l) > total(linhas[pico])) pico = i; });
+      var pular = banda < 34 ? Math.ceil(34 / banda) : 1;
+      linhas.forEach(function (linha, i) {
+        var soma = total(linha), cx = esq + banda * (i + 0.5), x = cx - larguraBarra / 2;
+        var g = el('g', { 'class': 'coluna', tabindex: 0, role: 'img', 'aria-label': o.descricao(linha) });
+        g.appendChild(el('rect', { 'class': 'faixa-alvo', x: esq + banda * i, y: alto - 14, width: banda, height: alturaPlot + 14 }));
+        /* Segmentos de baixo para cima; 2px da cor da parede entre eles; só a ponta de cima é arredondada */
+        var acumulado = 0, visiveis = o.series.filter(function (s) { return s.valor(linha) > 0; });
+        visiveis.forEach(function (s, k) {
+          var v = s.valor(linha), h = v / teto * alturaPlot, ultimo = k === visiveis.length - 1;
+          var vao = visiveis.length > 1 ? (k === 0 || ultimo ? 1 : 2) : 0;
+          if (ultimo) g.appendChild(el('path', { 'class': s.classe, d: topo(x, y(acumulado + v), larguraBarra, Math.max(1, h - (k ? 1 : 0))) }));
+          else g.appendChild(el('rect', { 'class': s.classe, x: x, y: y(acumulado + v) + vao, width: larguraBarra, height: Math.max(1, h - vao) }));
+          acumulado += v;
+        });
+        if (i === pico && soma > 0) g.appendChild(el('text', { 'class': 'rotulo-valor', x: cx, y: y(soma) - 7, 'text-anchor': 'middle' }, soma));
+        if (i % pular === 0) g.appendChild(el('text', { x: cx, y: alto + alturaPlot + 15, 'text-anchor': 'middle' }, o.rotulo(linha, i)));
+        var ver = function () { var k = plot.clientWidth / W; mostrar(linha, cx * k, y(soma) * k); };
+        g.addEventListener('pointerenter', ver);
+        g.addEventListener('focus', ver);
+        g.addEventListener('pointerleave', function () { dica.hidden = true; });
+        g.addEventListener('blur', function () { dica.hidden = true; });
+        desenho.appendChild(g);
+      });
+      plot.appendChild(desenho);
+    }
+    desenhar();
+    L.aoRedimensionar(desenhar);
+    return desenhar;
+  };
+
+  /* Liga um botão a uma tabela escondida: "Ver os números em tabela" */
+  L.alternarTabela = function (botao, tabela) {
+    botao.addEventListener('click', function () {
+      tabela.hidden = !tabela.hidden;
+      botao.setAttribute('aria-expanded', String(!tabela.hidden));
+      botao.textContent = tabela.hidden ? 'Ver os números em tabela' : 'Esconder a tabela';
+    });
+  };
+  L.aoRedimensionar = function (fn) {
+    var espera;
+    window.addEventListener('resize', function () { clearTimeout(espera); espera = setTimeout(fn, 120); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fn);
+  };
+
+  return L;
+})();
+
+</script>
+<script>
+(function () {
+  var L = window.LOKGAM;
+  var D = JSON.parse(document.getElementById('dados').textContent);
+  var $ = function (s) { return document.querySelector(s); };
+  function no(tag, classe, texto) {
+    var n = document.createElement(tag);
+    if (classe) n.className = classe;
+    if (texto != null) n.textContent = texto;
+    return n;
+  }
+  var milhar = function (n) { return n.toLocaleString('pt-BR'); };
+  var tamanho = function (b) { return b < 1024 ? b + ' B' : (b / 1024).toLocaleString('pt-BR', { maximumFractionDigits: b < 10240 ? 1 : 0 }) + ' KB'; };
+  var TIPO = { string: 'texto', integer: 'inteiro', number: 'número', boolean: 'sim/não', date: 'data', datetime: 'data e hora' };
+  var P = D.package;
+
+  $('#link-repo').href = D.repo;
+  $('#link-licenca').href = D.repo + '/blob/main/data/README.md';
+  L.ajustarLetreiro($('#marca-nome'));
+  L.aoRedimensionar(function () { L.ajustarLetreiro($('#marca-nome')); });
+  if (P.updated) L.aCadaMinuto(function () { $('#atualizado').textContent = 'dados ' + L.quando({ checked_at: P.updated }, Date.now()); });
+
+  $('#arquivos-lide').textContent = P.resources.length + ' tabelas em CSV (UTF-8, vírgula, uma linha de cabeçalho), com ' +
+    milhar(P.resources.reduce(function (t, r) { return t + r.rows; }, 0)) + ' linhas no total.';
+  P.resources.forEach(function (r) {
+    var li = no('li', 'arquivo');
+    var topo = no('div', 'arquivo__topo');
+    topo.appendChild(no('span', 'arquivo__nome', r.title));
+    topo.appendChild(no('span', 'arquivo__meta', r.path + ' · ' + L.plural(r.rows, 'linha', 'linhas') + ' · ' + tamanho(r.bytes)));
+    var baixar = no('a', 'arquivo__baixar', 'Baixar CSV');
+    baixar.href = r.path;
+    baixar.setAttribute('download', '');
+    topo.appendChild(baixar);
+    li.appendChild(topo);
+    li.appendChild(no('p', '', r.description));
+    var det = no('details');
+    det.appendChild(no('summary', '', L.plural(r.schema.fields.length, 'coluna', 'colunas') + ' · chave: ' + r.schema.primaryKey.join(' + ')));
+    var dl = no('dl', 'colunas');
+    r.schema.fields.forEach(function (f) {
+      dl.appendChild(no('dt', '', f.name));
+      dl.appendChild(no('dd', 'tipo', TIPO[f.type] || f.type));
+      dl.appendChild(no('dd', 'desc', f.description));
+    });
+    det.appendChild(dl);
+    li.appendChild(det);
+    $('#arquivos-lista').appendChild(li);
+  });
+
+  var base = D.site + 'dados/';
+  $('#exemplo').textContent =
+    "-- Ports listados por plataforma de origem do jogo\n" +
+    "select j.origin, count(*) as ports\n" +
+    "from '" + base + "ports.csv' p\n" +
+    "join '" + base + "jogos.csv' j on j.id = p.game_id\n" +
+    "where p.listed\n" +
+    "group by all\n" +
+    "order by ports desc;";
+})();
+</script>
+</body>
+</html>

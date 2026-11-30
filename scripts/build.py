@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera o site em docs/: a vitrine e o observatório, cada um em um arquivo só.
+"""Gera o site em docs/: o observatório, a evolução, a vitrine e os dados abertos.
 
 Uso: python3 scripts/build.py
 Valida a base antes; não gera nada se houver erro.
@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import sys
 
+import dataset
 import silver
 from metrics import base_summary, build_metrics, by_port, catalog_coverage, check_summary, is_monitored, latest
 from validate import ROOT, load_base, load_bronze, load_catalogs, load_jsonl, load_sources, validate
@@ -160,12 +161,16 @@ def main() -> int:
         "/*__BASE_JS__*/": (ROOT / "web" / "base.js").read_text(encoding="utf-8"),
     }
     data_css = {"/*__DADOS_CSS__*/": (ROOT / "web" / "dados.css").read_text(encoding="utf-8")}
+    package = dataset.write()  # docs/dados/*.csv e datapackage.json
     pages = {
         "index.html": render("observatorio.html", {**shared, **data_css, "__DADOS__": embed(observatory_payload(ports, events, checks))}),
         "vitrine/index.html": render(
             "vitrine.html", {**shared, "__DADOS__": embed(storefront_payload(ports, events, checks, load_catalogs()))}
         ),
         "evolucao/index.html": render("evolucao.html", {**shared, **data_css, "__DADOS__": embed(evolution_payload())}),
+        "dados/index.html": render(
+            "abertos.html", {**shared, **data_css, "__DADOS__": embed({"repo": REPO_URL, "site": dataset.SITE_URL, "package": package})}
+        ),
         # O observatório morava aqui antes de virar a página inicial.
         "observatorio/index.html": MOVED,
     }
