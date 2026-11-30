@@ -151,6 +151,17 @@ def test_evolution_platforms_new_and_broken(tables):
     assert sorted(broken) == ["c", "e"] and (broken["c"]["platform"], broken["c"]["collective"]) == ("PS2", True)
 
 
+def test_survival_curves(tables):
+    curve = lambda measure: [(r["day"], r["at_risk"], r["events"], r["censored"], r["survival"])
+                             for r in sorted(tables["gold_survival"], key=lambda r: r["day"]) if r["measure"] == measure]
+    # No ar na primeira conferência: a, b, c e e (desde T0) e g (desde T2). d começou fora do ar e fica de fora.
+    # a, b e c caem no dia 1; e fica instável, volta e cai no dia 3; g nunca cai e é censurado no dia 1.
+    assert curve("online") == [(0, 5, 0, 0, 1.0), (1, 5, 3, 1, 0.4), (2, 1, 0, 0, 0.4), (3, 1, 1, 0, 0.0)]
+    # Na lista: só g chegou depois do retrato; continua listado e é censurado na última coleta, um dia depois.
+    assert curve("listed") == [(0, 1, 0, 0, 1.0), (1, 1, 0, 1, 1.0)]
+    assert {r["cohort"] for r in tables["gold_survival"] if r["measure"] == "online"} == {5}
+
+
 def test_export_is_one_record_per_line(tables):
     text = gold.render(tables["gold_collective_outages"])
     assert text.startswith("[\n") and text.endswith("\n]\n") and json.loads(text) == tables["gold_collective_outages"]

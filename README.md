@@ -35,7 +35,7 @@ O projeto nasceu como uma vitrine no espírito do Click Jogos e do FRIV, e a vit
 - **Dois robôs agendados** no GitHub Actions: a coleta de catálogos (diária) e a conferência de links (algumas vezes por dia), que gravam e publicam sozinhos.
 - **Regras de curadoria executáveis:** `validate.py` recusa a base inteira se uma ficha violar o JSON Schema ou uma regra editorial (por exemplo, port que embute jogo comercial nunca vai para a vitrine com link).
 - **Disponibilidade medida com honestidade:** site que barra o robô é "não conferido", não "fora do ar", e não entra na conta.
-- **149 testes** e um CI que falha se o site publicado não bater com o que a base gera.
+- **150 testes** e um CI que falha se o site publicado não bater com o que a base gera.
 
 O projeto é um protótipo em evolução.
 
@@ -222,6 +222,7 @@ Limites conhecidos: o agrupamento por nome ainda erra quando duas listas chamam 
 |---|---|---|
 | staging | `stg_*` | lê cada arquivo JSON Lines da bronze com colunas e tipos declarados |
 | intermediate | `int_entries`, `int_state_intervals` | descobre quando cada versão foi conferida pela primeira vez e refaz a história dela em intervalos de situação |
+| | `int_survival_subjects` | quem entra nas curvas de sobrevivência: começo, fim e se o fim foi o evento ou a censura |
 | marts | `gold_outages` | cada período fora do ar, com começo, fim, motivo do fim e se foi coletivo |
 | | `gold_collective_outages` | quedas coletivas: um domínio derrubando várias versões na mesma conferência |
 | | `gold_daily_status` | situação de todas as versões em cada conferência, refeita a partir das trocas |
@@ -230,6 +231,7 @@ Limites conhecidos: o agrupamento por nome ainda erra quando duas listas chamam 
 | | `gold_evolution_daily` | a base dia a dia: ports listados, entradas e saídas, versões fora do ar |
 | | `gold_platform_summary` | ports listados agora por plataforma de origem do jogo, com a situação |
 | | `gold_new_ports`, `gold_broken_ports` | o que chegou depois do retrato inicial e o que está fora do ar agora |
+| | `gold_survival` | curvas de Kaplan-Meier por dia: quanto tempo uma versão fica sem cair e quanto tempo um port novo fica na lista |
 
 Decisões de projeto:
 
@@ -238,18 +240,19 @@ Decisões de projeto:
 - **Começo desconhecido é dito.** Versão que já estava fora do ar na primeira conferência tem `started_basis = before_first_check`, e fica fora das medidas de duração.
 - **Queda coletiva** é quando três ou mais versões do mesmo domínio caem na mesma conferência (`collective_min_ports` em `dbt_project.yml`). Separa o espelho que caiu do port que caiu.
 - **Uma foto por dia sem guardar fotos.** A coleta é diária e só grava o que mudou; `gold_evolution_daily` refaz a lista de cada dia a partir da prata (quando cada port apareceu e saiu). Os testes `evolution_matches_silver` e `broken_ports_match_robot` conferem as contas contra a prata e contra a última conferência.
+- **Sobrevivência com censura.** `gold_survival` estima, dia a dia, a fração que ainda não teve o evento: cair pela primeira vez (`online`, para quem estava no ar na primeira conferência) ou sair da lista (`listed`, só para quem chegou depois do retrato inicial, porque dos outros não se sabe a idade). Quem ainda não teve o evento entra na conta até o último dia observado e é censurado, em vez de ser descartado ou contado como sobrevivente para sempre. O teste `survival_is_consistent` confere que todos começam em risco, que cada um termina uma vez só e que a curva nunca sobe.
 - **Fim da história.** Quando uma versão sai do catálogo, a conferência grava uma troca para `unlisted`, e a queda em andamento termina com o motivo `removed`.
 
 Os testes em `tests/test_gold.py` rodam o dbt sobre uma história de exemplo escrita à mão e comparam o resultado com a resposta esperada.
 
-Limites: a precisão é de um dia, porque a conferência é diária; e o período observado ainda é curto. As medidas de sobrevivência (quanto tempo um port dura desde que aparece) precisam de mais semanas de coleta.
+Limites: a precisão é de um dia, porque a conferência é diária; e o período observado ainda é curto. As curvas de sobrevivência têm só algumas semanas: o fim de cada uma se apoia em poucos casos (veja `at_risk`), e "sem cair" conta a partir da primeira conferência, não da publicação do port.
 
 ## As páginas
 
 | Endereço | O que é |
 |---|---|
 | `/` | o observatório: panorama, últimos acontecimentos, onde jogar, catálogos, disponibilidade e histórico de quedas |
-| `/evolucao/` | a evolução: novos ports por coleta, ports por console, o que chegou e o que está quebrado agora |
+| `/evolucao/` | a evolução: novos ports por coleta, ports por console, quanto tempo um port dura, o que chegou e o que está quebrado agora |
 | `/vitrine/` | a vitrine: capas dos jogos com link, fichas sem link, fila de análise e outros catálogos |
 | `/observatorio/` | endereço antigo do observatório; redireciona para a página inicial |
 
@@ -301,7 +304,7 @@ Os dois robôs dividem a mesma fila de gravação, para nunca escreverem no repo
 ## Próximos passos
 
 - Continuar a classificar os jogos que faltam e registrar ligações novas conforme a lista cresce.
-- Camada ouro, segunda etapa: sobrevivência dos ports desde que aparecem, quando houver semanas de coleta.
+- Sobrevivência: comparar as curvas por console e por tipo de hospedagem quando houver casos suficientes em cada grupo.
 - Mais fontes: catálogos que publiquem um arquivo de dados ou autorizem a leitura.
 - Conjunto de dados aberto, atualizado todo dia.
 - Esvaziar a fila de análise: abrir cada site e confirmar se pede a cópia do jogador, se é livre ou demo, ou se já traz o jogo.

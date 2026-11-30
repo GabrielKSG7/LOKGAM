@@ -25,6 +25,7 @@ GOLD = ROOT / "data" / "gold"
 TABLES = (
     "gold_findings", "gold_daily_status", "gold_collective_outages", "gold_outages", "gold_catalog_daily",
     "gold_evolution_daily", "gold_platform_summary", "gold_new_ports", "gold_broken_ports",
+    "gold_survival",
 )
 
 

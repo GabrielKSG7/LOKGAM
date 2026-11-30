@@ -55,7 +55,7 @@
       <div class="figura__topo">
         <ul class="legenda">
           <li><i class="amostra amostra--1"></i>Jogo de console ou fliperama</li>
-          <li><i class="amostra amostra--2"></i>Outros <small>PC ou ainda não classificado</small></li>
+          <li><i class="amostra amostra--2"></i>Outros <small>computador, celular, navegador ou não classificado</small></li>
         </ul>
       </div>
       <div class="plot" id="plot-novos"></div>
@@ -79,6 +79,30 @@
       </table>
     </div>
     <p class="nota" id="console-nota"></p>
+  </section>
+
+  <section class="secao" id="sobrevivencia" aria-labelledby="sobrevivencia-titulo">
+    <h2 class="secao__titulo" id="sobrevivencia-titulo">Quanto tempo um port dura</h2>
+    <p class="secao__lide" id="sobrevivencia-lide"></p>
+    <figure class="figura">
+      <div class="figura__topo">
+        <ul class="legenda">
+          <li><i class="amostra amostra--1"></i>Versões que ainda não caíram nenhuma vez <small>em % das que estavam no ar na primeira conferência</small></li>
+        </ul>
+      </div>
+      <div class="plot" id="plot-sobrevivencia"></div>
+      <button class="alternar" id="alternar-sobrevivencia" type="button" aria-expanded="false" aria-controls="tabela-sobrevivencia">Ver os números em tabela</button>
+      <div class="tabela-rolagem" id="tabela-sobrevivencia" hidden>
+        <table class="tabela tabela--estreita">
+          <thead>
+            <tr><th scope="col" rowspan="2">Dias</th><th scope="colgroup" colspan="3">Sem cair</th><th scope="colgroup" colspan="3">Na lista</th></tr>
+            <tr><th scope="col" class="num">Em observação</th><th scope="col" class="num">Caíram</th><th scope="col" class="num">Ainda sem queda</th><th scope="col" class="num">Em observação</th><th scope="col" class="num">Saíram</th><th scope="col" class="num">Ainda na lista</th></tr>
+          </thead>
+          <tbody id="tabela-sobrevivencia-corpo"></tbody>
+        </table>
+      </div>
+    </figure>
+    <p class="nota" id="sobrevivencia-nota"></p>
   </section>
 
   <div class="duas">
@@ -108,6 +132,7 @@
       <div><dt>Um port</dt><dd>Entradas que apontam para o mesmo endereço jogável contam como um port. O jogo de cada port vem do nome, sem o que a lista põe entre parênteses.</dd></div>
       <div><dt>Console de origem</dt><dd>Vem das fichas curadas e de uma tabela de referência mantida à mão, com a plataforma em que cada jogo saiu primeiro: console, fliperama, computador (PC ou Amiga), celular ou navegador. Uma tabela de ligações manuais junta nomes que a lista escreve de jeitos diferentes, como demos, edições e nomes de port. O que não está em nenhuma delas aparece como "Não classificado". A classificação é editorial e pode ter erros.</dd></div>
       <div><dt>"Chegaram"</dt><dd>Só conta como novo o port que apareceu depois da primeira coleta, de 11/11/2026. Os que já estavam lá têm data desconhecida.</dd></div>
+      <div><dt>Quanto tempo dura</dt><dd>Curvas de Kaplan-Meier, contadas em dias. "Sem cair" acompanha cada versão que estava no ar na primeira conferência até a primeira vez que foi vista fora do ar; "instável" não conta como queda. "Na lista" acompanha só os ports que chegaram depois do retrato inicial, até saírem do catálogo. Quem ainda não teve o evento entra na conta até o último dia observado, sem ser contado como queda ou saída. Com poucas semanas de coleta, o fim de cada curva se apoia em poucos casos.</dd></div>
       <div><dt>Quebrado</dt><dd>Versão que respondeu com erro ou não respondeu na última conferência. Não diz se o jogo funciona quando a página abre.</dd></div>
       <div><dt>Os números</dt><dd>Tabelas em <a id="dado-gold" href="#">data/gold</a>, geradas por modelos dbt sobre DuckDB, com testes que conferem as contas contra o que os robôs registraram.</dd></div>
     </dl>
@@ -217,6 +242,47 @@
     (naoClass && naoClass.ports > ultimo.ports / 2 ? 'A maior parte da lista ainda não tem origem conhecida.' : '');
   $('#console-nota').textContent = (naoClass ? milhar(naoClass.ports) + ' ports são de jogos ainda não classificados, e por isso a barra só aparece nos consoles. ' : '') +
     '"Jogáveis" são os que têm versão para abrir no navegador; os outros só têm código-fonte. "Novos" conta os que entraram depois do retrato inicial.';
+
+  /* Quanto tempo dura: Kaplan-Meier por dia */
+  var pct = function (v) { return (v * 100).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + '%'; };
+  var curva = function (m) { return D.survival.filter(function (r) { return r.measure === m; }).sort(function (a, b) { return a.day - b.day; }); };
+  var noAr = curva('online'), naLista = curva('listed');
+  if (noAr.length) {
+    var fimNoAr = noAr[noAr.length - 1], fimLista = naLista[naLista.length - 1];
+    var saidas = naLista.reduce(function (t, r) { return t + r.events; }, 0);
+    $('#sobrevivencia-lide').textContent = 'Das ' + milhar(fimNoAr.cohort) + ' versões que estavam no ar na primeira conferência, ' +
+      pct(fimNoAr.survival) + ' seguiam sem nenhuma queda ' + L.plural(fimNoAr.day, 'dia', 'dias') + ' depois. ' +
+      (fimLista ? 'Dos ' + milhar(fimLista.cohort) + ' ports que chegaram depois do retrato inicial, ' +
+        (saidas ? L.plural(saidas, 'saiu', 'saíram') + ' da lista; a estimativa é que ' + pct(fimLista.survival) + ' continuem nela ' + L.plural(fimLista.day, 'dia', 'dias') + ' depois de chegar.'
+                : 'nenhum saiu da lista até agora.') : '');
+    L.colunas($('#plot-sobrevivencia'), {
+      linhas: noAr,
+      titulo: 'Porcentagem das versões que ainda não caíram, por dias desde a primeira conferência',
+      series: [{ valor: function (r) { return Math.round(r.survival * 1000) / 10; }, classe: 'seg-1', rotulo: 'sem queda' }],
+      rotulo: function (r) { return r.day; },
+      descricao: function (r) { return 'Dia ' + r.day + ': ' + pct(r.survival) + ' sem queda, ' + r.at_risk + ' em observação'; },
+      dica: function (r) {
+        return { titulo: pct(r.survival) + ' sem queda', subtitulo: L.plural(r.day, 'dia', 'dias') + ' desde a primeira conferência',
+          extra: milhar(r.at_risk) + ' em observação' + (r.events ? ', ' + L.plural(r.events, 'caiu', 'caíram') + ' neste dia' : '') };
+      }
+    });
+    var porDia = {};
+    noAr.forEach(function (r) { (porDia[r.day] = porDia[r.day] || {}).online = r; });
+    naLista.forEach(function (r) { (porDia[r.day] = porDia[r.day] || {}).listed = r; });
+    Object.keys(porDia).map(Number).sort(function (a, b) { return a - b; }).forEach(function (d) {
+      var tr = no('tr');
+      tr.appendChild(no('td', '', d));
+      [porDia[d].online, porDia[d].listed].forEach(function (r) {
+        [r ? milhar(r.at_risk) : '—', r ? r.events : '—', r ? pct(r.survival) : '—'].forEach(function (v) { tr.appendChild(no('td', 'num', v)); });
+      });
+      $('#tabela-sobrevivencia-corpo').appendChild(tr);
+    });
+    L.alternarTabela($('#alternar-sobrevivencia'), $('#tabela-sobrevivencia'));
+    var tombo = noAr.filter(function (r) { return r.events >= 10; })[0];
+    $('#sobrevivencia-nota').textContent = 'O eixo vai de 0 a 100%. ' +
+      (tombo ? 'Degraus grandes, como o do dia ' + tombo.day + ', costumam vir de quedas coletivas: um domínio que hospeda muitas versões cai de uma vez (veja os Achados). ' : '') +
+      'Cada dia é contado a partir de quando a versão começou a ser observada, não de quando foi publicada.';
+  }
 
   /* Chegaram */
   var novos = D.new_ports.slice().sort(function (a, b) { return a.first_seen < b.first_seen ? 1 : a.first_seen > b.first_seen ? -1 : a.title.localeCompare(b.title, 'pt-BR'); });
