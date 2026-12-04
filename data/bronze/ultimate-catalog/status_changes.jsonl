@@ -340,3 +340,6 @@
 {"source": "ultimate-catalog", "at": "2026-12-03T04:18:06Z", "key": "plague-inc", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-03T04:18:06Z", "key": "plants-vs-zombies-goty-edition", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-03T04:18:06Z", "key": "power-hover", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-04T05:33:41Z", "key": "f1-race-mtk", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-04T05:33:41Z", "key": "need-for-speed-carbon-online-multiplayer", "from": "online", "to": "offline", "reason": "dns_error", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-04T05:33:41Z", "key": "postal-2-kahnstation", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}

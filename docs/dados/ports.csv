@@ -289,7 +289,7 @@ ultimate-catalog:endoparasitic,endoparasitic,Endoparasitic,,gn-math.dev,own,,,20
 ultimate-catalog:endoparasitic-2,endoparasitic-2,Endoparasitic 2,,gn-math.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:extreme-tux-racer-iceline,extreme-tux-racer,Extreme Tux Racer (Iceline),Iceline,iceline-nine.vercel.app,shared,mardybum,,2026-12-01T23:08:27Z,added,true,,online,2026-12-01T23:08:28Z
 ultimate-catalog:f-zero-x-n64hub-recomp,f-zero-x,F-Zero X (n64hub recomp),n64hub recomp,,none,n64hub,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:f1-race-mtk,f1-race,F1 Race (MTK),MTK,lab.exlmoto.ru,own,EXL,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:f1-race-mtk,f1-race,F1 Race (MTK),MTK,lab.exlmoto.ru,own,EXL,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-04T05:33:41Z
 ultimate-catalog:fade-to-black,fade-to-black,Fade To Black,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:fallout,fallout,Fallout,,gn-math.dev,own,midzer,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:fallout-2,fallout-2,Fallout 2,,,none,roginvs,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -602,7 +602,7 @@ ultimate-catalog:nba-2k12,nba-2k12,NBA 2K12,,nba2k12.online,own,,,2026-11-11T21:
 ultimate-catalog:nba-street-v3,nba-street-v3,NBA Street V3,,nbastreet3.online,own,recomp-code,nba-street-v3-recomp,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
 ultimate-catalog:nblood,nblood,NBlood,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:ncaa-football-10-psp-recomp,ncaa-football-10,NCAA Football 10 (PSP Recomp),PSP Recomp,awest813.github.io,shared,awest813,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
-ultimate-catalog:need-for-speed-carbon-online-multiplayer,need-for-speed-carbon,Need for Speed: Carbon (online multiplayer),online multiplayer,nfscrb.xyz,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:need-for-speed-carbon-online-multiplayer,need-for-speed-carbon,Need for Speed: Carbon (online multiplayer),online multiplayer,nfscrb.xyz,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-04T05:33:41Z
 ultimate-catalog:need-for-speed-iii-hot-pursuit-nfs3-web,need-for-speed-3-hot-pursuit,Need for Speed III: Hot Pursuit (nfs3-web),nfs3-web,nfs3.xyz,own,mrz944,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:need-for-speed-most-wanted-2005-dezm0n-web-port,need-for-speed-most-wanted,Need for Speed: Most Wanted (2005) (dezm0n web port),dezm0n web port,dezm0n.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:need-for-speed-most-wanted-2005-nfsmw-online,need-for-speed-most-wanted,Need for Speed: Most Wanted (2005) (NFSMW Online),NFSMW Online,nfsmwonline.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
@@ -695,7 +695,7 @@ ultimate-catalog:pokemon-yellow-pokemon-yellow-typescript,pokemon-yellow,Pokémo
 ultimate-catalog:portal,portal,Portal,,yikes.pw,own,weliveinhell,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:portal~2,portal,Portal,,,none,AlexBoops,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:postal,postal,POSTAL,,,none,leahanderson1,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:postal-2-kahnstation,postal-2,POSTAL 2 (KahnStation),KahnStation,kahn.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-11-12T01:29:08Z
+ultimate-catalog:postal-2-kahnstation,postal-2,POSTAL 2 (KahnStation),KahnStation,kahn.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-04T05:33:41Z
 ultimate-catalog:potion-craft-alchemist-simulator,potion-craft-alchemist-simulator,Potion Craft: Alchemist Simulator,,,none,GrassPorts,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:power-hover,power-hover,Power Hover,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:powermanga,powermanga,Powermanga,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -1025,12 +1025,14 @@ ultimate-catalog:violetland,violetland,Violetland,,,none,midzer,,2026-11-11T21:1
 ultimate-catalog:virtua-cop-2-awkto,virtua-cop-2,Virtua Cop 2 (awkto),awkto,awkto.github.io,shared,awkto,,2026-12-01T23:08:27Z,added,true,,online,2026-12-01T23:08:28Z
 ultimate-catalog:virtua-fighter,virtua-fighter,Virtua Fighter,,vf1-recomp.pages.dev,shared,mr-finster,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:virtua-tennis-2,virtua-tennis-2,Virtua Tennis 2,,virtuatennis2.online,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
+ultimate-catalog:virtual-boy-wario-land-wariolandvirtualboyrecomp,virtual-boy-wario-land,Virtual Boy Wario Land (WarioLandVirtualBoyRecomp),WarioLandVirtualBoyRecomp,gamerecomp.github.io,shared,GameRecomp,,2026-12-04T05:33:40Z,added,true,,online,2026-12-04T05:33:41Z
 ultimate-catalog:virtual-on-cyber-troopers,virtual-on-cyber-troopers,Virtual On: Cyber Troopers,,solid7s.github.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:void-whispers,void-whispers,Void Whispers,,,none,degloved-net,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:vvvvvv,vvvvvv,VVVVVV,,stelight.games,own,midzer,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-27T14:19:23Z
 ultimate-catalog:wadcmd,wadcmd,WadCMD,,wadcmd.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:warcraft-ii-wargus,warcraft-2,Warcraft II (Wargus),Wargus,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:warcraft-iii-reign-of-chaos-the-frozen-throne-wc3-wasm,warcraft-3-reign-of-chaos-the-frozen-throne,Warcraft III: Reign of Chaos / The Frozen Throne (wc3-wasm),wc3-wasm,,none,rgnv,,2026-11-11T21:15:16Z,baseline,true,,,
+ultimate-catalog:wario-land-3-warioland3recomp,wario-land-3,Wario Land 3 (WarioLand3Recomp),WarioLand3Recomp,gamerecomp.github.io,shared,GameRecomp,,2026-12-04T05:33:40Z,added,true,,online,2026-12-04T05:33:41Z
 ultimate-catalog:warzone-2100-web-edition,warzone-2100,Warzone 2100 (Web Edition),Web Edition,wz2100.net,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:wasm-arcade,wasm-arcade,WASM Arcade,,wasmarcade.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:wasm-rip,wasm-rip,wasm.rip,,wasm.rip,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-16T13:07:51Z
@@ -1084,4 +1086,5 @@ ultimate-catalog:zanac-ex,zanac-ex,Zanac EX,,,none,ultimzeus,,2026-11-13T12:36:4
 ultimate-catalog:zato,zato,Zato,,,none,z4laxis,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:zelda-ii-the-adventure-of-link-z2rs,zelda-2-the-adventure-of-link,Zelda II: The Adventure of Link (z2rs),z2rs,z2rs.com,own,troyedwardsjr,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:zeliard,zeliard,Zeliard,,,none,nolanvenhola,,2026-11-11T21:15:16Z,baseline,true,,,
+ultimate-catalog:zoeken-naar-robot-spot,zoeken-naar-robot-spot,Zoeken naar Robot Spot,,games.nostalgiarealm.com,own,NostalgiaRealm,,2026-12-04T05:33:40Z,added,true,,online,2026-12-04T05:33:41Z
 ultimate-catalog:zuma-deluxe-zumatas,zuma-deluxe,Zuma Deluxe (ZumaTAS),ZumaTAS,,none,9933fa,,2026-11-11T21:15:16Z,baseline,true,,,
