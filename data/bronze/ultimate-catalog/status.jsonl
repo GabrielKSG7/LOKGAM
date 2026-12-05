@@ -21,6 +21,7 @@
 {"key": "arthur-s-nightmare", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "arx-fatalis-arxwasm-demo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "arx-fatalis-rgc-zone", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "ashes-cricket-2009", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "astral-siege", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
 {"key": "atlantis-the-lost-tales", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "bad-parenting-1", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -46,6 +47,7 @@
 {"key": "boil-noodles-at-night", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "bounce-tales", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-13T12:36:43Z"}
 {"key": "brawlhalla", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
+{"key": "brian-lara-international-cricket-2007", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "brotato", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "brotato-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "brutal-doom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -196,6 +198,7 @@
 {"key": "five-nights-at-freddy-s-world-refreshed", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "five-nights-at-frickbear-s-3", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "five-nights-at-last-breath", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
+{"key": "flatout-2-derby", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "flatout-2-dezm0n-web-port", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "flight-of-the-amazon-queen-scummweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "flying-gorilla-3d", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -227,7 +230,7 @@
 {"key": "granny", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "gravity-defied-gravity-defied-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "gta-3-3", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "gta-v", "state": "unverified", "reason": "bot_blocked", "http_status": 401, "since": "2026-11-12T01:29:08Z"}
+{"key": "gta-v", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-05T13:44:29Z"}
 {"key": "gta-v-grandv-v2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "gta-v-gta5-web-webgpu", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-26T14:25:20Z"}
 {"key": "gta-v-playgta5-to-rust", "state": "unstable", "reason": "tls_error", "http_status": null, "since": "2026-11-19T13:53:18Z"}
@@ -316,7 +319,7 @@
 {"key": "medabots-ax", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "metal-gear-solid-shadow-moses-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "midnight-club-3-dub-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "midnight-club-3-dub-edition-mc3-web-study", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-28T13:35:14Z"}
+{"key": "midnight-club-3-dub-edition-mc3-web-study", "state": "unstable", "reason": "server_error", "http_status": 530, "since": "2026-12-05T13:44:29Z"}
 {"key": "midnight-shift", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "milk-inside-a-bag-of-milk-inside-a-bag-of-milk", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "milk-outside-a-bag-of-milk-outside-a-bag-of-milk", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -349,7 +352,7 @@
 {"key": "nba-street-v3", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "nblood", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "ncaa-football-10-psp-recomp", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "need-for-speed-carbon-online-multiplayer", "state": "offline", "reason": "dns_error", "http_status": null, "since": "2026-12-04T05:33:41Z"}
+{"key": "need-for-speed-carbon-online-multiplayer", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "need-for-speed-iii-hot-pursuit-nfs3-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "need-for-speed-most-wanted-2005-dezm0n-web-port", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "need-for-speed-most-wanted-2005-nfsmw-online", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -455,6 +458,7 @@
 {"key": "shadow-warrior", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "shadow-warrior-twin-dragon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "shadow-warrior-wanton-destruction", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "shenmue-i-ii-new-yokosuka", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "shift-at-midnight", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "silent-hill-origins", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "silkroad-online-opensro", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -491,6 +495,7 @@
 {"key": "soul-of-darkness", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-17T13:50:27Z"}
 {"key": "space-rangers-quests", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "space-station-13-ss13-live", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "space-trader-space-peddlers-of-splorr", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "spaceflight-simulator", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "speed-stars", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "speedy-blupi-speedy-eggbert-2-planet-blupi", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -567,6 +572,7 @@
 {"key": "tremulous", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "trombone-champ", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "tsukihime-tsukiweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "twisted-metal-4-rusty-metal-4", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "tyrian-opentyrian", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "ufc-2009-undisputed-throwdown", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "ufc-throwdown", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}

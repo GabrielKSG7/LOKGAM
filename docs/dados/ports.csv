@@ -43,6 +43,7 @@ ultimate-catalog:armagetron-advanced-armagetronad-web,armagetron-advanced,Armage
 ultimate-catalog:arthur-s-nightmare,arthurs-nightmare,Arthur's Nightmare,,gn-math.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:arx-fatalis-arxwasm-demo,arx-fatalis,Arx Fatalis (Arxwasm Demo),Arxwasm Demo,wasm.continuation-labs.com,own,,arx-fatalis-arxwasm,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:arx-fatalis-rgc-zone,arx-fatalis,Arx Fatalis (rgc.zone),rgc.zone,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:ashes-cricket-2009,ashes-cricket-2009,Ashes Cricket 2009,,games.mickykharbanda.com,own,mickykharbanda,,2026-12-05T13:44:28Z,added,true,,online,2026-12-05T13:44:29Z
 ultimate-catalog:astral-siege,astral-siege,Astral Siege,,cel23010997.github.io,shared,Cel23010997,,2026-11-23T15:20:49Z,added,true,,online,2026-11-23T15:20:50Z
 ultimate-catalog:astromenace,astromenace,AstroMenace,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:asylum,asylum,Asylum,,,none,GMH-Code,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -98,6 +99,7 @@ ultimate-catalog:bowerwhelm,bowerwhelm,Bowerwhelm,,,none,,,2026-11-11T21:15:16Z,
 ultimate-catalog:brawlhalla,brawlhalla,Brawlhalla,,truffled.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-14T11:44:40Z
 ultimate-catalog:breadbb-genizy,breadbb-genizy,breadbb/genizy,,,none,genizy,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:breakhack,breakhack,BreakHack,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
+ultimate-catalog:brian-lara-international-cricket-2007,brian-lara-international-cricket-2007,Brian Lara International Cricket 2007,,games.mickykharbanda.com,own,mickykharbanda,,2026-12-05T13:44:28Z,added,true,,online,2026-12-05T13:44:29Z
 ultimate-catalog:brogue,brogue,Brogue,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:brotato,brotato,Brotato,,gn-math.dev,own,BlueGameMC,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:brotato-2,brotato,Brotato (2),,wasm.rip,own,gays-studio,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-16T13:07:51Z
@@ -337,6 +339,7 @@ ultimate-catalog:five-nights-at-last-breath,five-nights-at-last-breath,Five Nigh
 ultimate-catalog:five-nights-in-anime-3d,five-nights-in-anime-3d,Five Nights in Anime 3D,,,none,Reeyuki,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:flare,flare,Flare,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:flashback,flashback,Flashback,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
+ultimate-catalog:flatout-2-derby,flatout-2-derby,FlatOut 2 Derby,,fo2derby.ru,own,,,2026-12-05T13:44:28Z,added,true,,online,2026-12-05T13:44:29Z
 ultimate-catalog:flatout-2-dezm0n-web-port,flatout-2,FlatOut 2 (dezm0n web port),dezm0n web port,itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:flight-of-the-amazon-queen-scummweb,flight-of-the-amazon-queen,Flight of the Amazon Queen (ScummWeb),ScummWeb,scummweb.tsilva.eu,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:flying-gorilla,flying-gorilla,Flying Gorilla,,,none,web-ports,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -400,7 +403,7 @@ ultimate-catalog:gravity-defied-vladislavekimtcov-fork,gravity-defied,Gravity De
 ultimate-catalog:gta-3,grand-theft-auto-3,GTA 3,,,none,larpinguser,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:gta-3-2,grand-theft-auto-3,GTA 3 (2),,,none,woahhcrackers,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:gta-3-3,grand-theft-auto-3,GTA 3 (3),,wasmarcade.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
-ultimate-catalog:gta-v,grand-theft-auto-5,GTA V,,web.archive.org,own,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-11-12T01:29:08Z
+ultimate-catalog:gta-v,grand-theft-auto-5,GTA V,,web.archive.org,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-05T13:44:29Z
 ultimate-catalog:gta-v-grand-v,grand-theft-auto-5,GTA V (Grand-V),Grand-V,,none,SebasKitten,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:gta-v-grandv-v2,grand-theft-auto-5,GTA V (GrandV V2),GrandV V2,v2.fiveplay.lol,own,gudeakhil,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:gta-v-gta5-web-webgpu,grand-theft-auto-5,"GTA V (gta5-web, WebGPU)","gta5-web, WebGPU",hammadshakeelai.github.io,shared,hammadshakeelai,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-26T14:25:20Z
@@ -552,7 +555,7 @@ ultimate-catalog:meteor-60-seconds,meteor-60-seconds,Meteor 60 Seconds,,,none,Th
 ultimate-catalog:micro-machines-scale-miniatures,micro-machines,Micro Machines (scale-miniatures),scale-miniatures,,none,hivvu,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:midnight-club-3-dub-edition,midnight-club-3-dub-edition,Midnight Club 3: DUB Edition,,midnighhtclub3.online,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:midnight-club-3-dub-edition-mc3-web,midnight-club-3-dub-edition,Midnight Club 3: DUB Edition (mc3-web),mc3-web,,none,LeandroDettmer,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:midnight-club-3-dub-edition-mc3-web-study,midnight-club-3-dub-edition,Midnight Club 3: DUB Edition (mc3-web-study),mc3-web-study,dubedition.xyz,own,clydejuniorscripts,,2026-11-13T12:36:42Z,added,true,,online,2026-11-28T13:35:14Z
+ultimate-catalog:midnight-club-3-dub-edition-mc3-web-study,midnight-club-3-dub-edition,Midnight Club 3: DUB Edition (mc3-web-study),mc3-web-study,dubedition.xyz,own,clydejuniorscripts,,2026-11-13T12:36:42Z,added,true,,unstable,2026-12-05T13:44:29Z
 ultimate-catalog:midnight-shift,midnight-shift,Midnight Shift,,gn-math.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:milk-inside-a-bag-of-milk-inside-a-bag-of-milk,milk-inside-a-bag-of-milk-inside-a-bag-of-milk,Milk inside a bag of milk inside a bag of milk,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:milk-outside-a-bag-of-milk-outside-a-bag-of-milk,milk-outside-a-bag-of-milk-outside-a-bag-of-milk,Milk outside a bag of milk outside a bag of milk,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
@@ -602,7 +605,7 @@ ultimate-catalog:nba-2k12,nba-2k12,NBA 2K12,,nba2k12.online,own,,,2026-11-11T21:
 ultimate-catalog:nba-street-v3,nba-street-v3,NBA Street V3,,nbastreet3.online,own,recomp-code,nba-street-v3-recomp,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
 ultimate-catalog:nblood,nblood,NBlood,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:ncaa-football-10-psp-recomp,ncaa-football-10,NCAA Football 10 (PSP Recomp),PSP Recomp,awest813.github.io,shared,awest813,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
-ultimate-catalog:need-for-speed-carbon-online-multiplayer,need-for-speed-carbon,Need for Speed: Carbon (online multiplayer),online multiplayer,nfscrb.xyz,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-04T05:33:41Z
+ultimate-catalog:need-for-speed-carbon-online-multiplayer,need-for-speed-carbon,Need for Speed: Carbon (online multiplayer),online multiplayer,nfscrb.xyz,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-05T13:44:29Z
 ultimate-catalog:need-for-speed-iii-hot-pursuit-nfs3-web,need-for-speed-3-hot-pursuit,Need for Speed III: Hot Pursuit (nfs3-web),nfs3-web,nfs3.xyz,own,mrz944,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:need-for-speed-most-wanted-2005-dezm0n-web-port,need-for-speed-most-wanted,Need for Speed: Most Wanted (2005) (dezm0n web port),dezm0n web port,dezm0n.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:need-for-speed-most-wanted-2005-nfsmw-online,need-for-speed-most-wanted,Need for Speed: Most Wanted (2005) (NFSMW Online),NFSMW Online,nfsmwonline.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
@@ -792,6 +795,7 @@ ultimate-catalog:serial-experiments-lain-laintsx,serial-experiments-lain,Serial 
 ultimate-catalog:shadow-warrior,shadow-warrior,Shadow Warrior,,rgc.zone,own,midzer,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:shadow-warrior-twin-dragon,shadow-warrior-twin-dragon,Shadow Warrior: Twin Dragon,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:shadow-warrior-wanton-destruction,shadow-warrior-wanton-destruction,Shadow Warrior: Wanton Destruction,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:shenmue-i-ii-new-yokosuka,shenmue-i-and-2,Shenmue I & II (New Yokosuka),New Yokosuka,newyokosuka.com,own,brynnb,,2026-12-05T13:44:28Z,added,true,,online,2026-12-05T13:44:29Z
 ultimate-catalog:shift-at-midnight,shift-at-midnight,Shift at Midnight,,gn-math.dev,own,webporting,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:shift-at-midnight~2,shift-at-midnight,Shift at Midnight,,,none,slqntdevss,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:shiromino,shiromino,Shiromino,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -856,6 +860,7 @@ ultimate-catalog:soul-of-darkness,soul-of-darkness,Soul of Darkness,,jubayer-cmd
 ultimate-catalog:space-cadet,3d-pinball-for-windows-space-cadet,Space Cadet,,,none,k4zmu2a,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:space-rangers-quests,space-rangers-quests,Space Rangers: Quests,,spacerangers.gitlab.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:space-station-13-ss13-live,space-station-13,Space Station 13 (ss13.live),ss13.live,ss13.live,own,Greytide-inc,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:space-trader-space-peddlers-of-splorr,space-trader,Space Trader (Space Peddlers of SPLORR!!),Space Peddlers of SPLORR!!,playdeezgames.github.io,shared,playdeezgames,,2026-12-05T13:44:28Z,added,true,,online,2026-12-05T13:44:29Z
 ultimate-catalog:spaceflight-simulator,spaceflight-simulator,Spaceflight Simulator,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:speed-stars,speed-stars,Speed Stars,,gn-math.github.io,shared,genizy,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:speedy-blupi-speedy-eggbert-2-planet-blupi,speedy-blupi-speedy-eggbert-2-planet-blupi,Speedy Blupi / Speedy Eggbert 2 / Planet Blupi,,speedyblupi.com,own,openeggbert,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
@@ -994,6 +999,7 @@ ultimate-catalog:tsukihime-tsukiweb,tsukihime,Tsukihime (TsukiWeb),TsukiWeb,tsuk
 ultimate-catalog:turok-2-seeds-of-evil-turok-2-recomp,turok-2-seeds-of-evil,Turok 2: Seeds of Evil (turok-2-recomp),turok-2-recomp,,none,n64hub,,2026-11-14T11:44:39Z,added,true,,,
 ultimate-catalog:turok-3-shadow-of-oblivion-turok-3-recomp,turok-3-shadow-of-oblivion,Turok 3: Shadow of Oblivion (turok-3-recomp),turok-3-recomp,,none,n64hub,,2026-11-14T11:44:39Z,added,true,,,
 ultimate-catalog:turok-dinosaur-hunter-turok-recomp,turok-dinosaur-hunter,Turok: Dinosaur Hunter (turok-recomp),turok-recomp,,none,n64hub,,2026-11-14T11:44:39Z,added,true,,,
+ultimate-catalog:twisted-metal-4-rusty-metal-4,twisted-metal-4,Twisted Metal 4 (Rusty Metal 4),Rusty Metal 4,rustymetal4.com,own,ediskandarov,,2026-12-05T13:44:28Z,added,true,,online,2026-12-05T13:44:29Z
 ultimate-catalog:tyrian-opentyrian,tyrian,Tyrian (OpenTyrian),OpenTyrian,midzer.de,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:ufc-2009-undisputed-throwdown,ufc-2009-undisputed-throwdown,UFC 2009 Undisputed / Throwdown,,ufc2.online,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
 ultimate-catalog:ultima-v-warriors-of-destiny-ultima5,ultima-5-warriors-of-destiny,Ultima V: Warriors of Destiny (ultima5),ultima5,synthwave-pixel.github.io,shared,synthwave-pixel,,2026-11-18T13:25:44Z,added,true,,online,2026-11-18T13:25:45Z
