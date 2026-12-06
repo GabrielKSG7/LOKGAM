@@ -346,3 +346,7 @@
 {"source": "ultimate-catalog", "at": "2026-12-05T13:44:29Z", "key": "gta-v", "from": "unverified", "to": "unstable", "reason": "timeout", "http_status": null}
 {"source": "ultimate-catalog", "at": "2026-12-05T13:44:29Z", "key": "midnight-club-3-dub-edition-mc3-web-study", "from": "online", "to": "unstable", "reason": "server_error", "http_status": 530}
 {"source": "ultimate-catalog", "at": "2026-12-05T13:44:29Z", "key": "need-for-speed-carbon-online-multiplayer", "from": "offline", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-06T13:55:55Z", "key": "dude-simulator", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-06T13:55:55Z", "key": "dude-simulator-2", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-06T13:55:55Z", "key": "gta-v", "from": "unstable", "to": "unverified", "reason": "bot_blocked", "http_status": 401}
+{"source": "ultimate-catalog", "at": "2026-12-06T13:55:55Z", "key": "sonic-the-hedgehog-4-episode-i", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
