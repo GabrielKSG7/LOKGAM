@@ -108,7 +108,7 @@
 {"key": "cuphead-4", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "cut-the-rope-dx", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "cut-the-rope-h5dx", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
-{"key": "cyberpunk-2077", "state": "unstable", "reason": "other_http", "http_status": 402, "since": "2026-11-12T01:29:08Z"}
+{"key": "cyberpunk-2077", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-07T16:14:23Z"}
 {"key": "daggerfall-daggerfalljs", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "daytona-usa", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "dead-plate", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
@@ -144,7 +144,7 @@
 {"key": "dragon-ball-z-budokai-3", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "dragon-ball-z-budokai-tenkaichi-2", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "dragon-ball-z-budokai-tenkaichi-3", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "drakan-the-ancients-gates-drakan2pc", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "drakan-the-ancients-gates-drakan2pc", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-12-07T16:14:23Z"}
 {"key": "drascula-the-vampire-strikes-back-scummweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "duck-life-8", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "dude-simulator", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-06T13:55:55Z"}
@@ -518,7 +518,7 @@
 {"key": "street-fighter-iii-3rd-strike", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "stunts-playstunts", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "subspace-dare-client", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
-{"key": "super-mario-64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "super-mario-64", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-07T16:14:23Z"}
 {"key": "super-mario-64-multiplayer", "state": "unverified", "reason": "bot_blocked", "http_status": 403, "since": "2026-11-12T01:29:08Z"}
 {"key": "super-mario-64-multiplayer-olivers-tools", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "super-mario-64-rgc-zone", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -526,7 +526,7 @@
 {"key": "super-mario-64-sm64-cleanroom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
 {"key": "super-mario-64-sm64coopdx-in-browser", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "super-mario-64~2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-20T13:35:32Z"}
-{"key": "super-mario-bros-remastered", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "super-mario-bros-remastered", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-07T16:14:23Z"}
 {"key": "super-mario-kart-sm-kart-zx-web-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "super-mario-sunshine", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
 {"key": "super-mario-zombies", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -544,7 +544,7 @@
 {"key": "tennis-game", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-13T12:36:43Z"}
 {"key": "terraria", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "terraria-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "terraria-3", "state": "unstable", "reason": "other_http", "http_status": 402, "since": "2026-11-12T01:29:08Z"}
+{"key": "terraria-3", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-07T16:14:23Z"}
 {"key": "that-s-not-my-neighbor", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "the-binding-of-isaac-repentance", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "the-deadseat", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}

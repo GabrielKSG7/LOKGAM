@@ -199,7 +199,7 @@ ultimate-catalog:cuphead-4,cuphead,Cuphead (4),,wasm.rip,own,,,2026-11-11T21:15:
 ultimate-catalog:cut-the-rope-dx,cut-the-rope-dx,Cut the Rope DX,,yell0wsuit.github.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:cut-the-rope-h5dx,cut-the-rope,Cut the Rope (H5DX),H5DX,yell0wsuit.github.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:cuyo,cuyo,Cuyo,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:cyberpunk-2077,cyberpunk-2077,Cyberpunk 2077,,cyberpunk2077.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-11-12T01:29:08Z
+ultimate-catalog:cyberpunk-2077,cyberpunk-2077,Cyberpunk 2077,,cyberpunk2077.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-07T16:14:23Z
 ultimate-catalog:dadish-2,dadish-2,Dadish 2,,,none,integrated-snowman,,2026-11-21T12:59:43Z,added,true,,,
 ultimate-catalog:daggerfall-daggerfalljs,daggerfall,Daggerfall (DaggerfallJS),DaggerfallJS,daggerfalljs.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:dawnfolk,dawnfolk,Dawnfolk,,,none,degloved-net,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -262,7 +262,7 @@ ultimate-catalog:dragon-ball-z-budokai-3,dragon-ball-z-budokai-3,Dragon Ball Z: 
 ultimate-catalog:dragon-ball-z-budokai-tenkaichi-2,dragon-ball-z-budokai-tenkaichi-2,Dragon Ball Z: Budokai Tenkaichi 2,,dragonballbt2.online,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
 ultimate-catalog:dragon-ball-z-budokai-tenkaichi-3,dragon-ball-z-budokai-tenkaichi-3,Dragon Ball Z: Budokai Tenkaichi 3,,dragonballbt3.online,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:dragon-ball-z-budokai-tenkaichi-3-tenkaichi3decomp-wasm,dragon-ball-z-budokai-tenkaichi-3,"Dragon Ball Z: Budokai Tenkaichi 3 (Tenkaichi3Decomp, WASM)","Tenkaichi3Decomp, WASM",,none,BeeLTL,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:drakan-the-ancients-gates-drakan2pc,drakan-the-ancients-gates,Drakan: The Ancients' Gates (Drakan2PC),Drakan2PC,christophervr.github.io,shared,ChristopherVR,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:drakan-the-ancients-gates-drakan2pc,drakan-the-ancients-gates,Drakan: The Ancients' Gates (Drakan2PC),Drakan2PC,christophervr.github.io,shared,ChristopherVR,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-07T16:14:23Z
 ultimate-catalog:drascula-the-vampire-strikes-back-scummweb,drascula-the-vampire-strikes-back,Drascula: The Vampire Strikes Back (ScummWeb),ScummWeb,scummweb.tsilva.eu,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:dressing-room,dressing-room,Dressing Room,,,none,,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:duck-game-webassembly-port,duck-game,Duck Game (WebAssembly port),WebAssembly port,,none,im-nassinger,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -900,7 +900,7 @@ ultimate-catalog:sunky-s-schoolhouse,sunkys-schoolhouse,Sunky's Schoolhouse,,,no
 ultimate-catalog:supaplex,supaplex,Supaplex,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:super-bo-noise,super-bo-noise,Super Bo Noise,,,none,burnedpopcorn,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:super-choppy-orc,super-choppy-orc,Super Choppy Orc,,,none,gays-studio,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:super-mario-64,super-mario-64,Super Mario 64,,gn-math.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:super-mario-64,super-mario-64,Super Mario 64,,gn-math.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-07T16:14:23Z
 ultimate-catalog:super-mario-64-ds-enhanced-pc-port,super-mario-64-ds,Super Mario 64 DS (Enhanced PC Port),Enhanced PC Port,,none,wigwoo1,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:super-mario-64-fps,super-mario-64-fps,Super Mario 64 FPS,,,none,gays-studio,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:super-mario-64-in-scratch,super-mario-64-in-scratch,Super Mario 64 in Scratch,,,none,naegoxdev,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -913,7 +913,7 @@ ultimate-catalog:super-mario-64-sm64-cleanroom,super-mario-64,Super Mario 64 (sm
 ultimate-catalog:super-mario-64-sm64coopdx-in-browser,super-mario-64,Super Mario 64 (sm64coopdx in browser),sm64coopdx in browser,b1t64.github.io,shared,B1T64,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:super-mario-64-sm64js,super-mario-64,Super Mario 64 (sm64js),sm64js,,none,sm64js,super-mario-64-sm64js,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:super-mario-64~2,super-mario-64,Super Mario 64,,recompiledgames.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-20T13:35:32Z
-ultimate-catalog:super-mario-bros-remastered,super-mario-bros-remastered,Super Mario Bros. Remastered,,gn-math.dev,own,bubbls,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:super-mario-bros-remastered,super-mario-bros-remastered,Super Mario Bros. Remastered,,gn-math.dev,own,bubbls,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-07T16:14:23Z
 ultimate-catalog:super-mario-galaxy,super-mario-galaxy,Super Mario Galaxy,,,none,T4ctica1YT,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:super-mario-kart-sm-kart-zx-web-port,super-mario-kart,Super Mario Kart (SM-Kart-ZX Web Port),SM-Kart-ZX Web Port,burnedpopcorn.github.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:super-mario-sunshine,super-mario-sunshine,Super Mario Sunshine,,truffled.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-14T11:44:40Z
@@ -947,7 +947,7 @@ ultimate-catalog:tenchu-shinobi-gaisen,tenchu-shinobi-gaisen,Tenchu: Shinobi Gai
 ultimate-catalog:tennis-game,tennis-game,Tennis Game,,kyleschichl0x16.github.io,shared,KyleSchichl0x16,,2026-11-13T12:36:42Z,added,true,,online,2026-11-13T12:36:43Z
 ultimate-catalog:terraria,terraria,Terraria,,gn-math.dev,own,mercuryWorkshop,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:terraria-2,terraria,Terraria (2),,terraria.mercurywork.shop,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
-ultimate-catalog:terraria-3,terraria,Terraria (3),,playterraria.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-11-12T01:29:08Z
+ultimate-catalog:terraria-3,terraria,Terraria (3),,playterraria.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-07T16:14:23Z
 ultimate-catalog:that-s-not-my-neighbor,thats-not-my-neighbor,That's Not My Neighbor,,gn-math.github.io,shared,genizy,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:the-ace-of-penguins-ace-online,the-ace-of-penguins,The Ace of Penguins (ace-online),ace-online,,none,wooky,,2026-12-03T04:18:05Z,added,true,,,
 ultimate-catalog:the-binding-of-isaac-repentance,the-binding-of-isaac-repentance,The Binding of Isaac: Repentance,,tboi.online,own,chiikabu,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z

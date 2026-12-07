@@ -350,3 +350,8 @@
 {"source": "ultimate-catalog", "at": "2026-12-06T13:55:55Z", "key": "dude-simulator-2", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-06T13:55:55Z", "key": "gta-v", "from": "unstable", "to": "unverified", "reason": "bot_blocked", "http_status": 401}
 {"source": "ultimate-catalog", "at": "2026-12-06T13:55:55Z", "key": "sonic-the-hedgehog-4-episode-i", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-07T16:14:23Z", "key": "cyberpunk-2077", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-07T16:14:23Z", "key": "drakan-the-ancients-gates-drakan2pc", "from": "online", "to": "offline", "reason": "not_found", "http_status": 404}
+{"source": "ultimate-catalog", "at": "2026-12-07T16:14:23Z", "key": "super-mario-64", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-07T16:14:23Z", "key": "super-mario-bros-remastered", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-07T16:14:23Z", "key": "terraria-3", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
