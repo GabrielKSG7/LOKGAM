@@ -25,5 +25,6 @@
 {"checked": 620, "offline": 105, "offline_collective": 47, "offline_isolated": 58, "online": 494, "run_at": "2026-12-04T05:33:41Z", "source": "ultimate-catalog", "unstable": 11, "unverified": 10},
 {"checked": 626, "offline": 104, "offline_collective": 47, "offline_isolated": 57, "online": 500, "run_at": "2026-12-05T13:44:29Z", "source": "ultimate-catalog", "unstable": 13, "unverified": 9},
 {"checked": 628, "offline": 104, "offline_collective": 47, "offline_isolated": 57, "online": 503, "run_at": "2026-12-06T13:55:55Z", "source": "ultimate-catalog", "unstable": 11, "unverified": 10},
-{"checked": 628, "offline": 105, "offline_collective": 47, "offline_isolated": 58, "online": 502, "run_at": "2026-12-07T16:14:23Z", "source": "ultimate-catalog", "unstable": 11, "unverified": 10}
+{"checked": 628, "offline": 105, "offline_collective": 47, "offline_isolated": 58, "online": 502, "run_at": "2026-12-07T16:14:23Z", "source": "ultimate-catalog", "unstable": 11, "unverified": 10},
+{"checked": 636, "offline": 105, "offline_collective": 47, "offline_isolated": 58, "online": 514, "run_at": "2026-12-08T15:54:24Z", "source": "ultimate-catalog", "unstable": 7, "unverified": 10}
 ]

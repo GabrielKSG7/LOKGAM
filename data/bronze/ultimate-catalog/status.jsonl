@@ -163,8 +163,9 @@
 {"key": "endoparasitic", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "endoparasitic-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "extreme-tux-racer-iceline", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
-{"key": "f1-race-mtk", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-04T05:33:41Z"}
+{"key": "f1-race-mtk", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "fallout", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
+{"key": "fallout-2-f2-touch-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "fallout-nevada-sonora", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "fallout-new-vegas-fnv-web-recomp", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
 {"key": "faster-than-light-demo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -221,6 +222,7 @@
 {"key": "golden-sun", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "goldeneye-007-goldenweb64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "gorilla-tag", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
+{"key": "gorky-17-17-a33a1e", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "gran-turismo-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "gran-turismo-4", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "grand-theft-auto-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -295,6 +297,7 @@
 {"key": "kirby-soft-wet", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "kirby-the-amazing-mirror-katam-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "koi-flixel", "state": "offline", "reason": "dns_error", "http_status": null, "since": "2026-11-12T01:29:08Z"}
+{"key": "konung-bd7885", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "la-madriguera-lazy-bear-game", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "lacey-s-flash-games", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "legend-of-legaia", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -362,6 +365,7 @@
 {"key": "need-for-speed-most-wanted-most-wanted-revived", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
 {"key": "need-for-speed-most-wanted-nfsmw-webport", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "need-for-speed-porsche-unleashed-nfs5-reforged", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
+{"key": "need-for-speed-prostreet-nfsprostreet-online", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "need-for-speed-underground-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "need-for-speed-underground-2-nfsunderground2-site", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "needy-streamer-overload", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -378,8 +382,10 @@
 {"key": "oneshot-world-machine-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "open-sonic", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "openttd", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "overboard-shipwreckers-recoverboard-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "overburden", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "passage", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-13T12:36:43Z"}
+{"key": "patrician-iii-rise-of-the-hanse-requires-gog-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "peak-very-wip", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "peaks-of-yore", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "pekka-kana-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -401,6 +407,7 @@
 {"key": "pokemon-mystery-dungeon-web-mystery-dungeon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-25T14:55:23Z"}
 {"key": "portal", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "postal-2-kahnstation", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-04T05:33:41Z"}
+{"key": "poudre-trail", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "power-hover", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "powerslave", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "prince-of-persia", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -425,6 +432,7 @@
 {"key": "r-e-p-o", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "raft", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "raft-wars-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "rage-of-mages-12-12-02db89", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "rain-world", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-27T14:19:23Z"}
 {"key": "raldi-s-crackhouse", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "ratchet-clank", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -492,7 +500,7 @@
 {"key": "sonic-robo-blast-2-legacy-srb2legacyweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "sonic-the-fighters", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "sonic-the-hedgehog-2013", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "sonic-the-hedgehog-4-episode-i", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-06T13:55:55Z"}
+{"key": "sonic-the-hedgehog-4-episode-i", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "sonic-worlds-next", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "soul-of-darkness", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-17T13:50:27Z"}
 {"key": "space-rangers-quests", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -518,7 +526,7 @@
 {"key": "street-fighter-iii-3rd-strike", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "stunts-playstunts", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "subspace-dare-client", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
-{"key": "super-mario-64", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-07T16:14:23Z"}
+{"key": "super-mario-64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "super-mario-64-multiplayer", "state": "unverified", "reason": "bot_blocked", "http_status": 403, "since": "2026-11-12T01:29:08Z"}
 {"key": "super-mario-64-multiplayer-olivers-tools", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "super-mario-64-rgc-zone", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -526,7 +534,7 @@
 {"key": "super-mario-64-sm64-cleanroom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
 {"key": "super-mario-64-sm64coopdx-in-browser", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "super-mario-64~2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-20T13:35:32Z"}
-{"key": "super-mario-bros-remastered", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-07T16:14:23Z"}
+{"key": "super-mario-bros-remastered", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "super-mario-kart-sm-kart-zx-web-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "super-mario-sunshine", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
 {"key": "super-mario-zombies", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}

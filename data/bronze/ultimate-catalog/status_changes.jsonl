@@ -355,3 +355,7 @@
 {"source": "ultimate-catalog", "at": "2026-12-07T16:14:23Z", "key": "super-mario-64", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
 {"source": "ultimate-catalog", "at": "2026-12-07T16:14:23Z", "key": "super-mario-bros-remastered", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
 {"source": "ultimate-catalog", "at": "2026-12-07T16:14:23Z", "key": "terraria-3", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-08T15:54:24Z", "key": "f1-race-mtk", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-08T15:54:24Z", "key": "sonic-the-hedgehog-4-episode-i", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-08T15:54:24Z", "key": "super-mario-64", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-08T15:54:24Z", "key": "super-mario-bros-remastered", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
