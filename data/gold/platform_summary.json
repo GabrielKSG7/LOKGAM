@@ -12,7 +12,7 @@
 {"added_since_baseline": 3, "games": 24, "is_console": false, "offline": 1, "online": 16, "platform": "Mobile", "playable": 18, "ports": 31, "unstable": 0, "unverified": 1},
 {"added_since_baseline": 8, "games": 19, "is_console": true, "offline": 0, "online": 15, "platform": "N64", "playable": 16, "ports": 31, "unstable": 0, "unverified": 1},
 {"added_since_baseline": 0, "games": 3, "is_console": true, "offline": 0, "online": 3, "platform": "NES", "playable": 3, "ports": 3, "unstable": 0, "unverified": 0},
-{"added_since_baseline": 65, "games": 352, "is_console": false, "offline": 19, "online": 160, "platform": "Não classificado", "playable": 181, "ports": 385, "unstable": 2, "unverified": 0},
+{"added_since_baseline": 68, "games": 355, "is_console": false, "offline": 19, "online": 163, "platform": "Não classificado", "playable": 184, "ports": 388, "unstable": 2, "unverified": 0},
 {"added_since_baseline": 21, "games": 368, "is_console": false, "offline": 45, "online": 232, "platform": "PC", "playable": 282, "ports": 475, "unstable": 1, "unverified": 4},
 {"added_since_baseline": 1, "games": 13, "is_console": true, "offline": 0, "online": 7, "platform": "PS1", "playable": 8, "ports": 14, "unstable": 0, "unverified": 1},
 {"added_since_baseline": 4, "games": 43, "is_console": true, "offline": 24, "online": 28, "platform": "PS2", "playable": 53, "ports": 67, "unstable": 1, "unverified": 0},
