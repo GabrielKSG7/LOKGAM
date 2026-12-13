@@ -1,3 +1,3 @@
 [
-{"added_per_day": 4.3, "added_since_baseline": 133, "came_back_after_first_check": 1, "checked_now": 650, "checks": 32, "collective_events": 1, "days_observed": 30.8, "down_since_first_check": 57, "first_check_at": "2026-11-12T01:29:08Z", "last_check_at": "2026-12-12T20:04:57Z", "median_hours_down": 72.5, "observed_collective": 29, "observed_outages": 81, "observed_recovered": 34, "offline_now": 104, "online_now": 525, "removed_since_baseline": 3, "source": "ultimate-catalog"}
+{"added_per_day": 4.2, "added_since_baseline": 135, "came_back_after_first_check": 1, "checked_now": 651, "checks": 33, "collective_events": 1, "days_observed": 31.8, "down_since_first_check": 57, "first_check_at": "2026-11-12T01:29:08Z", "last_check_at": "2026-12-13T19:29:43Z", "median_hours_down": 72.5, "observed_collective": 29, "observed_outages": 81, "observed_recovered": 35, "offline_now": 103, "online_now": 466, "removed_since_baseline": 3, "source": "ultimate-catalog"}
 ]
