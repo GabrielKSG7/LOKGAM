@@ -47,7 +47,7 @@ ultimate-catalog,fifa-11,FIFA 11,fifa11.online,2026-12-01T23:08:28Z,observed,,,,
 ultimate-catalog,fifa-12,FIFA 12,fifa12.online,2026-11-12T01:29:08Z,before_first_check,,,,false
 ultimate-catalog,fifa-13,FIFA 13,fifa13.online,2026-12-01T23:08:28Z,observed,,,,false
 ultimate-catalog,fifa-street,FIFA Street,fifastreet.online,2026-12-01T23:08:28Z,observed,,,,false
-ultimate-catalog,flatout-2-dezm0n-web-port,FlatOut 2 (dezm0n web port),itch.io,2026-11-12T01:29:08Z,before_first_check,,,,false
+ultimate-catalog,flatout-2-dezm0n-web-port,FlatOut 2 (dezm0n web port),itch.io,2026-11-12T01:29:08Z,before_first_check,2026-12-14T21:34:43Z,recovered,788.1,false
 ultimate-catalog,fnaf,FNAF,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
 ultimate-catalog,formula-one-06,Formula One 06,f12006.online,2026-12-01T23:08:28Z,observed,,,,false
 ultimate-catalog,getting-over-it,Getting Over It,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
@@ -130,6 +130,7 @@ ultimate-catalog,undertale,Undertale,gn-math.github.io,2026-11-12T01:29:08Z,befo
 ultimate-catalog,undertale-yellow,Undertale Yellow,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
 ultimate-catalog,unreal-tournament-surrealengine-web,Unreal Tournament (SurrealEngine Web),demensdeum.com,2026-11-28T13:35:14Z,observed,2026-12-10T20:11:33Z,recovered,294.6,false
 ultimate-catalog,unreal-tournament-surrealengine-web,Unreal Tournament (SurrealEngine Web),demensdeum.com,2026-12-11T21:23:58Z,observed,2026-12-13T19:29:43Z,recovered,46.1,false
+ultimate-catalog,unreal-tournament-surrealengine-web,Unreal Tournament (SurrealEngine Web),demensdeum.com,2026-12-14T21:34:43Z,observed,,,,false
 ultimate-catalog,virtua-tennis-2,Virtua Tennis 2,virtuatennis2.online,2026-12-01T23:08:28Z,observed,,,,false
 ultimate-catalog,wasm-rip,wasm.rip,wasm.rip,2026-11-13T12:36:43Z,observed,2026-11-16T13:07:51Z,recovered,72.5,true
 ultimate-catalog,webfishing,Webfishing,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true

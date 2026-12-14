@@ -4,7 +4,7 @@
   "title": "LOKGAM: observatório dos ports de jogos de console para navegador",
   "description": "Ports de jogos que rodam no navegador: o que os catálogos públicos listam, se cada versão continua no ar, fichas curadas sobre o que cada port distribui e quanto tempo os ports duram. Atualizado pelos robôs do projeto.",
   "homepage": "https://gabrielksg7.github.io/LOKGAM/",
-  "updated": "2026-12-13T19:29:43Z",
+  "updated": "2026-12-14T21:34:43Z",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -31,8 +31,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 1005,
-      "bytes": 66391,
+      "rows": 1010,
+      "bytes": 66651,
       "schema": {
         "fields": [
           {
@@ -97,8 +97,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 1127,
-      "bytes": 179243,
+      "rows": 1133,
+      "bytes": 180505,
       "schema": {
         "fields": [
           {
@@ -330,8 +330,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 140,
-      "bytes": 17232,
+      "rows": 141,
+      "bytes": 17411,
       "schema": {
         "fields": [
           {
@@ -403,8 +403,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 33,
-      "bytes": 2115,
+      "rows": 34,
+      "bytes": 2177,
       "schema": {
         "fields": [
           {
@@ -470,8 +470,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 32,
-      "bytes": 1135,
+      "rows": 33,
+      "bytes": 1169,
       "schema": {
         "fields": [
           {
@@ -531,8 +531,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 64,
-      "bytes": 1773,
+      "rows": 66,
+      "bytes": 1814,
       "schema": {
         "fields": [
           {

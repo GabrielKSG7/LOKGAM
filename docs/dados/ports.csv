@@ -3,7 +3,7 @@ ultimate-catalog:0-a-d-webassembly-experimental,0-a-d,0 A.D. (WebAssembly; exper
 ultimate-catalog:1994-a10924,t-576490,Девятка (1994),,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-13T19:29:43Z
 ultimate-catalog:20-minutes-till-dawn,20-minutes-till-dawn,20 Minutes Till Dawn,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-11T21:23:58Z
 ultimate-catalog:3,3,-3,,gn-math.dev,own,aukak,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-11T21:23:58Z
-ultimate-catalog:3d-pinball-for-windows-space-cadet,3d-pinball-for-windows-space-cadet,3D Pinball for Windows - Space Cadet,,ksylvestre.itch.io,shared,k4zmu2a,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-13T19:29:43Z
+ultimate-catalog:3d-pinball-for-windows-space-cadet,3d-pinball-for-windows-space-cadet,3D Pinball for Windows - Space Cadet,,ksylvestre.itch.io,shared,k4zmu2a,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-14T21:34:43Z
 ultimate-catalog:4th-fury,4th-and-fury,4th & Fury,,nearbycoder.github.io,shared,nearbycoder,,2026-11-21T12:59:43Z,added,true,,online,2026-11-21T12:59:43Z
 ultimate-catalog:60-seconds,60-seconds,60 Seconds!,,,none,usheje883-maker,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:a-bite-at-freddy-s,a-bite-at-freddys,A Bite at Freddy's,,gn-math.dev,own,freebuisness,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-11T21:23:58Z
@@ -215,7 +215,7 @@ ultimate-catalog:deadseat,deadseat,Deadseat,,gn-math.github.io,shared,genizy,,20
 ultimate-catalog:def-jam-fight-for-ny,def-jam-fight-for-ny,Def Jam: Fight for NY,,def-jam.online,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
 ultimate-catalog:defblade,defblade,Defblade,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:deltarune,deltarune,Deltarune,,gn-math.github.io,shared,genizy,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
-ultimate-catalog:deltarune-chapters-1-4,deltarune,Deltarune Chapters 1-4,,aukak.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-13T19:29:43Z
+ultimate-catalog:deltarune-chapters-1-4,deltarune,Deltarune Chapters 1-4,,aukak.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-14T21:34:43Z
 ultimate-catalog:deltarune~2,deltarune,Deltarune,,,none,Mollomm1,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:deltatraveler,deltatraveler,Deltatraveler,,gn-math.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-11T21:23:58Z
 ultimate-catalog:der-clou,der-clou,Der Clou!,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -350,7 +350,7 @@ ultimate-catalog:five-nights-in-anime-3d,five-nights-in-anime-3d,Five Nights in 
 ultimate-catalog:flare,flare,Flare,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:flashback,flashback,Flashback,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:flatout-2-derby,flatout-2-derby,FlatOut 2 Derby,,fo2derby.ru,own,,,2026-12-05T13:44:28Z,added,true,,online,2026-12-05T13:44:29Z
-ultimate-catalog:flatout-2-dezm0n-web-port,flatout-2,FlatOut 2 (dezm0n web port),dezm0n web port,itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
+ultimate-catalog:flatout-2-dezm0n-web-port,flatout-2,FlatOut 2 (dezm0n web port),dezm0n web port,itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-14T21:34:43Z
 ultimate-catalog:flight-of-the-amazon-queen-scummweb,flight-of-the-amazon-queen,Flight of the Amazon Queen (ScummWeb),ScummWeb,scummweb.tsilva.eu,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:flying-gorilla,flying-gorilla,Flying Gorilla,,,none,web-ports,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:flying-gorilla-3d,flying-gorilla-3d,Flying Gorilla 3D,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
@@ -365,6 +365,7 @@ ultimate-catalog:freegish,freegish,Freegish,,,none,midzer,,2026-11-11T21:15:16Z,
 ultimate-catalog:freerct-playchive,freerct,FreeRCT (PlayChive),PlayChive,playchive.ir,own,MahanKenway,,2026-12-06T13:55:54Z,added,true,,online,2026-12-06T13:55:55Z
 ultimate-catalog:freeserf,freeserf,Freeserf,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:freesiege,freesiege,FreeSiege,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
+ultimate-catalog:frozen-fruits-frozen-fruits-wasm,frozen-fruits,Frozen Fruits (Frozen Fruits WASM),Frozen Fruits WASM,tmbpeter.com,own,Smart123s,,2026-12-14T21:34:43Z,added,true,,online,2026-12-14T21:34:43Z
 ultimate-catalog:fundamental-paper-novel,fundamental-paper-novel,Fundamental Paper Novel,,gn-math.dev,own,bubbls,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:fungiman,fungiman,Fungiman,,,none,GrassPorts,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:fused-240,fused-240,Fused 240,,gn-math.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
@@ -477,6 +478,7 @@ ultimate-catalog:i-can-t-believe-it-s-not-sonic-1,i-cant-believe-its-not-sonic-1
 ultimate-catalog:i-spoke-to-god,i-spoke-to-god,I Spoke to God,,,none,degloved-net,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:i-wanna-be-the-guy,i-wanna-be-the-guy,I Wanna Be The Guy,,gn-math.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:ignition,ignition,Ignition,,,none,xesf,,2026-11-11T21:15:16Z,baseline,true,,,
+ultimate-catalog:ima-traveller-sdl2-web-port,ima-traveller,IMA Traveller (SDL2 web port),SDL2 web port,erik-larsen.github.io,shared,erik-larsen,,2026-12-14T21:34:43Z,added,true,,online,2026-12-14T21:34:43Z
 ultimate-catalog:in-stars-and-time,in-stars-and-time,In Stars and Time,,gn-math.dev,own,Reeyuki,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:in-stars-and-time-2,in-stars-and-time,In Stars and Time (2),,,none,web-ports,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:incubation-time-is-running-out-remake,incubation-time-is-running-out,Incubation: Time Is Running Out (Remake),Remake,,none,n0madic,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -539,6 +541,7 @@ ultimate-catalog:lethal-ape,lethal-ape,Lethal Ape,,gn-math.dev,own,web-ports,,20
 ultimate-catalog:lethal-company,lethal-company,Lethal Company,,wasm.rip,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-16T13:07:51Z
 ultimate-catalog:li-ri,li-ri,Li-Ri,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:limbo,limbo,Limbo,,truffled.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-14T11:44:40Z
+ultimate-catalog:lincity-ng-webassembly-port,lincity-ng,LinCity-NG (WebAssembly port),WebAssembly port,,none,jsckdao,,2026-12-14T21:34:43Z,added,true,,,
 ultimate-catalog:lionheart-lionheart-web,lionheart,Lionheart (lionheart-web),lionheart-web,,none,ray77,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:liquidator-3d,liquidator-3d,Liquidator 3D,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-13T19:29:43Z
 ultimate-catalog:little-big-adventure-2,little-big-adventure-2,Little Big Adventure 2,,,none,LBALab,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -547,7 +550,7 @@ ultimate-catalog:look-outside,look-outside,Look Outside,,gn-math.dev,own,web-por
 ultimate-catalog:lords-of-the-realm-ii,lords-of-the-realm-2,Lords of the Realm II,,1lk.github.io,shared,1lk,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:luanti-minetest,luanti,Luanti (Minetest),Minetest,wasmga.me,own,wasmga-me,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:lugaru,lugaru,Lugaru,,loganwalkerdev.github.io,shared,loganwalkerdev,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
-ultimate-catalog:luigi-s-picture-poker,luigis-picture-poker,Luigi's Picture Poker,,marcy4000.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-11T21:23:58Z
+ultimate-catalog:luigi-s-picture-poker,luigis-picture-poker,Luigi's Picture Poker,,marcy4000.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-14T21:34:43Z
 ultimate-catalog:lumentera-rust-wasm-port,lumentera,Lumentera (Rust/WASM port),Rust/WASM port,lum.livive.net,own,jpeckenpaugh,,2026-12-09T18:24:23Z,added,true,,online,2026-12-09T18:24:24Z
 ultimate-catalog:madden-nfl-08,madden-nfl-08,Madden NFL 08,,maddennfl08.online,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
 ultimate-catalog:magic-sushi,magic-sushi,Magic Sushi,,,none,EXL,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -668,8 +671,10 @@ ultimate-catalog:one-must-fall-2097-remastered,one-must-fall-2097-remastered,One
 ultimate-catalog:one-potion-please,one-potion-please,One Potion Please!,,,none,ajtabjs,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:oneshot-legacy,oneshot,Oneshot (Legacy),Legacy,gn-math.dev,own,67-Factory,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:oneshot-world-machine-edition,oneshot,Oneshot: World Machine Edition,,wasm.rip,own,MercuryWorkshop,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-16T13:07:51Z
+ultimate-catalog:oolite-webgl-port,oolite,Oolite (WebGL port),WebGL port,antonvtr.github.io,shared,AntonVTR,,2026-12-14T21:34:43Z,added,true,,online,2026-12-14T21:34:43Z
 ultimate-catalog:open-golf,open-golf,Open Golf,,,none,mgerdes,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:open-sonic,open-sonic,Open Sonic,,clarkeadg.github.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-13T19:29:43Z
+ultimate-catalog:open-sonic,open-sonic,Open Sonic,,clarkeadg.github.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-14T21:34:43Z
+ultimate-catalog:open-world-game-boy-web-port,open-world,OPEN WORLD (Game Boy web port),Game Boy web port,open-world.win,own,bradflaugher,,2026-12-14T21:34:43Z,added,true,,online,2026-12-14T21:34:43Z
 ultimate-catalog:openfodder,openfodder,OpenFodder,,,none,OpenFodder,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:openttd,openttd,OpenTTD,,openttdonline.com,own,OpenTTD,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:openttd-openttd-online,openttd,OpenTTD (OpenTTD Online),OpenTTD Online,,none,swords02,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -716,14 +721,14 @@ ultimate-catalog:please-don-t-touch-anything-3d,please-dont-touch-anything-3d,"P
 ultimate-catalog:plunder-pillage,plunder-and-pillage,Plunder & Pillage,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-13T19:29:43Z
 ultimate-catalog:pokemon-emerald-3d-pokeemerald-3d,pokemon-emerald-3d,Pokémon Emerald 3D (pokeemerald-3d),pokeemerald-3d,,none,tripplyons,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:pokemon-emerald-pokeemerald-wasm,pokemon-emerald,Pokémon Emerald (pokeemerald-wasm),pokeemerald-wasm,,none,tripplyons,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:pokemon-mystery-dungeon-web-mystery-dungeon,pokemon-mystery-dungeon,Pokémon Mystery Dungeon (Web Mystery Dungeon),Web Mystery Dungeon,frequentgamer.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-25T14:55:23Z
+ultimate-catalog:pokemon-mystery-dungeon-web-mystery-dungeon,pokemon-mystery-dungeon,Pokémon Mystery Dungeon (Web Mystery Dungeon),Web Mystery Dungeon,frequentgamer.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-14T21:34:43Z
 ultimate-catalog:pokemon-platinum-open-sinnoh,pokemon-platinum,Pokémon Platinum (open-sinnoh),open-sinnoh,,none,DennisSnijder,,2026-11-14T11:44:39Z,added,true,,,
 ultimate-catalog:pokemon-snap-pokemonsnap-web,pokemon-snap,Pokémon Snap (pokemonsnap-web),pokemonsnap-web,,none,Sorikairox,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:pokemon-yellow-pokemon-yellow-typescript,pokemon-yellow,Pokémon Yellow (pokemon-yellow-typescript),pokemon-yellow-typescript,,none,gididaf,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:portal,portal,Portal,,yikes.pw,own,weliveinhell,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:portal~2,portal,Portal,,,none,AlexBoops,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:postal,postal,POSTAL,,,none,leahanderson1,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:postal-2-kahnstation,postal-2,POSTAL 2 (KahnStation),KahnStation,kahn.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-12T20:04:57Z
+ultimate-catalog:postal-2-kahnstation,postal-2,POSTAL 2 (KahnStation),KahnStation,kahn.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-14T21:34:43Z
 ultimate-catalog:potion-craft-alchemist-simulator,potion-craft-alchemist-simulator,Potion Craft: Alchemist Simulator,,,none,GrassPorts,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:poudre-trail,poudre-trail,Poudre Trail,,waywardtech.github.io,shared,waywardtech,,2026-12-08T15:54:23Z,added,true,,online,2026-12-08T15:54:24Z
 ultimate-catalog:power-hover,power-hover,Power Hover,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
@@ -895,7 +900,7 @@ ultimate-catalog:space-trader-space-peddlers-of-splorr,space-trader,Space Trader
 ultimate-catalog:spaceflight-simulator,spaceflight-simulator,Spaceflight Simulator,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:speed-stars,speed-stars,Speed Stars,,gn-math.github.io,shared,genizy,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:speedy-blupi-speedy-eggbert-2-planet-blupi,speedy-blupi-speedy-eggbert-2-planet-blupi,Speedy Blupi / Speedy Eggbert 2 / Planet Blupi,,speedyblupi.com,own,openeggbert,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
-ultimate-catalog:spelunky-classic-hd,spelunky-classic-hd,Spelunky Classic HD,,yancharkin.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-25T14:55:23Z
+ultimate-catalog:spelunky-classic-hd,spelunky-classic-hd,Spelunky Classic HD,,yancharkin.itch.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-14T21:34:43Z
 ultimate-catalog:spider-man-2,spider-man-2,Spider-Man 2,,spiderman2.online,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
 ultimate-catalog:srb2-kart,sonic-robo-blast-2-kart,SRB2 Kart,,,none,skyleite,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:ssx-3,ssx-3,SSX 3,,ssx3.online,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
@@ -1046,7 +1051,7 @@ ultimate-catalog:uncle-albert-s-magical-album,uncle-alberts-magical-album,Uncle 
 ultimate-catalog:undertale,undertale,Undertale,,gn-math.github.io,shared,genizy,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:undertale-yellow,undertale-yellow,Undertale Yellow,,gn-math.github.io,shared,genizy,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:unreal-gold,unreal-gold,Unreal Gold,,,none,National-Porting-Association,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:unreal-tournament-surrealengine-web,unreal-tournament,Unreal Tournament (SurrealEngine Web),SurrealEngine Web,demensdeum.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-13T19:29:43Z
+ultimate-catalog:unreal-tournament-surrealengine-web,unreal-tournament,Unreal Tournament (SurrealEngine Web),SurrealEngine Web,demensdeum.com,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-14T21:34:43Z
 ultimate-catalog:untitled-goose-game,untitled-goose-game,Untitled Goose Game,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:untitled-goose-game-2,untitled-goose-game,Untitled Goose Game (2),,,none,webporting,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:upload-labs,upload-labs,Upload Labs,,,none,googoogoob,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -1069,6 +1074,7 @@ ultimate-catalog:void-whispers,void-whispers,Void Whispers,,,none,degloved-net,,
 ultimate-catalog:vvvvvv,vvvvvv,VVVVVV,,stelight.games,own,midzer,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-27T14:19:23Z
 ultimate-catalog:wadcmd,wadcmd,WadCMD,,wadcmd.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:warcraft-ii-wargus,warcraft-2,Warcraft II (Wargus),Wargus,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-13T19:29:43Z
+ultimate-catalog:warcraft-iii-openrealm-mobile-web-build-requires-game-files,warcraft-3,"Warcraft III (OpenRealm mobile web build, requires game files)","OpenRealm mobile web build, requires game files",superoles-red.github.io,shared,superoles-red,,2026-12-14T21:34:43Z,added,true,,online,2026-12-14T21:34:43Z
 ultimate-catalog:warcraft-iii-reign-of-chaos-the-frozen-throne-wc3-wasm,warcraft-3-reign-of-chaos-the-frozen-throne,Warcraft III: Reign of Chaos / The Frozen Throne (wc3-wasm),wc3-wasm,,none,rgnv,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:wario-land-3-warioland3recomp,wario-land-3,Wario Land 3 (WarioLand3Recomp),WarioLand3Recomp,gamerecomp.github.io,shared,GameRecomp,,2026-12-04T05:33:40Z,added,true,,online,2026-12-04T05:33:41Z
 ultimate-catalog:warzone-2100-web-edition,warzone-2100,Warzone 2100 (Web Edition),Web Edition,wz2100.net,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
