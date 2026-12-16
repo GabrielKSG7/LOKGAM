@@ -582,3 +582,10 @@
 {"source": "ultimate-catalog", "at": "2026-12-16T00:44:06Z", "key": "wolfenstein-3d-tg", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-16T00:44:06Z", "key": "ww2-gi-platoon-leader", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-16T00:44:06Z", "key": "wwii-gi", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "buster-jam", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "caseoh-s-basics-in-eating-and-fast-food", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "dude-simulator", "from": "online", "to": "unstable", "reason": "server_error", "http_status": 503}
+{"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "dude-simulator-2", "from": "online", "to": "unstable", "reason": "server_error", "http_status": 503}
+{"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "gta-v", "from": "unstable", "to": "unverified", "reason": "bot_blocked", "http_status": 401}
+{"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "pokemon-mystery-dungeon-web-mystery-dungeon", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
+{"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "spelunky-classic-hd", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
