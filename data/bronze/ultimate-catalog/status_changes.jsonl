@@ -589,3 +589,13 @@
 {"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "gta-v", "from": "unstable", "to": "unverified", "reason": "bot_blocked", "http_status": 401}
 {"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "pokemon-mystery-dungeon-web-mystery-dungeon", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
 {"source": "ultimate-catalog", "at": "2026-12-16T15:37:44Z", "key": "spelunky-classic-hd", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "amazing-alex", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "ballerburg-sdl", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "buster-jam", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "caseoh-s-basics-in-eating-and-fast-food", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "flatout-2-dezm0n-web-port", "from": "offline", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "gorky-17-17-a33a1e", "from": "offline", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "konung-bd7885", "from": "offline", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "pokemon-mystery-dungeon-web-mystery-dungeon", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "rage-of-mages-12-12-02db89", "from": "offline", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-17T11:15:07Z", "key": "spelunky-classic-hd", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
