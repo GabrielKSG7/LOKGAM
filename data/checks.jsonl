@@ -1568,3 +1568,27 @@
 {"port_id": "atlantis-the-lost-tales-native", "checked_at": "2026-12-17T22:07:07Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 245}
 {"port_id": "renegade-open-commando", "checked_at": "2026-12-17T22:07:07Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 132}
 {"port_id": "bottleship-windows-1997-2004", "checked_at": "2026-12-17T22:07:07Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 490}
+{"port_id": "minecraft-classic", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 174}
+{"port_id": "celeste-classic", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 198}
+{"port_id": "celeste-classic-2", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 214}
+{"port_id": "warzone-2100", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 245}
+{"port_id": "quake-qwasm", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 128}
+{"port_id": "tobu-tobu-girl-deluxe", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 400}
+{"port_id": "libbet-magic-floor", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 269}
+{"port_id": "diablo-web", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 121}
+{"port_id": "tomb-raider-openlara", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 1341}
+{"port_id": "halo-ce-web", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 265}
+{"port_id": "pepsiman-recompiled", "checked_at": "2026-12-18T05:25:53Z", "state": "unverified", "reason": "bot_blocked", "method": "link_checker", "http_status": 403, "response_ms": 343, "note": "O site barrou o robô (HTTP 403)."}
+{"port_id": "goldeneye-goldenweb64", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 190}
+{"port_id": "ps2-play-js", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 188}
+{"port_id": "driver-2-redriver2", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 155}
+{"port_id": "super-mario-64-sm64js", "checked_at": "2026-12-18T05:25:53Z", "state": "unstable", "reason": "tls_error", "method": "link_checker", "http_status": null, "response_ms": 99, "note": "Problema no certificado de segurança do site."}
+{"port_id": "gta-vice-city-wasm", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 117}
+{"port_id": "red-alert-2-chrono-divide", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 662}
+{"port_id": "silent-hill-web", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 274}
+{"port_id": "beneath-a-steel-sky-scummweb", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 148}
+{"port_id": "arx-fatalis-arxwasm", "checked_at": "2026-12-18T05:25:53Z", "state": "unverified", "reason": "bot_blocked", "method": "link_checker", "http_status": 403, "response_ms": 551, "note": "O site barrou o robô (HTTP 403)."}
+{"port_id": "duke-nukem-3d-build-engine-web", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 750}
+{"port_id": "atlantis-the-lost-tales-native", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 340}
+{"port_id": "renegade-open-commando", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 113}
+{"port_id": "bottleship-windows-1997-2004", "checked_at": "2026-12-18T05:25:53Z", "state": "online", "reason": "ok", "method": "link_checker", "http_status": 200, "response_ms": 384}
