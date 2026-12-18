@@ -9,13 +9,14 @@
 {"key": "alex-builds-his-farm-playmobil", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-12T20:04:57Z"}
 {"key": "alley-cat", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "amanda-the-adventurer", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
-{"key": "amazing-alex", "state": "unverified", "reason": "bot_blocked", "http_status": 429, "since": "2026-12-17T11:15:07Z"}
+{"key": "amazing-alex", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "ambidextro", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
 {"key": "american-mcgees-alice", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "among-us", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "andy-s-apple-farm", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "animal-crossing", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "animal-crossing-gamecube", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
+{"key": "antidote-rust-webassembly-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "antonblast", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
 {"key": "apes-vs-helium", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
 {"key": "armagetron-advanced-armagetronad-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -25,6 +26,7 @@
 {"key": "ashes-cricket-2009", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "assetto-corsa-rustyac", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-09T18:24:24Z"}
 {"key": "astral-siege", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
+{"key": "astrorock-rust-webassembly-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "atlantis-the-lost-tales", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "autobahn-raser-iii-nostalgiarealm", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T15:37:44Z"}
 {"key": "bad-parenting-1", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
@@ -32,12 +34,13 @@
 {"key": "baldi-s-basics-birthday-bash", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "baldi-s-basics-classic-remastered", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "baldi-s-basics-plus", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
-{"key": "ballerburg-sdl", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-17T11:15:07Z"}
+{"key": "ballerburg-sdl", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "barbie-paardrijclub-nostalgiarealm", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T15:37:44Z"}
 {"key": "battle-city", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "battle-stadium-d-o-n", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "battletanx-global-assault-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "battletanx-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
+{"key": "bear-in-the-big-blue-house-bear-s-imagine-that", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "bear-in-the-big-blue-house-bear-s-sense-of-adventure", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T15:37:44Z"}
 {"key": "beatblock", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
 {"key": "beatblock~2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
@@ -212,7 +215,7 @@
 {"key": "five-nights-at-frickbear-s-3", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "five-nights-at-last-breath", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "flatout-2-derby", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
-{"key": "flatout-2-dezm0n-web-port", "state": "unverified", "reason": "bot_blocked", "http_status": 429, "since": "2026-12-17T11:15:07Z"}
+{"key": "flatout-2-dezm0n-web-port", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-12-18T10:47:24Z"}
 {"key": "flight-of-the-amazon-queen-scummweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "flying-gorilla-3d", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "fnaf", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
@@ -281,6 +284,7 @@
 {"key": "hollow-knight-silksong", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "hollow-knight-silksong-30nnguyen-web-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
 {"key": "homeworld", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "hopmon-2-0-browser-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "hot-shots-tennis-opentennis", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "hotline-miami", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "how-to-fish", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
@@ -487,6 +491,7 @@
 {"key": "scampton-the-great", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "schoolboy-runaway", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "scp-containment-breach", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
+{"key": "scp-containment-breach-q8j-dev-webgpu-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "sesame-street-elmos-letter-adventure-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "sesame-street-elmos-number-journey-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "seven-kingdoms-ancient-adversaries-7kaa-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T15:37:44Z"}
@@ -512,6 +517,7 @@
 {"key": "slendytubbies-2d", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "slime-rancher", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "slingshot", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-13T12:36:43Z"}
+{"key": "snatcher-rust-webassembly-port-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "sobosuba", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-19T13:53:18Z"}
 {"key": "socom-ii-u-s-navy-seals-socom-legacy", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "sonic-1-forever-foreverwebapps", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -619,7 +625,7 @@
 {"key": "ultima-v-warriors-of-destiny-ultima5", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-18T13:25:45Z"}
 {"key": "ultrakill", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "ultrakill-prelude", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
-{"key": "ultrakill~2", "state": "unverified", "reason": "bot_blocked", "http_status": 200, "since": "2026-12-12T20:04:57Z"}
+{"key": "ultrakill~2", "state": "unstable", "reason": "server_error", "http_status": 530, "since": "2026-12-18T10:47:24Z"}
 {"key": "ultrapool", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "undertale", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "undertale-yellow", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
