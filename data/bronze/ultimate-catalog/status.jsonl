@@ -112,6 +112,7 @@
 {"key": "cripple-smash", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "crisis-core-final-fantasy-vii", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "critical-mass-macintosh", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-12T20:04:57Z"}
+{"key": "critter-stack-rust-webassembly-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-19T10:17:48Z"}
 {"key": "cro-mag-rally", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "cruelty-squad", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
 {"key": "cry-of-fear-web-alpha", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-27T14:19:23Z"}
@@ -148,6 +149,7 @@
 {"key": "doom-gd-doom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T15:37:44Z"}
 {"key": "doom-i-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "doom-joeheyming-classic-and-mods", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "doom-mesmotronic-webdoom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-19T10:17:48Z"}
 {"key": "doom-multiplayer", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "doom-wasoom", "state": "offline", "reason": "dns_error", "http_status": null, "since": "2026-11-21T12:59:43Z"}
 {"key": "doom-webdoom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -331,6 +333,7 @@
 {"key": "lethal-company", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "limbo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
 {"key": "liquidator-3d", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
+{"key": "lizards-emscripten-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-19T10:17:48Z"}
 {"key": "lobotomy-corporation", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "look-outside", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "lords-of-the-realm-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -494,7 +497,7 @@
 {"key": "scp-containment-breach-q8j-dev-webgpu-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "sesame-street-elmos-letter-adventure-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "sesame-street-elmos-number-journey-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
-{"key": "seven-kingdoms-ancient-adversaries-7kaa-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T15:37:44Z"}
+{"key": "seven-kingdoms-ancient-adversaries-7kaa-web", "state": "unverified", "reason": "bot_blocked", "http_status": 429, "since": "2026-12-19T10:17:48Z"}
 {"key": "shadow-warrior", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "shadow-warrior-twin-dragon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "shadow-warrior-wanton-destruction", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -534,7 +537,7 @@
 {"key": "sonic-robo-blast-2-legacy-srb2legacyweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "sonic-the-fighters", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "sonic-the-hedgehog-2013", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "sonic-the-hedgehog-4-episode-i", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
+{"key": "sonic-the-hedgehog-4-episode-i", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-19T10:17:48Z"}
 {"key": "sonic-worlds-next", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "soul-of-darkness", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-17T13:50:27Z"}
 {"key": "space-rangers-quests", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -629,7 +632,7 @@
 {"key": "ultrapool", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "undertale", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "undertale-yellow", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
-{"key": "unreal-tournament-surrealengine-web", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-12-14T21:34:43Z"}
+{"key": "unreal-tournament-surrealengine-web", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-14T21:34:43Z"}
 {"key": "untitled-goose-game", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "urban-chaos-openchaos", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "urban-terror", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}

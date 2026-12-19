@@ -199,6 +199,7 @@ ultimate-catalog:createrria,createrria,Createrria,,nomadic-ua.itch.io,shared,,,2
 ultimate-catalog:cripple-smash,cripple-smash,Cripple Smash,,atkins.github.io,shared,atkins,,2026-12-01T23:08:27Z,added,true,,online,2026-12-01T23:08:28Z
 ultimate-catalog:crisis-core-final-fantasy-vii,crisis-core-final-fantasy-7,Crisis Core: Final Fantasy VII,,crisiscorefinalfantasy7.online,own,,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-12-01T23:08:28Z
 ultimate-catalog:critical-mass-macintosh,critical-mass,Critical Mass (Macintosh),Macintosh,yqnn.github.io,shared,Yqnn,,2026-12-12T20:04:56Z,added,true,,online,2026-12-12T20:04:57Z
+ultimate-catalog:critter-stack-rust-webassembly-port,critter-stack,Critter Stack (Rust/WebAssembly port),Rust/WebAssembly port,larsbrubaker.github.io,shared,larsbrubaker,,2026-12-19T10:17:47Z,added,true,,online,2026-12-19T10:17:48Z
 ultimate-catalog:cro-mag-rally,cro-mag-rally,Cro-Mag Rally,,midzer.de,own,midzer,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:cross-hermit-welcome-to-the-farthest-opencrosshermit,cross-hermit-welcome-to-the-farthest,Cross Hermit: Welcome to the Farthest (OpenCrossHermit),OpenCrossHermit,,none,freeze-man-1,,2026-11-18T13:25:44Z,added,true,,,
 ultimate-catalog:cruelty-squad,cruelty-squad,Cruelty Squad,,gn-math.dev,own,imt00dizzy,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-11T21:23:58Z
@@ -262,6 +263,7 @@ ultimate-catalog:doom-engine,doom-engine,Doom Engine,,,none,GMH-Code,,2026-11-11
 ultimate-catalog:doom-gd-doom,doom,DOOM (GD-DOOM),GD-DOOM,m45sci.xyz,own,M45-Software,,2026-12-16T15:37:44Z,added,true,,online,2026-12-16T15:37:44Z
 ultimate-catalog:doom-i-ii,doom-i-and-2,DOOM I & II,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
 ultimate-catalog:doom-joeheyming-classic-and-mods,doom,"Doom (joeheyming, classic and mods)","joeheyming, classic and mods",joeheyming.github.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:doom-mesmotronic-webdoom,doom,DOOM (Mesmotronic WebDOOM),Mesmotronic WebDOOM,labs.mesmotronic.com,own,mesmotronic,,2026-12-19T10:17:47Z,added,true,,online,2026-12-19T10:17:48Z
 ultimate-catalog:doom-multiplayer,doom-multiplayer,Doom Multiplayer,,silentspacemarine.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:doom-wasm-doom,doom,Doom (wasm-doom),wasm-doom,,none,lazarv,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:doom-wasmdoom,doom,Doom (wasmdoom),wasmdoom,,none,theMagicalKarp,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -557,6 +559,7 @@ ultimate-catalog:lincity-ng-webassembly-port,lincity-ng,LinCity-NG (WebAssembly 
 ultimate-catalog:lionheart-lionheart-web,lionheart,Lionheart (lionheart-web),lionheart-web,,none,ray77,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:liquidator-3d,liquidator-3d,Liquidator 3D,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
 ultimate-catalog:little-big-adventure-2,little-big-adventure-2,Little Big Adventure 2,,,none,LBALab,,2026-11-11T21:15:16Z,baseline,true,,,
+ultimate-catalog:lizards-emscripten-port,lizards,Lizards (Emscripten port),Emscripten port,ictylor.github.io,shared,ICTylor,,2026-12-19T10:17:47Z,added,true,,online,2026-12-19T10:17:48Z
 ultimate-catalog:lobotomy-corporation,lobotomy-corporation,Lobotomy Corporation,,wasm.rip,own,Reeyuki,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-16T13:07:51Z
 ultimate-catalog:look-outside,look-outside,Look Outside,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:lords-of-the-realm-ii,lords-of-the-realm-2,Lords of the Realm II,,1lk.github.io,shared,1lk,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
@@ -841,7 +844,7 @@ ultimate-catalog:sdl-ball,sdl-ball,SDL-Ball,,,none,midzer,,2026-11-11T21:15:16Z,
 ultimate-catalog:sdl-sopwith,sdl-sopwith,SDL Sopwith,,,none,fragglet,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:seafarers-of-splorr-odin-port,seafarers-of-splorr,Seafarers of SPLORR!! (Odin port),Odin port,,none,playdeezgames,,2026-12-01T23:08:27Z,added,true,,,
 ultimate-catalog:serial-experiments-lain-laintsx,serial-experiments-lain,Serial Experiments Lain (lainTSX),lainTSX,,none,ad044,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:seven-kingdoms-ancient-adversaries-7kaa-web,seven-kingdoms-ancient-adversaries,Seven Kingdoms: Ancient Adversaries (7kaa-web),7kaa-web,redlocomotive.itch.io,shared,redLocomotive,,2026-12-16T15:37:44Z,added,true,,online,2026-12-16T15:37:44Z
+ultimate-catalog:seven-kingdoms-ancient-adversaries-7kaa-web,seven-kingdoms-ancient-adversaries,Seven Kingdoms: Ancient Adversaries (7kaa-web),7kaa-web,redlocomotive.itch.io,shared,redLocomotive,,2026-12-16T15:37:44Z,added,true,,unverified,2026-12-19T10:17:48Z
 ultimate-catalog:shadow-warrior,shadow-warrior,Shadow Warrior,,rgc.zone,own,midzer,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
 ultimate-catalog:shadow-warrior-twin-dragon,shadow-warrior-twin-dragon,Shadow Warrior: Twin Dragon,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
 ultimate-catalog:shadow-warrior-wanton-destruction,shadow-warrior-wanton-destruction,Shadow Warrior: Wanton Destruction,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
@@ -905,7 +908,7 @@ ultimate-catalog:sonic-the-fighters,sonic-the-fighters,Sonic the Fighters,,play.
 ultimate-catalog:sonic-the-hedgehog-1-2-sonic-decompilation-wasm,sonic-the-hedgehog-1-and-2,Sonic the Hedgehog 1 & 2 (Sonic-Decompilation-WASM),Sonic-Decompilation-WASM,,none,mattConn,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:sonic-the-hedgehog-2,sonic-the-hedgehog-2,Sonic the Hedgehog 2,,,none,VinMannie,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:sonic-the-hedgehog-2013,sonic-the-hedgehog,Sonic the Hedgehog (2013),,vinmannie.github.io,shared,VinMannie,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
-ultimate-catalog:sonic-the-hedgehog-4-episode-i,sonic-the-hedgehog-4-episode-i,Sonic the Hedgehog 4: Episode I,,wamwoowam.co.uk,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-08T15:54:24Z
+ultimate-catalog:sonic-the-hedgehog-4-episode-i,sonic-the-hedgehog-4-episode-i,Sonic the Hedgehog 4: Episode I,,wamwoowam.co.uk,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-19T10:17:48Z
 ultimate-catalog:sonic-worlds-next,sonic-worlds-next,Sonic Worlds Next,,grubbyplaya.github.io,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:sonic2-community-cut-webport,sonic-the-hedgehog-2,Sonic2 Community Cut WebPort,,,none,burnedpopcorn,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:sonic3air-webport,sonic-3-a-i-r,sonic3air webport,,,none,burnedpopcorn,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -974,6 +977,7 @@ ultimate-catalog:super-monkey-ball,super-monkey-ball,Super Monkey Ball,,monkeyba
 ultimate-catalog:super-monkey-ball-jr-supermonkeyballjr-recomp,super-monkey-ball-jr,Super Monkey Ball Jr. (supermonkeyballjr-recomp),supermonkeyballjr-recomp,,none,gusdslara,,2026-11-25T14:55:22Z,added,true,,,
 ultimate-catalog:super-monkey-ball-monkey-ball-rs,super-monkey-ball,Super Monkey Ball (monkey-ball-rs),monkey-ball-rs,,none,rmesek,,2026-12-01T23:08:27Z,added,true,,,
 ultimate-catalog:super-smash-bros-melee-melee-pc,super-smash-bros-melee,Super Smash Bros. Melee (melee-pc),melee-pc,,none,999sian,,2026-11-11T21:15:16Z,baseline,true,,,
+ultimate-catalog:super-smash-bros-melee-smash-browser-local-build,super-smash-bros-melee,"Super Smash Bros. Melee (Smash Browser, local build)","Smash Browser, local build",,none,AdamGoodApp,,2026-12-19T10:17:47Z,added,true,,,
 ultimate-catalog:super-smash-bros-n64hub-recomp,super-smash-bros,Super Smash Bros. (n64hub recomp),n64hub recomp,,none,n64hub,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:super-smash-bros-smash-fun,super-smash-bros,Super Smash Bros. (smash.fun),smash.fun,smash.fun,own,turtlesoupy,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:super-smash-bros-ultimate-ssbu-port-web,super-smash-bros-ultimate,Super Smash Bros. Ultimate (SSBU-port-web),SSBU-port-web,,none,longurara,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -1008,6 +1012,7 @@ ultimate-catalog:the-elder-scrolls-adventures-redguard-cyrus,the-elder-scrolls-a
 ultimate-catalog:the-elder-scrolls-iii-morrowind-openmw,the-elder-scrolls-3-morrowind,The Elder Scrolls III: Morrowind (OpenMW),OpenMW,morrowind.virtastic.app,own,Virtastic,,2026-11-11T21:15:16Z,baseline,false,2026-12-01T23:08:27Z,,
 ultimate-catalog:the-elder-scrolls-iii-morrowind-opentes3,the-elder-scrolls-3-morrowind,The Elder Scrolls III: Morrowind (OpenTES3),OpenTES3,play.opentes3.com,own,Virtastic,,2026-12-01T23:08:27Z,added,true,,online,2026-12-01T23:08:28Z
 ultimate-catalog:the-house-of-the-dead-pc-1998-recomp-web,the-house-of-the-dead,"The House of the Dead (PC 1998, recomp web)","PC 1998, recomp web",,none,un4ckn0wl3z,,2026-11-11T21:15:16Z,baseline,true,,,
+ultimate-catalog:the-last-eichhof-rusty-eichhof-local-build,the-last-eichhof,"The Last Eichhof (rusty-eichhof, local build)","rusty-eichhof, local build",,none,alexheidl,,2026-12-19T10:17:47Z,added,true,,,
 ultimate-catalog:the-legend-of-sword-and-fairy-sdlpal,the-legend-of-sword-and-fairy,The Legend of Sword and Fairy (SDLPAL),SDLPAL,,none,sdlpal,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:the-legend-of-sword-and-fairy-type-pal,the-legend-of-sword-and-fairy,The Legend of Sword and Fairy (type-pal),type-pal,,none,IllegalCreed,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:the-legend-of-zelda-a-link-to-the-past,the-legend-of-zelda-a-link-to-the-past,The Legend of Zelda - A Link to the Past,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
