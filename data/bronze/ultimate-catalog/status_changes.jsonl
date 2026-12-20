@@ -605,3 +605,8 @@
 {"source": "ultimate-catalog", "at": "2026-12-18T10:47:24Z", "key": "ultrakill~2", "from": "unverified", "to": "unstable", "reason": "server_error", "http_status": 530}
 {"source": "ultimate-catalog", "at": "2026-12-19T10:17:48Z", "key": "seven-kingdoms-ancient-adversaries-7kaa-web", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
 {"source": "ultimate-catalog", "at": "2026-12-19T10:17:48Z", "key": "sonic-the-hedgehog-4-episode-i", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-20T10:24:28Z", "key": "metal-gear-solid-shadow-moses-web", "from": "offline", "to": "unlisted", "reason": null, "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-20T10:24:28Z", "key": "3d-pinball-for-windows-space-cadet", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
+{"source": "ultimate-catalog", "at": "2026-12-20T10:24:28Z", "key": "seven-kingdoms-ancient-adversaries-7kaa-web", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-20T10:24:28Z", "key": "sonic-the-hedgehog-4-episode-i", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-20T10:24:28Z", "key": "ultrakill~2", "from": "unstable", "to": "unverified", "reason": "bot_blocked", "http_status": 200}

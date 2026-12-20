@@ -82,7 +82,7 @@ ultimate-catalog,lobotomy-corporation,Lobotomy Corporation,wasm.rip,2026-11-13T1
 ultimate-catalog,madden-nfl-08,Madden NFL 08,maddennfl08.online,2026-12-01T23:08:28Z,observed,,,,false
 ultimate-catalog,marvel-vs-capcom-2,Marvel vs. Capcom 2,marvelvscapcom2.online,2026-12-01T23:08:28Z,observed,,,,false
 ultimate-catalog,medabots-ax,Medabots AX,medabots-ax.meme.ar,2026-11-30T16:10:21Z,observed,2026-12-01T23:08:28Z,recovered,31.0,false
-ultimate-catalog,metal-gear-solid-shadow-moses-web,Metal Gear Solid (Shadow Moses Web),mgs.ravenlight.net,2026-12-16T00:44:06Z,observed,,,,false
+ultimate-catalog,metal-gear-solid-shadow-moses-web,Metal Gear Solid (Shadow Moses Web),mgs.ravenlight.net,2026-12-16T00:44:06Z,observed,2026-12-20T10:24:28Z,removed,105.7,false
 ultimate-catalog,milkman-karlson,Milkman Karlson,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
 ultimate-catalog,minesweeper-plus,Minesweeper Plus,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
 ultimate-catalog,miside-2,MiSide (2),wasm.rip,2026-11-13T12:36:43Z,observed,2026-11-16T13:07:51Z,recovered,72.5,true
