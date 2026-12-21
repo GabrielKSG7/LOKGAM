@@ -610,3 +610,6 @@
 {"source": "ultimate-catalog", "at": "2026-12-20T10:24:28Z", "key": "seven-kingdoms-ancient-adversaries-7kaa-web", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-20T10:24:28Z", "key": "sonic-the-hedgehog-4-episode-i", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-20T10:24:28Z", "key": "ultrakill~2", "from": "unstable", "to": "unverified", "reason": "bot_blocked", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-21T12:19:27Z", "key": "3d-pinball-for-windows-space-cadet", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-21T12:19:27Z", "key": "hollow-knight-dezm0n-web-port", "from": "offline", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
+{"source": "ultimate-catalog", "at": "2026-12-21T12:19:27Z", "key": "seven-kingdoms-ancient-adversaries-7kaa-web", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 429}

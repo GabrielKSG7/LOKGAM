@@ -30,5 +30,6 @@
 {"added": 11, "baseline": false, "changed": 0, "entries": 1166, "removed": 0, "run_at": "2026-12-16T15:37:44Z", "source": "ultimate-catalog"},
 {"added": 9, "baseline": false, "changed": 0, "entries": 1175, "removed": 0, "run_at": "2026-12-18T10:47:23Z", "source": "ultimate-catalog"},
 {"added": 5, "baseline": false, "changed": 0, "entries": 1180, "removed": 0, "run_at": "2026-12-19T10:17:47Z", "source": "ultimate-catalog"},
-{"added": 5, "baseline": false, "changed": 1, "entries": 1185, "removed": 0, "run_at": "2026-12-20T10:24:27Z", "source": "ultimate-catalog"}
+{"added": 5, "baseline": false, "changed": 1, "entries": 1185, "removed": 0, "run_at": "2026-12-20T10:24:27Z", "source": "ultimate-catalog"},
+{"added": 7, "baseline": false, "changed": 0, "entries": 1192, "removed": 0, "run_at": "2026-12-21T12:19:27Z", "source": "ultimate-catalog"}
 ]

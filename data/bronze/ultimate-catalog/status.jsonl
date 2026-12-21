@@ -1,7 +1,7 @@
 {"key": "1994-a10924", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "20-minutes-till-dawn", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
 {"key": "3", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
-{"key": "3d-pinball-for-windows-space-cadet", "state": "unverified", "reason": "bot_blocked", "http_status": 429, "since": "2026-12-20T10:24:28Z"}
+{"key": "3d-pinball-for-windows-space-cadet", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-21T12:19:27Z"}
 {"key": "4th-fury", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "a-bite-at-freddy-s", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
 {"key": "a-difficult-game-about-climbing", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
@@ -271,6 +271,7 @@
 {"key": "halo-combat-evolved-combat-lab", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "halo-combat-evolved-mobile", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "halo-combat-evolved-opence", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "happy-bird-2-4-1-webassembly-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-21T12:19:27Z"}
 {"key": "happy-room", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "happy-sheepies", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "hard-truck-hard-truck-2-1-2-279b24", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -286,7 +287,7 @@
 {"key": "hexen-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
 {"key": "hexen-ii-hexenwail", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "hollow-knight", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
-{"key": "hollow-knight-dezm0n-web-port", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
+{"key": "hollow-knight-dezm0n-web-port", "state": "unverified", "reason": "bot_blocked", "http_status": 429, "since": "2026-12-21T12:19:27Z"}
 {"key": "hollow-knight-silksong", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "hollow-knight-silksong-30nnguyen-web-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
 {"key": "homeworld", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -323,7 +324,7 @@
 {"key": "kino-der-toten-theeagler1234-mirror", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "kirby-soft-wet", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "kirby-the-amazing-mirror-katam-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "koi-flixel", "state": "offline", "reason": "dns_error", "http_status": null, "since": "2026-11-12T01:29:08Z"}
+{"key": "koi-flixel", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "konung-bd7885", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-17T11:15:07Z"}
 {"key": "la-madriguera-lazy-bear-game", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "lacey-s-flash-games", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
@@ -437,6 +438,7 @@
 {"key": "plants-vs-zombies", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "plants-vs-zombies-goty-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "plunder-pillage", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
+{"key": "pokemon-channel-pkmnchannelrecomp-requires-disc-image", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-21T12:19:27Z"}
 {"key": "pokemon-mystery-dungeon-web-mystery-dungeon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-17T11:15:07Z"}
 {"key": "portal", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "postal-2-kahnstation", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -482,6 +484,7 @@
 {"key": "return-to-castle-wolfenstein-rtcw-pieter-com", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "return-to-castle-wolfenstein~2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "rimworld", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
+{"key": "road-rash-1996-pc-road-sdl2-rash", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-21T12:19:27Z"}
 {"key": "road-rash-three-js", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "rocks-n-diamonds", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "rollercoaster-tycoon-2-openrct2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -500,7 +503,7 @@
 {"key": "scp-containment-breach-q8j-dev-webgpu-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "sesame-street-elmos-letter-adventure-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "sesame-street-elmos-number-journey-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
-{"key": "seven-kingdoms-ancient-adversaries-7kaa-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-20T10:24:28Z"}
+{"key": "seven-kingdoms-ancient-adversaries-7kaa-web", "state": "unverified", "reason": "bot_blocked", "http_status": 429, "since": "2026-12-21T12:19:27Z"}
 {"key": "shadow-warrior", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "shadow-warrior-twin-dragon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "shadow-warrior-wanton-destruction", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -662,6 +665,7 @@
 {"key": "witch-s-heart", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "witchaven", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "witchaven-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
+{"key": "with-your-destiny-openwyd-single-player-demo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-21T12:19:27Z"}
 {"key": "wolfenstein-3d-html5-lazarv", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "wolfenstein-3d-tg", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "ww2-gi-platoon-leader", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
