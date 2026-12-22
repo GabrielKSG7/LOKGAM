@@ -51,6 +51,7 @@
 {"key": "beneath-a-steel-sky-scummweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "bergentruck-201x", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "bfdia-5b-html5b", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-20T10:24:28Z"}
+{"key": "bfdia-5b-smoothbook-fork", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-22T12:04:32Z"}
 {"key": "blast-corps-dozerencore", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "bloodmoney", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "boil-noodles-at-night", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
@@ -287,7 +288,7 @@
 {"key": "hexen-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
 {"key": "hexen-ii-hexenwail", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "hollow-knight", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
-{"key": "hollow-knight-dezm0n-web-port", "state": "unverified", "reason": "bot_blocked", "http_status": 429, "since": "2026-12-21T12:19:27Z"}
+{"key": "hollow-knight-dezm0n-web-port", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-12-22T12:04:32Z"}
 {"key": "hollow-knight-silksong", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "hollow-knight-silksong-30nnguyen-web-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-11T21:23:58Z"}
 {"key": "homeworld", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -503,7 +504,7 @@
 {"key": "scp-containment-breach-q8j-dev-webgpu-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "sesame-street-elmos-letter-adventure-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "sesame-street-elmos-number-journey-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
-{"key": "seven-kingdoms-ancient-adversaries-7kaa-web", "state": "unverified", "reason": "bot_blocked", "http_status": 429, "since": "2026-12-21T12:19:27Z"}
+{"key": "seven-kingdoms-ancient-adversaries-7kaa-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-22T12:04:32Z"}
 {"key": "shadow-warrior", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "shadow-warrior-twin-dragon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "shadow-warrior-wanton-destruction", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -634,7 +635,7 @@
 {"key": "ultima-v-warriors-of-destiny-ultima5", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-18T13:25:45Z"}
 {"key": "ultrakill", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "ultrakill-prelude", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
-{"key": "ultrakill~2", "state": "unverified", "reason": "bot_blocked", "http_status": 200, "since": "2026-12-20T10:24:28Z"}
+{"key": "ultrakill~2", "state": "unstable", "reason": "server_error", "http_status": 530, "since": "2026-12-22T12:04:32Z"}
 {"key": "ultrapool", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "undertale", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "undertale-yellow", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}

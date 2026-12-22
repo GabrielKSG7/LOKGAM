@@ -613,3 +613,6 @@
 {"source": "ultimate-catalog", "at": "2026-12-21T12:19:27Z", "key": "3d-pinball-for-windows-space-cadet", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-21T12:19:27Z", "key": "hollow-knight-dezm0n-web-port", "from": "offline", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
 {"source": "ultimate-catalog", "at": "2026-12-21T12:19:27Z", "key": "seven-kingdoms-ancient-adversaries-7kaa-web", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 429}
+{"source": "ultimate-catalog", "at": "2026-12-22T12:04:32Z", "key": "hollow-knight-dezm0n-web-port", "from": "unverified", "to": "offline", "reason": "not_found", "http_status": 404}
+{"source": "ultimate-catalog", "at": "2026-12-22T12:04:32Z", "key": "seven-kingdoms-ancient-adversaries-7kaa-web", "from": "unverified", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-22T12:04:32Z", "key": "ultrakill~2", "from": "unverified", "to": "unstable", "reason": "server_error", "http_status": 530}
