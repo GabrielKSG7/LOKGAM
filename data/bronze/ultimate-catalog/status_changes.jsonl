@@ -718,3 +718,9 @@
 {"source": "ultimate-catalog", "at": "2026-12-24T11:56:16Z", "key": "flying-gorilla-3d", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-24T11:56:16Z", "key": "postal-2-kahnstation", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-25T11:47:42Z", "key": "postal-2-kahnstation", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-26T11:15:59Z", "key": "ballerburg-sdl", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-26T11:15:59Z", "key": "call-of-mini-dino-hunter-revival", "from": "online", "to": "unstable", "reason": "connection_error", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-26T11:15:59Z", "key": "command-conquer-red-alert-2", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-26T11:15:59Z", "key": "overboard-shipwreckers-recoverboard-requires-game-files", "from": "online", "to": "unstable", "reason": "connection_error", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-26T11:15:59Z", "key": "rocks-n-diamonds", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-26T11:15:59Z", "key": "tsukihime-tsukiweb", "from": "online", "to": "unstable", "reason": "server_error", "http_status": 503}
