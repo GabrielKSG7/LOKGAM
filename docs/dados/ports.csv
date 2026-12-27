@@ -46,7 +46,7 @@ ultimate-catalog:arthur-s-nightmare,arthurs-nightmare,Arthur's Nightmare,,gn-mat
 ultimate-catalog:arx-fatalis-arxwasm-demo,arx-fatalis,Arx Fatalis (Arxwasm Demo),Arxwasm Demo,wasm.continuation-labs.com,own,,arx-fatalis-arxwasm,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:arx-fatalis-rgc-zone,arx-fatalis,Arx Fatalis (rgc.zone),rgc.zone,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
 ultimate-catalog:ashes-cricket-2009,ashes-cricket-2009,Ashes Cricket 2009,,games.mickykharbanda.com,own,mickykharbanda,,2026-12-05T13:44:28Z,added,true,,online,2026-12-05T13:44:29Z
-ultimate-catalog:assetto-corsa-rustyac,assetto-corsa,Assetto Corsa (rustyAC),rustyAC,rustyac.com,own,thesupersupersigma,,2026-12-09T18:24:23Z,added,true,,online,2026-12-09T18:24:24Z
+ultimate-catalog:assetto-corsa-rustyac,assetto-corsa,Assetto Corsa (rustyAC),rustyAC,rustyac.com,own,thesupersupersigma,,2026-12-09T18:24:23Z,added,true,,unstable,2026-12-27T11:26:09Z
 ultimate-catalog:astral-siege,astral-siege,Astral Siege,,cel23010997.github.io,shared,Cel23010997,,2026-11-23T15:20:49Z,added,true,,online,2026-11-23T15:20:50Z
 ultimate-catalog:astromenace,astromenace,AstroMenace,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:astrorock-rust-webassembly-port,astrorock,AstroRock (Rust/WebAssembly port),Rust/WebAssembly port,larsbrubaker.github.io,shared,larsbrubaker,,2026-12-18T10:47:23Z,added,true,,online,2026-12-18T10:47:24Z
@@ -67,7 +67,7 @@ ultimate-catalog:baldi-s-basics-birthday-bash,baldis-basics-birthday-bash,Baldi'
 ultimate-catalog:baldi-s-basics-classic-remastered,baldis-basics-classic-remastered,Baldi's Basics Classic Remastered,,gn-math.github.io,shared,genizy,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:baldi-s-basics-minus-3,baldis-basics-minus-3,Baldi's Basics: Minus 3,,,none,aukak,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:baldi-s-basics-plus,baldis-basics-plus,Baldi's Basics Plus,,gn-math.github.io,shared,genizy,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
-ultimate-catalog:ballerburg-sdl,ballerburg-sdl,Ballerburg SDL,,baller.tuxfamily.org,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-26T11:15:59Z
+ultimate-catalog:ballerburg-sdl,ballerburg-sdl,Ballerburg SDL,,baller.tuxfamily.org,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-27T11:26:09Z
 ultimate-catalog:banished-unbanished,banished,Banished (unbanished),unbanished,,none,tanepiper,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:barbie-paardrijclub-nostalgiarealm,barbie-paardrijclub,Barbie Paardrijclub (NostalgiaRealm),NostalgiaRealm,games.nostalgiarealm.com,own,NostalgiaRealm,,2026-12-16T15:37:44Z,added,true,,online,2026-12-16T15:37:44Z
 ultimate-catalog:barnyard-barnyardweb,barnyard,Barnyard (BarnyardWeb),BarnyardWeb,,none,TaronJar,,2026-12-01T23:08:27Z,added,true,,,
@@ -140,7 +140,7 @@ ultimate-catalog:call-of-duty-black-ops-zombies,call-of-duty-black-ops-zombies,C
 ultimate-catalog:call-of-duty-black-ops-zombies-2,call-of-duty-black-ops-zombies,Call of Duty: Black Ops Zombies (2),,vel.gg,own,AllanLotta,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:call-of-duty-modern-warfare-2,call-of-duty-modern-warfare-2,Call of Duty: Modern Warfare 2,,ovz-game-production.up.railway.app,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:call-of-duty-web-collection,call-of-duty-web-collection,Call of Duty Web Collection,,cod-webports.pages.dev,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
-ultimate-catalog:call-of-mini-dino-hunter-revival,call-of-mini-dino-hunter,Call of Mini: Dino Hunter (Revival),Revival,comdh.krig.games,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-26T11:15:59Z
+ultimate-catalog:call-of-mini-dino-hunter-revival,call-of-mini-dino-hunter,Call of Mini: Dino Hunter (Revival),Revival,comdh.krig.games,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-27T11:26:09Z
 ultimate-catalog:candy-crisis,candy-crisis,Candy Crisis,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:capuchin,capuchin,Capuchin,,,none,aukak,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:carmageddon,carmageddon,Carmageddon,,rgc.zone,own,Carter54git,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
@@ -183,7 +183,7 @@ ultimate-catalog:command-conquer,command-and-conquer,Command & Conquer,,,none,mi
 ultimate-catalog:command-conquer-generals-wasm-com-br,command-and-conquer-generals,Command & Conquer: Generals (wasm.com.br),wasm.com.br,generals.wasm.com.br,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:command-conquer-generals-zero-hour,command-and-conquer-generals-zero-hour,Command & Conquer: Generals Zero Hour,,generals.wasm.ltd,own,origami-ltd,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:command-conquer-generals-zero-hour-generalsx-for-web,command-and-conquer-generals-zero-hour,Command & Conquer: Generals - Zero Hour (GeneralsX for Web),GeneralsX for Web,generals.fadilabib.com,own,fadi-labib,,2026-12-13T19:29:43Z,added,true,,online,2026-12-13T19:29:43Z
-ultimate-catalog:command-conquer-red-alert-2,command-and-conquer-red-alert-2,Command & Conquer: Red Alert 2,,chronodivide.com,own,,red-alert-2-chrono-divide,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-12-26T11:15:59Z
+ultimate-catalog:command-conquer-red-alert-2,command-and-conquer-red-alert-2,Command & Conquer: Red Alert 2,,chronodivide.com,own,,red-alert-2-chrono-divide,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-27T11:26:09Z
 ultimate-catalog:command-conquer-renegade-open-commando,command-and-conquer-renegade,Command & Conquer: Renegade (Open Commando),Open Commando,open-commando.netanelgilad.workers.dev,shared,netanelgilad,renegade-open-commando,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:command-conquer-yuri-s-revenge-glasnost-local-build,command-and-conquer-yuris-revenge,"Command & Conquer: Yuri's Revenge (Glasnost, local build)","Glasnost, local build",,none,egeozcan,,2026-12-21T12:19:27Z,added,true,,,
 ultimate-catalog:commander-keen,commander-keen,Commander Keen,,jamesfmackenzie.com,own,jamesfmackenzie,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
@@ -472,7 +472,7 @@ ultimate-catalog:happy-room,happy-room,Happy Room,,wasm.rip,own,degloved-net,,20
 ultimate-catalog:happy-sheepies,happy-sheepies,Happy Sheepies,,gn-math.github.io,shared,genizy,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
 ultimate-catalog:happy-wheels,happy-wheels,Happy Wheels,,,none,Nawsif,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:hard-truck-hard-truck-2-1-2-279b24,hard-truck-hard-truck-2,Hard Truck / Hard Truck 2 (Дальнобойщики 1 и 2),Дальнобойщики 1 и 2,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
-ultimate-catalog:harry-potter-and-the-chamber-of-secrets,harry-potter-and-the-chamber-of-secrets,Harry Potter and the Chamber of Secrets,,hp2.mihaimateias.com,own,cefege,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-11-23T15:20:50Z
+ultimate-catalog:harry-potter-and-the-chamber-of-secrets,harry-potter-and-the-chamber-of-secrets,Harry Potter and the Chamber of Secrets,,hp2.mihaimateias.com,own,cefege,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-27T11:26:09Z
 ultimate-catalog:harry-potter-and-the-sorcerer-s-stone-pc-browser-port-requires-disc-image,harry-potter-and-the-sorcerers-stone,"Harry Potter and the Sorcerer's Stone (PC browser port, requires disc image)","PC browser port, requires disc image",baestheorem.github.io,shared,BaesTheorem,,2026-12-24T11:56:13Z,added,true,,online,2026-12-24T11:56:16Z
 ultimate-catalog:haxima,haxima,Haxima,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:hayai,hayai,HAYAI,,,none,degloved-net,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -725,7 +725,7 @@ ultimate-catalog:openfodder,openfodder,OpenFodder,,,none,OpenFodder,,2026-11-11T
 ultimate-catalog:openttd,openttd,OpenTTD,,openttdonline.com,own,OpenTTD,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:openttd-openttd-online,openttd,OpenTTD (OpenTTD Online),OpenTTD Online,,none,swords02,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:opentyrian,opentyrian,OpenTyrian,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:overboard-shipwreckers-recoverboard-requires-game-files,overboard-shipwreckers,"Overboard! / Shipwreckers! (RecOverboard!, requires game files)","RecOverboard!, requires game files",recoverboard.pebkac.me,own,,,2026-12-08T15:54:23Z,added,true,,unstable,2026-12-26T11:15:59Z
+ultimate-catalog:overboard-shipwreckers-recoverboard-requires-game-files,overboard-shipwreckers,"Overboard! / Shipwreckers! (RecOverboard!, requires game files)","RecOverboard!, requires game files",recoverboard.pebkac.me,own,,,2026-12-08T15:54:23Z,added,true,,online,2026-12-27T11:26:09Z
 ultimate-catalog:overburden,overburden,Overburden,,gn-math.dev,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
 ultimate-catalog:oxyd-re-oxyd-requires-game-data,oxyd,"Oxyd (re-oxyd, requires game data)","re-oxyd, requires game data",decompile.tools,own,VorticonCmdr,,2026-12-10T20:11:32Z,added,true,,online,2026-12-10T20:11:33Z
 ultimate-catalog:pacman,pacman,Pacman,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
@@ -773,10 +773,10 @@ ultimate-catalog:pokemon-mystery-dungeon-web-mystery-dungeon,pokemon-mystery-dun
 ultimate-catalog:pokemon-platinum-open-sinnoh,pokemon-platinum,Pokémon Platinum (open-sinnoh),open-sinnoh,,none,DennisSnijder,,2026-11-14T11:44:39Z,added,true,,,
 ultimate-catalog:pokemon-snap-pokemonsnap-web,pokemon-snap,Pokémon Snap (pokemonsnap-web),pokemonsnap-web,,none,Sorikairox,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:pokemon-yellow-pokemon-yellow-typescript,pokemon-yellow,Pokémon Yellow (pokemon-yellow-typescript),pokemon-yellow-typescript,,none,gididaf,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:portal,portal,Portal,,yikes.pw,own,weliveinhell,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
+ultimate-catalog:portal,portal,Portal,,yikes.pw,own,weliveinhell,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-27T11:26:09Z
 ultimate-catalog:portal~2,portal,Portal,,,none,AlexBoops,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:postal,postal,POSTAL,,,none,leahanderson1,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:postal-2-kahnstation,postal-2,POSTAL 2 (KahnStation),KahnStation,kahn.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-25T11:47:42Z
+ultimate-catalog:postal-2-kahnstation,postal-2,POSTAL 2 (KahnStation),KahnStation,kahn.lol,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-27T11:26:09Z
 ultimate-catalog:potion-craft-alchemist-simulator,potion-craft-alchemist-simulator,Potion Craft: Alchemist Simulator,,,none,GrassPorts,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:poudre-trail,poudre-trail,Poudre Trail,,waywardtech.github.io,shared,waywardtech,,2026-12-08T15:54:23Z,added,true,,online,2026-12-08T15:54:24Z
 ultimate-catalog:power-hover,power-hover,Power Hover,,gn-math.dev,own,web-ports,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-03T04:18:06Z
@@ -851,7 +851,7 @@ ultimate-catalog:rise-of-the-triad,rise-of-the-triad,Rise of the Triad,,,none,mi
 ultimate-catalog:road-rash-1996-pc-road-sdl2-rash,road-rash,"Road Rash (1996 PC, road-sdl2-rash)","1996 PC, road-sdl2-rash",speedydevil007.github.io,shared,speedydevil007,,2026-12-21T12:19:27Z,added,true,,online,2026-12-21T12:19:27Z
 ultimate-catalog:road-rash-three-js,road-rash,Road Rash (Three.js),Three.js,roadrash.pages.dev,shared,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:rockbot,rockbot,Rockbot,,,none,midzer,,2026-11-11T21:15:16Z,baseline,true,,,
-ultimate-catalog:rocks-n-diamonds,rocksndiamonds,Rocks'n'Diamonds,,artsoft.org,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-26T11:15:59Z
+ultimate-catalog:rocks-n-diamonds,rocksndiamonds,Rocks'n'Diamonds,,artsoft.org,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-27T11:26:09Z
 ultimate-catalog:rollercoaster-tycoon-2-openrct2,rollercoaster-tycoon-2,RollerCoaster Tycoon 2 (OpenRCT2),OpenRCT2,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
 ultimate-catalog:rolling-rob,rolling-rob,Rolling Rob,,advies-ruit.github.io,shared,advies-ruit,,2026-12-01T23:08:27Z,added,true,,online,2026-12-01T23:08:28Z
 ultimate-catalog:rolling-sky-web-port,rolling-sky,Rolling Sky (web port),web port,rollingsky.3kh0.net,own,3kh0,,2026-11-11T21:15:16Z,baseline,true,,unverified,2026-11-30T16:10:21Z
@@ -1100,7 +1100,7 @@ ultimate-catalog:trees-hate-you,trees-hate-you,Trees Hate You,,,none,thirstygith
 ultimate-catalog:tremulous,tremulous,Tremulous,,webnova360.com,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-10T20:11:33Z
 ultimate-catalog:trizon,trizon,TriZon,,,none,degloved-net,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:trombone-champ,trombone-champ,Trombone Champ,,wasm.rip,own,degloved-net,,2026-11-11T21:15:16Z,baseline,true,,offline,2026-11-12T01:29:08Z
-ultimate-catalog:tsukihime-tsukiweb,tsukihime,Tsukihime (TsukiWeb),TsukiWeb,tsukiweb.holofield.fr,own,,,2026-11-11T21:15:16Z,baseline,true,,unstable,2026-12-26T11:15:59Z
+ultimate-catalog:tsukihime-tsukiweb,tsukihime,Tsukihime (TsukiWeb),TsukiWeb,tsukiweb.holofield.fr,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-27T11:26:09Z
 ultimate-catalog:turok-2-seeds-of-evil-turok-2-recomp,turok-2-seeds-of-evil,Turok 2: Seeds of Evil (turok-2-recomp),turok-2-recomp,,none,n64hub,,2026-11-14T11:44:39Z,added,true,,,
 ultimate-catalog:turok-3-shadow-of-oblivion-turok-3-recomp,turok-3-shadow-of-oblivion,Turok 3: Shadow of Oblivion (turok-3-recomp),turok-3-recomp,,none,n64hub,,2026-11-14T11:44:39Z,added,true,,,
 ultimate-catalog:turok-dinosaur-hunter-turok-recomp,turok-dinosaur-hunter,Turok: Dinosaur Hunter (turok-recomp),turok-recomp,,none,n64hub,,2026-11-14T11:44:39Z,added,true,,,
@@ -1171,7 +1171,7 @@ ultimate-catalog:wolfenstein-3d,wolfenstein-3d,Wolfenstein 3D,,,none,midzer,,202
 ultimate-catalog:wolfenstein-3d-html5-lazarv,wolfenstein-3d,"Wolfenstein 3D (HTML5, lazarv)","HTML5, lazarv",wolf3d.wadcmd.com,own,lazarv,,2026-11-11T21:15:16Z,baseline,true,,online,2026-11-12T01:29:08Z
 ultimate-catalog:wolfenstein-3d-iron-wolf,wolfenstein-3d,Wolfenstein 3D (Iron Wolf),Iron Wolf,,none,Ragnaroek,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:wolfenstein-3d-tg,wolfenstein-3d,Wolfenstein 3D TG,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z
-ultimate-catalog:wonderful-world-of-eamon-the-eamon-remastered,wonderful-world-of-eamon-the,"Wonderful World of Eamon, The (Eamon Remastered)",Eamon Remastered,eamon-remastered.com,own,kdechant,,2026-12-26T11:15:59Z,added,true,,online,2026-12-26T11:15:59Z
+ultimate-catalog:wonderful-world-of-eamon-the-eamon-remastered,wonderful-world-of-eamon-the,"Wonderful World of Eamon, The (Eamon Remastered)",Eamon Remastered,eamon-remastered.com,own,kdechant,,2026-12-26T11:15:59Z,added,true,,unstable,2026-12-27T11:26:09Z
 ultimate-catalog:world-of-warcraft-wowser,world-of-warcraft,World of Warcraft (wowser),wowser,,none,wowserhq,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:worldbox,worldbox,Worldbox,,,none,Shindo957-Official,,2026-11-11T21:15:16Z,baseline,true,,,
 ultimate-catalog:ww2-gi-platoon-leader,ww2-gi-platoon-leader,WW2 GI: Platoon Leader,,rgc.zone,own,,,2026-11-11T21:15:16Z,baseline,true,,online,2026-12-16T00:44:06Z

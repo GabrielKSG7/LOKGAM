@@ -4,7 +4,7 @@
   "title": "LOKGAM: observatório dos ports de jogos de console para navegador",
   "description": "Ports de jogos que rodam no navegador: o que os catálogos públicos listam, se cada versão continua no ar, fichas curadas sobre o que cada port distribui e quanto tempo os ports duram. Atualizado pelos robôs do projeto.",
   "homepage": "https://gabrielksg7.github.io/LOKGAM/",
-  "updated": "2026-12-26T11:15:59Z",
+  "updated": "2026-12-27T11:26:09Z",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -98,7 +98,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "rows": 1206,
-      "bytes": 196420,
+      "bytes": 196408,
       "schema": {
         "fields": [
           {
@@ -403,8 +403,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 46,
-      "bytes": 2916,
+      "rows": 47,
+      "bytes": 2978,
       "schema": {
         "fields": [
           {
@@ -470,8 +470,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 44,
-      "bytes": 1544,
+      "rows": 45,
+      "bytes": 1579,
       "schema": {
         "fields": [
           {
@@ -531,8 +531,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "rows": 89,
-      "bytes": 2432,
+      "rows": 91,
+      "bytes": 2517,
       "schema": {
         "fields": [
           {
