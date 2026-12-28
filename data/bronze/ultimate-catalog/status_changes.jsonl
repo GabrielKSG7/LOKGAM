@@ -735,3 +735,8 @@
 {"source": "ultimate-catalog", "at": "2026-12-27T11:26:09Z", "key": "rocks-n-diamonds", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-27T11:26:09Z", "key": "tsukihime-tsukiweb", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-27T11:26:09Z", "key": "wonderful-world-of-eamon-the-eamon-remastered", "from": "online", "to": "unstable", "reason": "server_error", "http_status": 500}
+{"source": "ultimate-catalog", "at": "2026-12-28T13:40:57Z", "key": "assetto-corsa-rustyac", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-28T13:40:57Z", "key": "dink-smallwood-gnu-freedink-on-playchive", "from": "online", "to": "unstable", "reason": "connection_error", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-28T13:40:57Z", "key": "postal-2-kahnstation", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-28T13:40:57Z", "key": "silent-hill-origins", "from": "online", "to": "offline", "reason": "dns_error", "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-28T13:40:57Z", "key": "wonderful-world-of-eamon-the-eamon-remastered", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}

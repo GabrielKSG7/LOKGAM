@@ -24,7 +24,7 @@
 {"key": "arx-fatalis-arxwasm-demo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "arx-fatalis-rgc-zone", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "ashes-cricket-2009", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
-{"key": "assetto-corsa-rustyac", "state": "unstable", "reason": "server_error", "http_status": 530, "since": "2026-12-27T11:26:09Z"}
+{"key": "assetto-corsa-rustyac", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "astral-siege", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
 {"key": "astrorock-rust-webassembly-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "atlantis-the-lost-tales", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -145,7 +145,7 @@
 {"key": "dice-a-million", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "diddy-kong-racing-golden-balloon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "diggerweb-ue5-diggerdemo-browser-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-25T11:47:42Z"}
-{"key": "dink-smallwood-gnu-freedink-on-playchive", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-06T13:55:55Z"}
+{"key": "dink-smallwood-gnu-freedink-on-playchive", "state": "unstable", "reason": "connection_error", "http_status": null, "since": "2026-12-28T13:40:57Z"}
 {"key": "do-not-take-this-cat-home", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "dokdo-restoration", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "doki-doki-literature-club-plus", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -163,6 +163,7 @@
 {"key": "doom-webdoom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "dos-zone", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
 {"key": "downhill-domination", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
+{"key": "dr-kawashima-s-brain-training-requires-european-ds-rom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "dragon-ball-z-budokai-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "dragon-ball-z-budokai-3", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "dragon-ball-z-budokai-tenkaichi-2", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
@@ -188,6 +189,7 @@
 {"key": "endoparasitic-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "extreme-tux-racer-iceline", "state": "unstable", "reason": "other_http", "http_status": 402, "since": "2026-12-11T21:23:58Z"}
 {"key": "f1-race-mtk", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
+{"key": "fableflight", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "fallout", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "fallout-2-f2-touch-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "fallout-nevada-sonora", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -227,6 +229,8 @@
 {"key": "five-nights-at-freddy-s-world-refreshed", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "five-nights-at-frickbear-s-3", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "five-nights-at-last-breath", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
+{"key": "five-nights-at-treasure-island-v1-2-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
+{"key": "flare-empyrean-campaign", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "flatout-2-derby", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "flatout-2-dezm0n-web-port", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-12-18T10:47:24Z"}
 {"key": "flight-of-the-amazon-queen-scummweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -340,6 +344,7 @@
 {"key": "la-madriguera-lazy-bear-game", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "lacey-s-flash-games", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "legend-of-legaia", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "legend-of-zelda-breath-of-the-wild-the-requires-wii-u-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "lego-island", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "lego-racers", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "lego-star-wars-the-video-game", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-13T12:36:43Z"}
@@ -357,6 +362,7 @@
 {"key": "lugaru", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "luigi-s-picture-poker", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "lumentera-rust-wasm-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-09T18:24:24Z"}
+{"key": "m-u-g-e-n-wasmugen", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "madden-nfl-08", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "magic-tower-50-floors", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "maisy-s-playhouse", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T13:14:41Z"}
@@ -455,7 +461,7 @@
 {"key": "pokemon-channel-pkmnchannelrecomp-requires-disc-image", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-21T12:19:27Z"}
 {"key": "pokemon-mystery-dungeon-web-mystery-dungeon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-17T11:15:07Z"}
 {"key": "portal", "state": "unstable", "reason": "server_error", "http_status": 502, "since": "2026-12-27T11:26:09Z"}
-{"key": "postal-2-kahnstation", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-27T11:26:09Z"}
+{"key": "postal-2-kahnstation", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-12-28T13:40:57Z"}
 {"key": "poudre-trail", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-08T15:54:24Z"}
 {"key": "power-hover", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "powerslave", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -477,6 +483,7 @@
 {"key": "quake-iii-arena-q3js", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "quake-tg", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "quakeworld", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "quest-dragon-32-1981", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "quest-for-al-qa-eda", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "quest-for-hussein", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "r-e-p-o", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
@@ -511,9 +518,11 @@
 {"key": "s-p-l-i-t", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "s-t-a-l-k-e-r-call-of-pripyat-zonevm", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "saihate-station-95e585", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "same-gnome", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "samokatogeddon-carmageddon-ii-mod", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "scampton-the-great", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "schoolboy-runaway", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
+{"key": "scorched-earth-1-5-rust-webassembly", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "scp-containment-breach", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "scp-containment-breach-q8j-dev-webgpu-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "secret-of-evangelion", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-25T11:47:42Z"}
@@ -527,7 +536,7 @@
 {"key": "shanghai-2-0-macintosh", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-12T20:04:57Z"}
 {"key": "shenmue-i-ii-new-yokosuka", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "shift-at-midnight", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "silent-hill-origins", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "silent-hill-origins", "state": "offline", "reason": "dns_error", "http_status": null, "since": "2026-12-28T13:40:57Z"}
 {"key": "silkroad-online-opensro", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "simcity-micropolisjs", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "simgolf", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -644,6 +653,7 @@
 {"key": "tony-hawk-s-underground-2", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "toonstruck", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "totally-accurate-battle-simulator-tabs", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "touhou-6-the-embodiment-of-scarlet-devil-th06-wasm", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "touhou-8-imperishable-night-th08-rs-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T15:37:44Z"}
 {"key": "touhou-mother", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "tremulous", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-10T20:11:33Z"}
@@ -683,6 +693,7 @@
 {"key": "wheel-of-fortune-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "who-s-your-daddy", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "william-shatner-s-tekwar", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
+{"key": "winwar-ii-3-0", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "wipeout", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "witch-s-heart", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "witchaven", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -690,7 +701,7 @@
 {"key": "with-your-destiny-openwyd-single-player-demo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-21T12:19:27Z"}
 {"key": "wolfenstein-3d-html5-lazarv", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "wolfenstein-3d-tg", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
-{"key": "wonderful-world-of-eamon-the-eamon-remastered", "state": "unstable", "reason": "server_error", "http_status": 500, "since": "2026-12-27T11:26:09Z"}
+{"key": "wonderful-world-of-eamon-the-eamon-remastered", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "ww2-gi-platoon-leader", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "wwe-smackdown-here-comes-the-pain", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "wwe-smackdown-vs-raw", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
