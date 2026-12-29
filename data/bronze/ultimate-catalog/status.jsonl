@@ -7,7 +7,9 @@
 {"key": "a-difficult-game-about-climbing", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "ages-of-conflict", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "alex-builds-his-farm-playmobil", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-12T20:04:57Z"}
+{"key": "alien-breed-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "alley-cat", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "alley-cat-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "amanda-the-adventurer", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "amazing-alex", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-18T10:47:24Z"}
 {"key": "ambidextro", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
@@ -37,6 +39,7 @@
 {"key": "baldi-s-basics-plus", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "ballerburg-sdl", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-27T11:26:09Z"}
 {"key": "barbie-paardrijclub-nostalgiarealm", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T15:37:44Z"}
+{"key": "bas-de-beer-dutch", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "battle-city", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "battle-stadium-d-o-n", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "battletanx-global-assault-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
@@ -145,7 +148,7 @@
 {"key": "dice-a-million", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "diddy-kong-racing-golden-balloon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "diggerweb-ue5-diggerdemo-browser-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-25T11:47:42Z"}
-{"key": "dink-smallwood-gnu-freedink-on-playchive", "state": "unstable", "reason": "connection_error", "http_status": null, "since": "2026-12-28T13:40:57Z"}
+{"key": "dink-smallwood-gnu-freedink-on-playchive", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "do-not-take-this-cat-home", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "dokdo-restoration", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "doki-doki-literature-club-plus", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -171,11 +174,13 @@
 {"key": "drakan-the-ancients-gates-drakan2pc", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-12-07T16:14:23Z"}
 {"key": "drascula-the-vampire-strikes-back-scummweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "duck-life-8", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
+{"key": "ducktales-the-quest-for-gold-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "dude-simulator", "state": "unstable", "reason": "server_error", "http_status": 503, "since": "2026-12-16T15:37:44Z"}
 {"key": "dude-simulator-2", "state": "unstable", "reason": "server_error", "http_status": 503, "since": "2026-12-16T15:37:44Z"}
 {"key": "duke-caribbean-life-s-a-beach", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "duke-it-out-in-d-c", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "duke-nuclear-winter", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
+{"key": "duke-nukem-1991-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "duke-nukem-3d", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "duke-nukem-3d-eduke32-wasm", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "duke-nukem-3d-tg", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -185,6 +190,8 @@
 {"key": "dungeon-master-amiga-3-6-english", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-25T11:47:42Z"}
 {"key": "ea-sports-cricket-07", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "eaglercraft", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
+{"key": "ecstatica-requires-cd-iso", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
+{"key": "een-wonderlijk-avontuur-met-pardoes-de-tovernar-dutch", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "endoparasitic", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "endoparasitic-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "extreme-tux-racer-iceline", "state": "unstable", "reason": "other_http", "http_status": 402, "since": "2026-12-11T21:23:58Z"}
@@ -252,6 +259,7 @@
 {"key": "getting-over-it-with-bennett-foddy", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "god-of-war-chains-of-olympus", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "god-of-war-ghost-of-sparta", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
+{"key": "gods-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "gold-miner-special-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "golden-sun", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "goldeneye-007-goldenweb64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -297,6 +305,7 @@
 {"key": "heretic-hexen", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "heroes-of-might-and-magic-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "heroes-of-might-and-magic-ii-fheroes2-rgc-zone", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
+{"key": "heroes-of-might-and-magic-iii-alterspace-vcmi", "state": "unverified", "reason": "bot_blocked", "http_status": 403, "since": "2026-12-29T13:02:59Z"}
 {"key": "heroes-of-might-and-magic-iv-homm4recomp", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
 {"key": "hexen-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
 {"key": "hexen-ii-hexenwail", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -315,6 +324,7 @@
 {"key": "i-wanna-be-the-guy", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "ima-traveller-sdl2-web-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-14T21:34:43Z"}
 {"key": "in-stars-and-time", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
+{"key": "incredible-machine-2-the-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "inscryption", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "invasiones", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "iron-lung", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -333,6 +343,7 @@
 {"key": "kindergarten-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "kindergarten-3", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "kingdom-hearts-chain-of-memories-replicom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "kingdom-of-saldimor", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "kingdom-rush-flash-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "kino-der-toten", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "kino-der-toten-goofyahhbro69420-mirror", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -346,6 +357,7 @@
 {"key": "legend-of-legaia", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "legend-of-zelda-breath-of-the-wild-the-requires-wii-u-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "lego-island", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "lego-island-2-the-brickster-s-revenge-dutch", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "lego-racers", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "lego-star-wars-the-video-game", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-13T12:36:43Z"}
 {"key": "lemmings-2-the-tribes-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-12T20:04:57Z"}
@@ -364,6 +376,7 @@
 {"key": "lumentera-rust-wasm-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-09T18:24:24Z"}
 {"key": "m-u-g-e-n-wasmugen", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "madden-nfl-08", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
+{"key": "magic-pockets-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "magic-tower-50-floors", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "maisy-s-playhouse", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T13:14:41Z"}
 {"key": "mario-3-risc-os-prototype-demo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-25T11:47:42Z"}
@@ -371,6 +384,7 @@
 {"key": "master-of-defence", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "mechcommander-2-mc2-rust", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "medabots-ax", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
+{"key": "micro-machines-2-turbo-tournament-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "midnight-club-3-dub-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "midnight-club-3-dub-edition-mc3-web-study", "state": "unstable", "reason": "server_error", "http_status": 530, "since": "2026-12-05T13:44:29Z"}
 {"key": "midnight-shift", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -472,8 +486,9 @@
 {"key": "pro-evolution-soccer-2014-psp", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "pro-evolution-soccer-6", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "project-i-g-i-i-m-going-in", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
-{"key": "promises-to-keep", "state": "unstable", "reason": "server_error", "http_status": 530, "since": "2026-11-12T01:29:08Z"}
+{"key": "promises-to-keep", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-12-29T13:02:59Z"}
 {"key": "purble-place-decomp", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "pushover-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "quake", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "quake-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "quake-ii-q2-pieter-com", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -512,6 +527,7 @@
 {"key": "rollercoaster-tycoon-2-openrct2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "rolling-rob", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "rolling-sky-web-port", "state": "unverified", "reason": "bot_blocked", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
+{"key": "ronja-de-roversdochter-dutch", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "rugby-08-mitchivin", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "rugrats-scavenger-hunt-source64", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
 {"key": "runescape-classic", "state": "unstable", "reason": "timeout", "http_status": null, "since": "2026-11-12T01:29:08Z"}
@@ -654,6 +670,7 @@
 {"key": "toonstruck", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "totally-accurate-battle-simulator-tabs", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "touhou-6-the-embodiment-of-scarlet-devil-th06-wasm", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
+{"key": "touhou-7-perfect-cherry-blossom-th07-wasm", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "touhou-8-imperishable-night-th08-rs-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T15:37:44Z"}
 {"key": "touhou-mother", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "tremulous", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-10T20:11:33Z"}
