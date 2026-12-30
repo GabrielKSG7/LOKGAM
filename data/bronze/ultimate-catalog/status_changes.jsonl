@@ -742,3 +742,6 @@
 {"source": "ultimate-catalog", "at": "2026-12-28T13:40:57Z", "key": "wonderful-world-of-eamon-the-eamon-remastered", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-29T13:02:59Z", "key": "dink-smallwood-gnu-freedink-on-playchive", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
 {"source": "ultimate-catalog", "at": "2026-12-29T13:02:59Z", "key": "promises-to-keep", "from": "unstable", "to": "offline", "reason": "not_found", "http_status": 404}
+{"source": "ultimate-catalog", "at": "2026-12-30T12:15:57Z", "key": "call-of-duty-modern-warfare-2", "from": "online", "to": "unlisted", "reason": null, "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-30T12:15:57Z", "key": "hollow-knight-silksong-30nnguyen-web-port", "from": "online", "to": "unlisted", "reason": null, "http_status": null}
+{"source": "ultimate-catalog", "at": "2026-12-30T12:15:57Z", "key": "postal-2-kahnstation", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
