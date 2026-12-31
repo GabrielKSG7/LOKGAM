@@ -46,5 +46,6 @@
 {"added": 0, "added_console": 0, "checked": 706, "console_ports": 218, "day": "2026-12-27", "offline": 104, "ports": 1216, "removed": 0, "run_at": "2026-12-27T11:26:08Z"},
 {"added": 15, "added_console": 0, "checked": 717, "console_ports": 218, "day": "2026-12-28", "offline": 105, "ports": 1231, "removed": 0, "run_at": "2026-12-28T13:40:56Z"},
 {"added": 18, "added_console": 0, "checked": 734, "console_ports": 218, "day": "2026-12-29", "offline": 106, "ports": 1249, "removed": 0, "run_at": "2026-12-29T13:02:59Z"},
-{"added": 0, "added_console": 0, "checked": 747, "console_ports": 218, "day": "2026-12-30", "offline": 106, "ports": 1249, "removed": 0, "run_at": "2026-12-30T12:15:56Z"}
+{"added": 14, "added_console": 0, "checked": 747, "console_ports": 218, "day": "2026-12-30", "offline": 106, "ports": 1263, "removed": 0, "run_at": "2026-12-30T12:15:56Z"},
+{"added": 0, "added_console": 0, "checked": 761, "console_ports": 218, "day": "2026-12-31", "offline": 106, "ports": 1263, "removed": 0, "run_at": "2026-12-31T12:42:29Z"}
 ]

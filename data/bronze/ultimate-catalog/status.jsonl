@@ -103,7 +103,7 @@
 {"key": "command-conquer-generals-wasm-com-br", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "command-conquer-generals-zero-hour", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "command-conquer-generals-zero-hour-generalsx-for-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-13T19:29:43Z"}
-{"key": "command-conquer-red-alert-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-27T11:26:09Z"}
+{"key": "command-conquer-red-alert-2", "state": "unverified", "reason": "bot_blocked", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "command-conquer-renegade-open-commando", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "commander-keen", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "content-warning", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-30T12:15:57Z"}
@@ -134,6 +134,7 @@
 {"key": "cut-the-rope-dx", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "cut-the-rope-h5dx", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "cyberpunk-2077", "state": "unstable", "reason": "other_http", "http_status": 402, "since": "2026-12-10T20:11:33Z"}
+{"key": "cyberpunk-window-cleaner", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "daggerfall-daggerfalljs", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "daytona-usa", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "dead-plate", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
@@ -275,6 +276,7 @@
 {"key": "grand-theft-auto-chinatown-wars-ppsspp-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "grand-theft-auto-iii-online-quenq", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "grand-theft-auto-iii-wasm-rip", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
+{"key": "grand-theft-auto-san-andreas-schoolbros", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "grand-theft-auto-vice-city-quenq", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "grand-theft-auto-vice-city-revc-wasm-ltd", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "granny", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -324,6 +326,7 @@
 {"key": "hotline-miami", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "how-to-fish", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "human-expenditure-program", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
+{"key": "human-fall-flat", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "i-can-t-believe-it-s-not-sonic-1", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-14T11:44:40Z"}
 {"key": "i-wanna-be-the-guy", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "ima-traveller-sdl2-web-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-14T21:34:43Z"}
@@ -371,6 +374,7 @@
 {"key": "lethal-company", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "limbo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
 {"key": "liquidator-3d", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
+{"key": "little-hero-ld30", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "lizards-emscripten-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-19T10:17:48Z"}
 {"key": "lobotomy-corporation", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "look-outside", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -387,8 +391,10 @@
 {"key": "mario-3-risc-os-prototype-demo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-25T11:47:42Z"}
 {"key": "marvel-vs-capcom-2", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "master-of-defence", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "max-payne-2-maxpayne2-net", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "mechcommander-2-mc2-rust", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "medabots-ax", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
+{"key": "melty-blood-act-cadenza-ver-b", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "micro-machines-1994-requires-dos-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-30T12:15:57Z"}
 {"key": "micro-machines-2-turbo-tournament-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-29T13:02:59Z"}
 {"key": "midnight-club-3-dub-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -407,6 +413,8 @@
 {"key": "miside", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "miside-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "mobile-suit-gundam-federation-vs-zeon-dx-re-gvs-fvzdx", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "moe-moe-rush", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
+{"key": "monday-night-monsters", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "monster-hunter-freedom-unite", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "moon-black-ops-zombies-vel-gg", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "moon-zombies", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
@@ -432,6 +440,7 @@
 {"key": "need-for-speed-most-wanted-2005-dezm0n-web-port", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "need-for-speed-most-wanted-2005-nfsmw-online", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "need-for-speed-most-wanted-2005-nfsmw-online-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "need-for-speed-most-wanted-2005-schoolbros", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "need-for-speed-most-wanted-most-wanted-revived", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
 {"key": "need-for-speed-most-wanted-nfsmw-webport", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "need-for-speed-porsche-unleashed-nfs5-reforged", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
@@ -473,6 +482,8 @@
 {"key": "phineas-and-ferb-in-the-transport-inators-of-doooom", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-27T14:19:23Z"}
 {"key": "piffle", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-30T12:15:57Z"}
 {"key": "pikmin", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
+{"key": "pinball-hero-ld31", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
+{"key": "pingouin-shooter-ld29", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "pizza-tower", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "pizza-tower-scoutdigo", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "plague-inc", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -546,6 +557,7 @@
 {"key": "saihate-station-95e585", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "same-gnome", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-28T13:40:57Z"}
 {"key": "samokatogeddon-carmageddon-ii-mod", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
+{"key": "sardoinky", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "scampton-the-great", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "schedule-i", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-30T12:15:57Z"}
 {"key": "schoolboy-runaway", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
@@ -608,6 +620,7 @@
 {"key": "spaceflight-simulator", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "speed-stars", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "speedy-blupi-speedy-eggbert-2-planet-blupi", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "speedy-pups", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "spelunky-classic-hd", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-17T11:15:07Z"}
 {"key": "spider-man-2", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "splatoon-2-splattershot-requires-game-files", "state": "unverified", "reason": "bot_blocked", "http_status": 200, "since": "2026-12-26T11:15:59Z"}
@@ -677,6 +690,7 @@
 {"key": "the-specialists-half-life-mod-specialists-browser", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "the-ur-quan-masters-star-control-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "the-warriors", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
+{"key": "theocracy-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
 {"key": "tomb-raider", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "tony-hawk-s-pro-skater-3", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "tony-hawk-s-underground-2", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}

@@ -745,3 +745,4 @@
 {"source": "ultimate-catalog", "at": "2026-12-30T12:15:57Z", "key": "call-of-duty-modern-warfare-2", "from": "online", "to": "unlisted", "reason": null, "http_status": null}
 {"source": "ultimate-catalog", "at": "2026-12-30T12:15:57Z", "key": "hollow-knight-silksong-30nnguyen-web-port", "from": "online", "to": "unlisted", "reason": null, "http_status": null}
 {"source": "ultimate-catalog", "at": "2026-12-30T12:15:57Z", "key": "postal-2-kahnstation", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
+{"source": "ultimate-catalog", "at": "2026-12-31T12:42:30Z", "key": "command-conquer-red-alert-2", "from": "online", "to": "unverified", "reason": "bot_blocked", "http_status": 200}
