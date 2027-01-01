@@ -63,6 +63,7 @@ ultimate-catalog,half-life-2,Half Life 2,hl2.slqnt.dev,2026-11-12T01:29:08Z,befo
 ultimate-catalog,happy-room,Happy Room,wasm.rip,2026-11-13T12:36:43Z,observed,2026-11-16T13:07:51Z,recovered,72.5,true
 ultimate-catalog,happy-sheepies,Happy Sheepies,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
 ultimate-catalog,helltaker-2,Helltaker (2),wasm.rip,2026-11-13T12:36:43Z,observed,2026-11-16T13:07:51Z,recovered,72.5,true
+ultimate-catalog,heroes-of-might-and-magic-iv-homm4recomp,Heroes of Might and Magic IV (HoMM4Recomp),gamerecomp.github.io,2027-01-01T13:11:18Z,observed,,,,true
 ultimate-catalog,hollow-knight-dezm0n-web-port,Hollow Knight (dezm0n web port),dezm0n.itch.io,2026-11-12T01:29:08Z,before_first_check,2026-12-21T12:19:27Z,recovered,946.8,false
 ultimate-catalog,hollow-knight-dezm0n-web-port,Hollow Knight (dezm0n web port),dezm0n.itch.io,2026-12-22T12:04:32Z,observed,,,,false
 ultimate-catalog,hotline-miami,Hotline Miami,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
@@ -101,6 +102,7 @@ ultimate-catalog,peak-very-wip,PEAK (VERY wip),wasm.rip,2026-11-13T12:36:43Z,obs
 ultimate-catalog,people-playground,People Playground,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
 ultimate-catalog,pizza-tower,Pizza Tower,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
 ultimate-catalog,plague-inc~2,Plague Inc.,wasm.rip,2026-11-13T12:36:43Z,observed,2026-11-16T13:07:51Z,recovered,72.5,true
+ultimate-catalog,pokemon-channel-pkmnchannelrecomp-requires-disc-image,"Pokemon Channel (PkmnChannelRecomp, requires disc image)",gamerecomp.github.io,2027-01-01T13:11:18Z,observed,,,,true
 ultimate-catalog,pro-evolution-soccer-2012,Pro Evolution Soccer 2012,pes12.online,2026-12-01T23:08:28Z,observed,,,,false
 ultimate-catalog,promises-to-keep,Promises to Keep,gitea.mcalec.dev,2026-12-29T13:02:59Z,observed,,,,false
 ultimate-catalog,r-e-p-o,R.E.P.O,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
@@ -141,6 +143,8 @@ ultimate-catalog,unreal-tournament-surrealengine-web,Unreal Tournament (SurrealE
 ultimate-catalog,unreal-tournament-surrealengine-web,Unreal Tournament (SurrealEngine Web),demensdeum.com,2026-12-11T21:23:58Z,observed,2026-12-13T19:29:43Z,recovered,46.1,false
 ultimate-catalog,unreal-tournament-surrealengine-web,Unreal Tournament (SurrealEngine Web),demensdeum.com,2026-12-14T21:34:43Z,observed,,,,false
 ultimate-catalog,virtua-tennis-2,Virtua Tennis 2,virtuatennis2.online,2026-12-01T23:08:28Z,observed,,,,false
+ultimate-catalog,virtual-boy-wario-land-wariolandvirtualboyrecomp,Virtual Boy Wario Land (WarioLandVirtualBoyRecomp),gamerecomp.github.io,2027-01-01T13:11:18Z,observed,,,,true
+ultimate-catalog,wario-land-3-warioland3recomp,Wario Land 3 (WarioLand3Recomp),gamerecomp.github.io,2027-01-01T13:11:18Z,observed,,,,true
 ultimate-catalog,wasm-rip,wasm.rip,wasm.rip,2026-11-13T12:36:43Z,observed,2026-11-16T13:07:51Z,recovered,72.5,true
 ultimate-catalog,webfishing,Webfishing,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true
 ultimate-catalog,witch-s-heart,Witch's Heart,gn-math.github.io,2026-11-12T01:29:08Z,before_first_check,,,,true

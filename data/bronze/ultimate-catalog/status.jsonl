@@ -103,7 +103,7 @@
 {"key": "command-conquer-generals-wasm-com-br", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "command-conquer-generals-zero-hour", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "command-conquer-generals-zero-hour-generalsx-for-web", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-13T19:29:43Z"}
-{"key": "command-conquer-red-alert-2", "state": "unverified", "reason": "bot_blocked", "http_status": 200, "since": "2026-12-31T12:42:30Z"}
+{"key": "command-conquer-red-alert-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2027-01-01T13:11:18Z"}
 {"key": "command-conquer-renegade-open-commando", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "commander-keen", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "content-warning", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-30T12:15:57Z"}
@@ -222,6 +222,7 @@
 {"key": "fifa-street", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "fifa-street-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "fih", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
+{"key": "final-fantasy-vi-hd-2d-webgpu-requires-snes-rom", "state": "online", "reason": "ok", "http_status": 200, "since": "2027-01-01T13:11:18Z"}
 {"key": "fireworks-andkon-html5-port", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-20T10:24:28Z"}
 {"key": "fish", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-24T11:56:16Z"}
 {"key": "fish-fillets-fish-fillets-4ever", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-12T20:04:57Z"}
@@ -312,9 +313,10 @@
 {"key": "heroes-of-might-and-magic-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "heroes-of-might-and-magic-ii-fheroes2-rgc-zone", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "heroes-of-might-and-magic-iii-alterspace-vcmi", "state": "unverified", "reason": "bot_blocked", "http_status": 403, "since": "2026-12-29T13:02:59Z"}
-{"key": "heroes-of-might-and-magic-iv-homm4recomp", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-23T15:20:50Z"}
+{"key": "heroes-of-might-and-magic-iv-homm4recomp", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2027-01-01T13:11:18Z"}
 {"key": "hexen-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-30T16:10:21Z"}
 {"key": "hexen-ii-hexenwail", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "hexic-hd", "state": "online", "reason": "ok", "http_status": 200, "since": "2027-01-01T13:11:18Z"}
 {"key": "high-school-hook-ups", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-26T11:15:59Z"}
 {"key": "hollow-knight", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "hollow-knight-dezm0n-web-port", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-12-22T12:04:32Z"}
@@ -345,6 +347,7 @@
 {"key": "kao-the-kangaroo-nostalgiarealm", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-09T18:24:24Z"}
 {"key": "karlson", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "karlson-2d", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-14T11:44:40Z"}
+{"key": "katamari-re-amore-requires-ios-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2027-01-01T13:11:18Z"}
 {"key": "kindergarten", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "kindergarten-1-2", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "kindergarten-2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
@@ -379,6 +382,7 @@
 {"key": "lobotomy-corporation", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
 {"key": "look-outside", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "lords-of-the-realm-ii", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "lsd-dream-emulator-requires-disc-image", "state": "online", "reason": "ok", "http_status": 200, "since": "2027-01-01T13:11:18Z"}
 {"key": "luanti-minetest", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "lugaru", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "luigi-s-picture-poker", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
@@ -454,6 +458,8 @@
 {"key": "nfl-street", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "nfl-street-2-nil-street", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "nhl-94", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
+{"key": "nijntje-en-de-school", "state": "online", "reason": "ok", "http_status": 200, "since": "2027-01-01T13:11:18Z"}
+{"key": "nijntje-in-zomer-en-winter", "state": "online", "reason": "ok", "http_status": 200, "since": "2027-01-01T13:11:18Z"}
 {"key": "no-one-lives-forever", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "nubby-s-number-factory", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "ogre-battle-64-person-of-lordly-caliber-experimental-web-build", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-21T12:59:43Z"}
@@ -492,7 +498,7 @@
 {"key": "plants-vs-zombies-goty-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-03T04:18:06Z"}
 {"key": "plunder-pillage", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "png-rush", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-26T11:15:59Z"}
-{"key": "pokemon-channel-pkmnchannelrecomp-requires-disc-image", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-21T12:19:27Z"}
+{"key": "pokemon-channel-pkmnchannelrecomp-requires-disc-image", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2027-01-01T13:11:18Z"}
 {"key": "pokemon-mystery-dungeon-web-mystery-dungeon", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-17T11:15:07Z"}
 {"key": "portal", "state": "unstable", "reason": "server_error", "http_status": 502, "since": "2026-12-27T11:26:09Z"}
 {"key": "postal-2-kahnstation", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-30T12:15:57Z"}
@@ -544,6 +550,7 @@
 {"key": "road-rash-1996-pc-road-sdl2-rash", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-21T12:19:27Z"}
 {"key": "road-rash-three-js", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "robinson-crusoe-shipwrecked-j2me", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-30T12:15:57Z"}
+{"key": "roblox-2007-march-client-webassembly", "state": "online", "reason": "ok", "http_status": 200, "since": "2027-01-01T13:11:18Z"}
 {"key": "rocks-n-diamonds", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-27T11:26:09Z"}
 {"key": "rollercoaster-tycoon-2-openrct2", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "rolling-rob", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
@@ -703,6 +710,7 @@
 {"key": "tremulous", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-10T20:11:33Z"}
 {"key": "trombone-champ", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2026-11-12T01:29:08Z"}
 {"key": "tsukihime-tsukiweb", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-27T11:26:09Z"}
+{"key": "tweenies-ready-to-play", "state": "online", "reason": "ok", "http_status": 200, "since": "2027-01-01T13:11:18Z"}
 {"key": "twisted-metal-4-rusty-metal-4", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-05T13:44:29Z"}
 {"key": "tyrian-opentyrian", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "ufc-2009-undisputed-throwdown", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
@@ -722,13 +730,13 @@
 {"key": "virtua-cop-2-awkto", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
 {"key": "virtua-fighter", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "virtua-tennis-2", "state": "offline", "reason": "parked_domain", "http_status": 200, "since": "2026-12-01T23:08:28Z"}
-{"key": "virtual-boy-wario-land-wariolandvirtualboyrecomp", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-04T05:33:41Z"}
+{"key": "virtual-boy-wario-land-wariolandvirtualboyrecomp", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2027-01-01T13:11:18Z"}
 {"key": "virtual-on-cyber-troopers", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "vvvvvv", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-27T14:19:23Z"}
 {"key": "wadcmd", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "warcraft-ii-wargus", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-16T00:44:06Z"}
 {"key": "warcraft-iii-openrealm-mobile-web-build-requires-game-files", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-14T21:34:43Z"}
-{"key": "wario-land-3-warioland3recomp", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-12-04T05:33:41Z"}
+{"key": "wario-land-3-warioland3recomp", "state": "offline", "reason": "not_found", "http_status": 404, "since": "2027-01-01T13:11:18Z"}
 {"key": "warzone-2100-web-edition", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "wasm-arcade", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-12T01:29:08Z"}
 {"key": "wasm-rip", "state": "online", "reason": "ok", "http_status": 200, "since": "2026-11-16T13:07:51Z"}
