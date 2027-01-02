@@ -751,3 +751,7 @@
 {"source": "ultimate-catalog", "at": "2027-01-01T13:11:18Z", "key": "pokemon-channel-pkmnchannelrecomp-requires-disc-image", "from": "online", "to": "offline", "reason": "not_found", "http_status": 404}
 {"source": "ultimate-catalog", "at": "2027-01-01T13:11:18Z", "key": "virtual-boy-wario-land-wariolandvirtualboyrecomp", "from": "online", "to": "offline", "reason": "not_found", "http_status": 404}
 {"source": "ultimate-catalog", "at": "2027-01-01T13:11:18Z", "key": "wario-land-3-warioland3recomp", "from": "online", "to": "offline", "reason": "not_found", "http_status": 404}
+{"source": "ultimate-catalog", "at": "2027-01-02T11:44:57Z", "key": "descent-dxx-rebirth", "from": "online", "to": "offline", "reason": "not_found", "http_status": 404}
+{"source": "ultimate-catalog", "at": "2027-01-02T11:44:57Z", "key": "doki-doki-literature-club-plus", "from": "online", "to": "unstable", "reason": "timeout", "http_status": null}
+{"source": "ultimate-catalog", "at": "2027-01-02T11:44:57Z", "key": "gta-v-gta5-web-webgpu", "from": "online", "to": "offline", "reason": "not_found", "http_status": 404}
+{"source": "ultimate-catalog", "at": "2027-01-02T11:44:57Z", "key": "portal", "from": "unstable", "to": "online", "reason": "ok", "http_status": 200}
